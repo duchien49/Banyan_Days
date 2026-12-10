@@ -18,18 +18,18 @@ Animation cho người chơi biết nhân vật đang di chuyển, tương tác,
 - Sprite tham chiếu 16 × 24 px; anchor ở giữa bàn chân.
 - 4 hướng cơ bản: down, up, left, right; không tạo hướng chéo riêng trong MVP.
 - Pixel không anti-alias; giữ canvas và palette nhất quán qua frame.
-- Idle có thể dùng 1–2 frame; walk tham chiếu 4 frame ở 6 fps; interact 2–3 frame ở 6–8 fps.
+- Minh idle: 4 frame/hướng ở 4 fps; walk: 5 frame/hướng ở 6 fps; interact: 3 frame/hướng ở 6 fps. Cả ba thông số đã khóa theo sheet hiện có và quyết định ngày 08/12/2026.
 - Animation gameplay không khóa input lâu; tương tác và phục vụ phải phản hồi nhanh.
 - Chuyển state bằng animation tree/state logic ổn định, không dựa vào thời lượng clip để lưu gameplay.
-- Frame counts là baseline để estimate; điều chỉnh theo readability và khả năng sản xuất.
+- Giữ nguyên số frame, thứ tự frame, tốc độ và loop theo sheet đã chốt. Nếu runtime review phát hiện vấn đề, ghi nhận để xin quyết định trước khi đổi sheet.
 
 ## 3. Animation bắt buộc
 
 | Nhân vật/clip | Hướng | Mức tối thiểu | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| Minh idle | 4 | 1–2 frame/hướng | Chuyển trọng tâm nhẹ; không rung pixel |
-| Minh walk | 4 | 4 frame/hướng | Chu kỳ đều; chân không trượt ở tốc độ game |
-| Minh interact | 4 nếu interaction 4 hướng; nếu không, hướng theo target | 2–3 frame | Dùng chung cho nhận hàng, mở quầy, xác nhận |
+| Minh idle | 4 | 4 frame/hướng, 4 fps | Loop; chuyển trọng tâm nhẹ, không rung pixel |
+| Minh walk | 4 | 5 frame/hướng, 6 fps | Loop; chu kỳ đều, chân không trượt ở tốc độ game |
+| Minh interact | 4 | 3 frame/hướng, 6 fps | Không loop; dùng chung cho nhận hàng, mở quầy, xác nhận |
 | Thu idle | Hướng dialogue chính | 1–2 frame | Không có lịch di chuyển sâu |
 | Thu talk/listen | Hướng dialogue chính | 1–2 frame hoặc đổi pose đơn giản | Text vẫn là phương tiện thoại chính |
 | Khách | 1 hướng phục vụ quầy | 1 idle + tối đa 1 phản hồi | Có thể dùng chung sprite giữa hai archetype |

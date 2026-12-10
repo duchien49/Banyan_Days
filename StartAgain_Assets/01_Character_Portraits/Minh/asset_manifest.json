@@ -1,0 +1,939 @@
+{
+  "manifest_version": "1.0",
+  "project": "START AGAIN",
+  "extraction_batch": "Official Minh dialogue portraits — 2026-12-08",
+  "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+  "source_original_path": "D:/download/Bảng sprite pixel art nhân vật Minh.png",
+  "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
+  "source_analysis": "StartAgain_Assets/09_Reports/official_minh_image_analysis_before_extraction.md",
+  "contact_sheet": "StartAgain_Assets/08_Contact_Sheets/Minh/minh_official_dialogue_portraits_v01.png",
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/extract_minh_official_portraits.ps1",
+  "segmentation_parameters": {
+    "connectivity": "4-connected background flood; 8-connected foreground component",
+    "minimum_channel": 150,
+    "maximum_channel_chroma": 40
+  },
+  "assets": [
+    {
+      "asset_id": "MINH-PORTRAIT-OFFICIAL-01",
+      "asset_name": "character_minh_bustup_official_v01.png",
+      "asset_type": "bust-up dialogue portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 55,
+        "y": 555,
+        "width": 390,
+        "height": 442
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/Minh/character_minh_bustup_official_v01.png",
+      "output_dimensions": [
+        390,
+        442
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Did not seed the bottom crop edge as background because the source portrait is cropped through the shirt there",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Official large three-quarter portrait; lower crop follows source panel",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_minh_large_portrait.png",
+      "mask_pixels_retained": 93152,
+      "background_pixels_removed": 74124,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 93152,
+      "bottom_crop_edge_excluded_from_background_seed": true
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-01",
+      "asset_name": "character_minh_expression_01_neutral_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 790,
+        "y": 45,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_01_neutral_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Neutral mouth and forward gaze",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_01.png",
+      "mask_pixels_retained": 11146,
+      "background_pixels_removed": 13004,
+      "foreground_component_count": 6,
+      "largest_component_pixels": 11146,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-02",
+      "asset_name": "character_minh_expression_02_smile_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 938,
+        "y": 45,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_02_smile_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Small smile",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_02.png",
+      "mask_pixels_retained": 10813,
+      "background_pixels_removed": 14248,
+      "foreground_component_count": 4,
+      "largest_component_pixels": 10813,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-03",
+      "asset_name": "character_minh_expression_03_surprised_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1118,
+        "y": 45,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_03_surprised_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Raised hand and surprised face",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_03.png",
+      "mask_pixels_retained": 11254,
+      "background_pixels_removed": 14346,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 11254,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-04",
+      "asset_name": "character_minh_expression_04_annoyed_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1314,
+        "y": 45,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_04_annoyed_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Frustrated expression",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_04.png",
+      "mask_pixels_retained": 11083,
+      "background_pixels_removed": 13961,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 11083,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-05",
+      "asset_name": "character_minh_expression_05_quiet_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 790,
+        "y": 190,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_05_quiet_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Downcast, reserved expression",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_05.png",
+      "mask_pixels_retained": 10417,
+      "background_pixels_removed": 14766,
+      "foreground_component_count": 15,
+      "largest_component_pixels": 10417,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-06",
+      "asset_name": "character_minh_expression_06_embarrassed_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 938,
+        "y": 190,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_06_embarrassed_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Blushing, downcast expression",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_06.png",
+      "mask_pixels_retained": 10200,
+      "background_pixels_removed": 15026,
+      "foreground_component_count": 9,
+      "largest_component_pixels": 10200,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-07",
+      "asset_name": "character_minh_expression_07_questioning_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1118,
+        "y": 190,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_07_questioning_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Open mouth and raised expression",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_07.png",
+      "mask_pixels_retained": 10281,
+      "background_pixels_removed": 14868,
+      "foreground_component_count": 13,
+      "largest_component_pixels": 10281,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-EXPRESSION-OFFICIAL-08",
+      "asset_name": "character_minh_expression_08_shocked_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1314,
+        "y": 190,
+        "width": 160,
+        "height": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_08_shocked_official_v01.png",
+      "output_dimensions": [
+        160,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard mask",
+      "extraction_method": "Native-size crop; neutral/light background flood-fill; largest connected character component retained; source RGB unchanged",
+      "processing_history": [
+        "Read byte-identical archive of user-designated official source",
+        "Cropped exact source region without resampling",
+        "Flood-filled perimeter-connected pixels with minimum RGB 150 and max-channel chroma 40",
+        "Flood-filled all four crop edges",
+        "Kept largest connected character component; no inpainting, redraw, recolor, or pose/expression edits",
+        "Added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source is opaque RGB with a baked checkerboard. Detached source labels/effects are excluded by largest-component selection. Inspect hair, shirt, shoulders, alpha edges, and any effects touching the silhouette before production use.",
+      "observed_expression": "Wide eyes and raised hand",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/source_regions/source_region_expression_08.png",
+      "mask_pixels_retained": 10545,
+      "background_pixels_removed": 14330,
+      "foreground_component_count": 16,
+      "largest_component_pixels": 10545,
+      "bottom_crop_edge_excluded_from_background_seed": false
+    },
+    {
+      "asset_id": "MINH-REF-TURNAROUND-01",
+      "asset_name": "character_minh_turnaround_reference_v01.png",
+      "asset_type": "turnaround reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 728,
+        "y": 14,
+        "height": 337,
+        "x": 19
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_turnaround_reference_v01.png",
+      "output_dimensions": [
+        728,
+        337
+      ],
+      "transparency": "None; source checkerboard and panel content preserved as opaque RGB",
+      "extraction_method": "Native-size rectangular crop; source pixels kept unchanged; no segmentation, redraw, recolor, or resampling",
+      "processing_history": [
+        "Cropped from the byte-identical archived official Minh source",
+        "Saved native-size PNG reference crop"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Four views remain in the original labeled panel. Individual transparent views are not included in this panel crop."
+    },
+    {
+      "asset_id": "MINH-REF-ANIMATION-01",
+      "asset_name": "character_minh_animation_rows_reference_v01.png",
+      "asset_type": "animation examples reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 752,
+        "y": 364,
+        "height": 636,
+        "x": 468
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_animation_rows_reference_v01.png",
+      "output_dimensions": [
+        752,
+        636
+      ],
+      "transparency": "None; source checkerboard and panel content preserved as opaque RGB",
+      "extraction_method": "Native-size rectangular crop; source pixels kept unchanged; no segmentation, redraw, recolor, or resampling",
+      "processing_history": [
+        "Cropped from the byte-identical archived official Minh source",
+        "Saved native-size PNG reference crop"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Nine labeled rows and seven visible poses per row remain as supplied. Frame bounds, pivots, cadence, and runtime frame sizes are unspecified."
+    },
+    {
+      "asset_id": "MINH-REF-POSES-01",
+      "asset_name": "character_minh_additional_poses_reference_v01.png",
+      "asset_type": "additional poses reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 301,
+        "y": 364,
+        "height": 349,
+        "x": 1217
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_additional_poses_reference_v01.png",
+      "output_dimensions": [
+        301,
+        349
+      ],
+      "transparency": "None; source checkerboard and panel content preserved as opaque RGB",
+      "extraction_method": "Native-size rectangular crop; source pixels kept unchanged; no segmentation, redraw, recolor, or resampling",
+      "processing_history": [
+        "Cropped from the byte-identical archived official Minh source",
+        "Saved native-size PNG reference crop"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Six source poses stay together in the original labeled panel; no new pose or animation timing inferred."
+    },
+    {
+      "asset_id": "MINH-REF-PALETTE-01",
+      "asset_name": "reference_minh_color_palette_source_panel.png",
+      "asset_type": "color palette reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 441,
+        "y": 364,
+        "height": 176,
+        "x": 19
+      },
+      "output_file": "StartAgain_Assets/07_Processed_Assets/Minh/reference_minh_color_palette_source_panel.png",
+      "output_dimensions": [
+        441,
+        176
+      ],
+      "transparency": "None; source checkerboard and panel content preserved as opaque RGB",
+      "extraction_method": "Native-size rectangular crop; source pixels kept unchanged; no segmentation, redraw, recolor, or resampling",
+      "processing_history": [
+        "Cropped from the byte-identical archived official Minh source",
+        "Saved native-size PNG reference crop"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Swatches are preserved as source pixels. No hex values inferred from this flattened reference."
+    },
+    {
+      "asset_id": "MINH-REF-PROPS-01",
+      "asset_name": "prop_minh_items_reference_v01.png",
+      "asset_type": "props and items reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 301,
+        "y": 722,
+        "height": 161,
+        "x": 1217
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Minh/prop_minh_items_reference_v01.png",
+      "output_dimensions": [
+        301,
+        161
+      ],
+      "transparency": "None; source checkerboard and panel content preserved as opaque RGB",
+      "extraction_method": "Native-size rectangular crop; source pixels kept unchanged; no segmentation, redraw, recolor, or resampling",
+      "processing_history": [
+        "Cropped from the byte-identical archived official Minh source",
+        "Saved native-size PNG reference crop"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Eight small source icons remain in the supplied labeled panel; individual transparent exports are not asserted."
+    },
+    {
+      "asset_id": "MINH-REF-VFX-01",
+      "asset_name": "vfx_minh_effects_reference_v01.png",
+      "asset_type": "visual effects reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 301,
+        "y": 890,
+        "height": 110,
+        "x": 1217
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Minh/vfx_minh_effects_reference_v01.png",
+      "output_dimensions": [
+        301,
+        110
+      ],
+      "transparency": "None; source checkerboard and panel content preserved as opaque RGB",
+      "extraction_method": "Native-size rectangular crop; source pixels kept unchanged; no segmentation, redraw, recolor, or resampling",
+      "processing_history": [
+        "Cropped from the byte-identical archived official Minh source",
+        "Saved native-size PNG reference crop"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Six small effects remain in the supplied labeled panel; effects touching busts were excluded from expression cutouts when detached."
+    },
+    {
+      "asset_id": "MINH-SPRITE-TURNAROUND-FRONT",
+      "asset_name": "character_minh_standing_front_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 51,
+        "y": 57,
+        "height": 253,
+        "width": 150
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_front_official_v01.png",
+      "output_dimensions": [
+        150,
+        253
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; checkerboard flood fill; largest 8-connected foreground component retained; no resampling or source RGB edits",
+      "processing_history": [
+        "Cropped the corresponding labeled turnaround view from the user-designated official board",
+        "Flood-filled neutral/light checkerboard pixels from crop perimeter (minimum RGB 150; maximum chroma 40)",
+        "Retained the largest connected character component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The original RGB board has baked checkerboard and a small ground shadow. Review hair, backpack straps, sleeves, shoe edges, and shadow against a checkerboard before production use; crop is intentionally roomy and does not define a runtime pivot.",
+      "observed_pose": "Front standing view, backpack straps visible",
+      "mask_pixels_retained": 20042,
+      "background_pixels_removed": 17905,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 20042,
+      "transparent_pixels": 17908
+    },
+    {
+      "asset_id": "MINH-SPRITE-TURNAROUND-RIGHT",
+      "asset_name": "character_minh_standing_right_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 225,
+        "y": 45,
+        "height": 265,
+        "width": 150
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_right_official_v01.png",
+      "output_dimensions": [
+        150,
+        265
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; checkerboard flood fill; largest 8-connected foreground component retained; no resampling or source RGB edits",
+      "processing_history": [
+        "Cropped the corresponding labeled turnaround view from the user-designated official board",
+        "Flood-filled neutral/light checkerboard pixels from crop perimeter (minimum RGB 150; maximum chroma 40)",
+        "Retained the largest connected character component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The original RGB board has baked checkerboard and a small ground shadow. Review hair, backpack straps, sleeves, shoe edges, and shadow against a checkerboard before production use; crop is intentionally roomy and does not define a runtime pivot.",
+      "observed_pose": "Right-facing standing view with backpack",
+      "mask_pixels_retained": 19617,
+      "background_pixels_removed": 20093,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 19617,
+      "transparent_pixels": 20133
+    },
+    {
+      "asset_id": "MINH-SPRITE-TURNAROUND-BACK",
+      "asset_name": "character_minh_standing_back_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 393,
+        "y": 45,
+        "height": 265,
+        "width": 150
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_back_official_v01.png",
+      "output_dimensions": [
+        150,
+        265
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; checkerboard flood fill; largest 8-connected foreground component retained; no resampling or source RGB edits",
+      "processing_history": [
+        "Cropped the corresponding labeled turnaround view from the user-designated official board",
+        "Flood-filled neutral/light checkerboard pixels from crop perimeter (minimum RGB 150; maximum chroma 40)",
+        "Retained the largest connected character component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The original RGB board has baked checkerboard and a small ground shadow. Review hair, backpack straps, sleeves, shoe edges, and shadow against a checkerboard before production use; crop is intentionally roomy and does not define a runtime pivot.",
+      "observed_pose": "Back standing view with backpack",
+      "mask_pixels_retained": 20699,
+      "background_pixels_removed": 19051,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 20699,
+      "transparent_pixels": 19051
+    },
+    {
+      "asset_id": "MINH-SPRITE-TURNAROUND-LEFT",
+      "asset_name": "character_minh_standing_left_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 571,
+        "y": 45,
+        "height": 265,
+        "width": 150
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_left_official_v01.png",
+      "output_dimensions": [
+        150,
+        265
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; checkerboard flood fill; largest 8-connected foreground component retained; no resampling or source RGB edits",
+      "processing_history": [
+        "Cropped the corresponding labeled turnaround view from the user-designated official board",
+        "Flood-filled neutral/light checkerboard pixels from crop perimeter (minimum RGB 150; maximum chroma 40)",
+        "Retained the largest connected character component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The original RGB board has baked checkerboard and a small ground shadow. Review hair, backpack straps, sleeves, shoe edges, and shadow against a checkerboard before production use; crop is intentionally roomy and does not define a runtime pivot.",
+      "observed_pose": "Left-facing standing view with backpack",
+      "mask_pixels_retained": 19383,
+      "background_pixels_removed": 20367,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 19383,
+      "transparent_pixels": 20367
+    },
+    {
+      "asset_id": "MINH-POSE-OFFICIAL-01",
+      "asset_name": "character_minh_pose_01_arms_crossed_official_v01.png",
+      "asset_type": "additional standing pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 150,
+        "width": 96,
+        "x": 1223,
+        "y": 422
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_01_arms_crossed_official_v01.png",
+      "output_dimensions": [
+        96,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; neutral/light checkerboard flood fill; largest 8-connected foreground component retained; source RGB unchanged",
+      "processing_history": [
+        "Cropped exact pose region from official user-designated source",
+        "Flood-filled perimeter-connected neutral/light checkerboard pixels (minimum RGB 150; maximum chroma 40)",
+        "Retained largest foreground component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small source pose and baked checkerboard; inspect hair, hands, shoes, and clothing edges on a checkerboard before production use.",
+      "observed_pose": "Standing with arms crossed",
+      "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "mask_pixels_retained": 5209,
+      "largest_component_pixels": 5209,
+      "foreground_component_count": 1
+    },
+    {
+      "asset_id": "MINH-POSE-OFFICIAL-02",
+      "asset_name": "character_minh_pose_02_wave_official_v01.png",
+      "asset_type": "additional standing pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 150,
+        "width": 96,
+        "x": 1321,
+        "y": 422
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_02_wave_official_v01.png",
+      "output_dimensions": [
+        96,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; neutral/light checkerboard flood fill; largest 8-connected foreground component retained; source RGB unchanged",
+      "processing_history": [
+        "Cropped exact pose region from official user-designated source",
+        "Flood-filled perimeter-connected neutral/light checkerboard pixels (minimum RGB 150; maximum chroma 40)",
+        "Retained largest foreground component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small source pose and baked checkerboard; inspect hair, hands, shoes, and clothing edges on a checkerboard before production use.",
+      "observed_pose": "Standing with one hand raised",
+      "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "mask_pixels_retained": 5828,
+      "largest_component_pixels": 5828,
+      "foreground_component_count": 1
+    },
+    {
+      "asset_id": "MINH-POSE-OFFICIAL-03",
+      "asset_name": "character_minh_pose_03_hands_in_pockets_official_v01.png",
+      "asset_type": "additional standing pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 150,
+        "width": 96,
+        "x": 1419,
+        "y": 422
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_03_hands_in_pockets_official_v01.png",
+      "output_dimensions": [
+        96,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; neutral/light checkerboard flood fill; largest 8-connected foreground component retained; source RGB unchanged",
+      "processing_history": [
+        "Cropped exact pose region from official user-designated source",
+        "Flood-filled perimeter-connected neutral/light checkerboard pixels (minimum RGB 150; maximum chroma 40)",
+        "Retained largest foreground component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small source pose and baked checkerboard; inspect hair, hands, shoes, and clothing edges on a checkerboard before production use.",
+      "observed_pose": "Standing with hands near pockets",
+      "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "mask_pixels_retained": 6059,
+      "largest_component_pixels": 6059,
+      "foreground_component_count": 1
+    },
+    {
+      "asset_id": "MINH-POSE-OFFICIAL-04",
+      "asset_name": "character_minh_pose_04_hands_together_official_v01.png",
+      "asset_type": "additional standing pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 140,
+        "width": 96,
+        "x": 1223,
+        "y": 570
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_04_hands_together_official_v01.png",
+      "output_dimensions": [
+        96,
+        140
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; neutral/light checkerboard flood fill; largest 8-connected foreground component retained; source RGB unchanged",
+      "processing_history": [
+        "Cropped exact pose region from official user-designated source",
+        "Flood-filled perimeter-connected neutral/light checkerboard pixels (minimum RGB 150; maximum chroma 40)",
+        "Retained largest foreground component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small source pose and baked checkerboard; inspect hair, hands, shoes, and clothing edges on a checkerboard before production use.",
+      "observed_pose": "Standing with hands together",
+      "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "mask_pixels_retained": 4837,
+      "largest_component_pixels": 4837,
+      "foreground_component_count": 2
+    },
+    {
+      "asset_id": "MINH-POSE-OFFICIAL-05",
+      "asset_name": "character_minh_pose_05_looking_down_official_v01.png",
+      "asset_type": "additional standing pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 140,
+        "width": 96,
+        "x": 1321,
+        "y": 570
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_05_looking_down_official_v01.png",
+      "output_dimensions": [
+        96,
+        140
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; neutral/light checkerboard flood fill; largest 8-connected foreground component retained; source RGB unchanged",
+      "processing_history": [
+        "Cropped exact pose region from official user-designated source",
+        "Flood-filled perimeter-connected neutral/light checkerboard pixels (minimum RGB 150; maximum chroma 40)",
+        "Retained largest foreground component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small source pose and baked checkerboard; inspect hair, hands, shoes, and clothing edges on a checkerboard before production use.",
+      "observed_pose": "Standing with downcast head",
+      "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "mask_pixels_retained": 5070,
+      "largest_component_pixels": 5070,
+      "foreground_component_count": 1
+    },
+    {
+      "asset_id": "MINH-POSE-OFFICIAL-06",
+      "asset_name": "character_minh_pose_06_backpack_view_official_v01.png",
+      "asset_type": "additional standing pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 140,
+        "width": 96,
+        "x": 1419,
+        "y": 570
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_06_backpack_view_official_v01.png",
+      "output_dimensions": [
+        96,
+        140
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; neutral/light checkerboard flood fill; largest 8-connected foreground component retained; source RGB unchanged",
+      "processing_history": [
+        "Cropped exact pose region from official user-designated source",
+        "Flood-filled perimeter-connected neutral/light checkerboard pixels (minimum RGB 150; maximum chroma 40)",
+        "Retained largest foreground component; added binary alpha only"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small source pose and baked checkerboard; inspect hair, hands, shoes, and clothing edges on a checkerboard before production use.",
+      "observed_pose": "Standing turned away with backpack visible",
+      "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "mask_pixels_retained": 5097,
+      "largest_component_pixels": 5097,
+      "foreground_component_count": 2
+    }
+  ],
+  "contact_sheets": [
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_official_dialogue_portraits_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_official_turnaround_cutouts_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_official_additional_poses_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_turnaround_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_animation_reference_rows_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_additional_poses_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_palette_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_props_items_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Minh/minh_vfx_reference_v01.png"
+  ],
+  "supporting_processing_scripts": [
+    "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/extract_minh_official_portraits.ps1",
+    "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/export_minh_reference_panels.ps1",
+    "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/extract_minh_turnaround.ps1",
+    "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/extract_minh_additional_poses.ps1",
+    "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/scan_project_images.ps1",
+    "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/verify_minh_official_assets.ps1"
+  ],
+  "asset_set_counts": {
+    "dialogue_portraits": 9,
+    "turnaround_cutouts": 4,
+    "additional_pose_cutouts": 6,
+    "opaque_reference_panels": 6,
+    "total": 25
+  },
+  "overall_status": "REVIEW"
+}
+

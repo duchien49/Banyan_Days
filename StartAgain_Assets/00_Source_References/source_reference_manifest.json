@@ -1,0 +1,235 @@
+{
+  "project": "START AGAIN",
+  "official_character_sources": [
+    {
+      "character_id": "pc_minh",
+      "status": "Official source designated by user on 2026-12-08",
+      "original_user_path": "D:/download/Bảng sprite pixel art nhân vật Minh.png",
+      "archived_copy": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "format": "PNG; opaque Format24bppRgb; checkerboard is baked into RGB",
+      "sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "archive_copy_is_byte_identical": true
+    },
+    {
+      "character_id": "pc_minh",
+      "status": "Previous reference; preserved unchanged",
+      "project_path": "assets/characters/player/concept/minh_master_design.png",
+      "dimensions_px": [
+        1254,
+        1254
+      ],
+      "sha256": "B3F94B7998284F8FB8D13DF114FDD3252EE95915D92E9137B1328203FDDC5EC3"
+    },
+    {
+      "character_id": "npc_thu",
+      "npc_code": "NPC-001",
+      "status": "Official source designated by user on 2026-12-08",
+      "original_user_path": "D:/Saved Games/download/Bảng nhân vật pixel art Thu.png",
+      "archived_copy": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "dimensions_px": [
+        1535,
+        1024
+      ],
+      "format": "PNG; opaque Format24bppRgb; checkerboard is baked into RGB",
+      "sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "archive_copy_is_byte_identical": true,
+      "asset_manifest": "StartAgain_Assets/01_Character_Portraits/Thu/asset_manifest.json",
+      "pre_extraction_analysis": "StartAgain_Assets/09_Reports/official_thu_image_analysis_before_extraction.md",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_vfx_v01.png"
+      ],
+      "quality_status": "REVIEW — flattened checkerboard source"
+    },
+    {
+      "character_id": "npc_binh",
+      "npc_code": "NPC-002",
+      "status": "Official source designated by user on 2026-12-08",
+      "original_user_path": "D:/Saved Games/download/Bảng nhân vật pixel Bình — Tài xế giao hàng.png",
+      "archived_copy": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "format": "PNG; opaque Format24bppRgb; checkerboard is baked into RGB",
+      "sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "archive_copy_is_byte_identical": true,
+      "asset_manifest": "StartAgain_Assets/01_Character_Portraits/Binh/asset_manifest.json",
+      "pre_extraction_analysis": "StartAgain_Assets/09_Reports/official_binh_image_analysis_before_extraction.md",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_vfx_reference_v01.png"
+      ],
+      "quality_status": "REVIEW — flattened checkerboard source"
+    },
+    {
+      "character_id": "npc_hanh",
+      "npc_code": "NPC-003",
+      "status": "Official source designated by user on 2026-12-08",
+      "original_user_path": "D:/Saved Games/download/Bảng nhân vật pixel art Cô Hạnh.png",
+      "archived_copy": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "format": "PNG; opaque Format24bppRgb; checkerboard is baked into RGB",
+      "sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "archive_copy_is_byte_identical": true,
+      "asset_manifest": "StartAgain_Assets/01_Character_Portraits/Hanh/asset_manifest.json",
+      "pre_extraction_analysis": "StartAgain_Assets/09_Reports/official_hanh_image_analysis_before_extraction.md",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_vfx_reference_v01.png"
+      ],
+      "quality_status": "REVIEW — flattened checkerboard source"
+    },
+    {
+      "character_id": "npc_lam",
+      "npc_code": "NPC-005",
+      "status": "Official source designated by user on 2026-12-09",
+      "original_user_path": "D:/Saved Games/download/Bảng nhân vật pixel art Lâm – NPC-005.png",
+      "archived_copy": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "format": "PNG; opaque Format24bppRgb; checkerboard is baked into RGB",
+      "file_size_bytes": 2718148,
+      "aspect_ratio": 1.5,
+      "sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "archive_copy_is_byte_identical": true,
+      "asset_manifest": "StartAgain_Assets/01_Character_Portraits/Lam/asset_manifest.json",
+      "pre_extraction_analysis": "StartAgain_Assets/09_Reports/official_lam_image_analysis_before_extraction.md",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_vfx_reference_v01.png"
+      ],
+      "quality_status": "REVIEW — flattened checkerboard source"
+    },
+    {
+      "character_id": "npc_customer_regular",
+      "display_name": "Khách quen",
+      "role": "MVP Gameplay Archetype",
+      "status": "Official source designated by user on 2026-12-09",
+      "original_user_path": "D:/Saved Games/download/Bảng thiết kế NPC khách quen pixel art.png",
+      "archived_copy": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "format": "PNG; opaque Format24bppRgb; checkerboard is baked into RGB",
+      "sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "archive_copy_is_byte_identical": true,
+      "asset_manifest": "StartAgain_Assets/01_Character_Portraits/Customer_Regular/asset_manifest.json",
+      "pre_extraction_analysis": "StartAgain_Assets/09_Reports/official_customer_regular_image_analysis_before_extraction.md",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_vfx_reference_v01.png"
+      ],
+      "quality_status": "REVIEW — flattened checkerboard source"
+    },
+    {
+      "character_id": "npc_walk_in_customer",
+      "npc_code": "NPC-006",
+      "display_name": "Khách Vãng Lai",
+      "role": "Walk-In Customer",
+      "status": "Official source designated by user on 2026-12-09",
+      "original_user_path": "D:/Saved Games/download/Bảng thiết kế NPC Khách Vãng Lai.png",
+      "archived_copy": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "format": "PNG; opaque Format24bppRgb; checkerboard is baked into RGB",
+      "sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "archive_copy_is_byte_identical": true,
+      "asset_manifest": "StartAgain_Assets/01_Character_Portraits/Walk_In_Customer/asset_manifest.json",
+      "pre_extraction_analysis": "StartAgain_Assets/09_Reports/official_walk_in_customer_image_analysis_before_extraction.md",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_vfx_reference_v01.png"
+      ],
+      "quality_status": "REVIEW — flattened checkerboard source; source badge overlaps the top of the front-view hair"
+    }
+  ],
+  "inventory": "StartAgain_Assets/09_Reports/source_image_inventory.csv",
+  "official_source_analysis": "StartAgain_Assets/09_Reports/official_minh_image_analysis_before_extraction.md",
+  "official_asset_manifest": "StartAgain_Assets/01_Character_Portraits/Minh/asset_manifest.json",
+  "project_image_inventory_summary": "StartAgain_Assets/09_Reports/source_image_inventory_summary.md",
+  "official_extraction_qc": "StartAgain_Assets/09_Reports/official_minh_extraction_qc_report.md",
+  "official_thu_extraction_qc": "StartAgain_Assets/09_Reports/official_thu_extraction_qc_report.md",
+  "official_thu_image_analysis": "StartAgain_Assets/09_Reports/official_thu_image_analysis_before_extraction.md",
+  "official_binh_asset_manifest": "StartAgain_Assets/01_Character_Portraits/Binh/asset_manifest.json",
+  "official_binh_extraction_qc": "StartAgain_Assets/09_Reports/official_binh_extraction_qc_report.md",
+  "official_binh_image_analysis": "StartAgain_Assets/09_Reports/official_binh_image_analysis_before_extraction.md",
+  "official_hanh_asset_manifest": "StartAgain_Assets/01_Character_Portraits/Hanh/asset_manifest.json",
+  "official_hanh_extraction_qc": "StartAgain_Assets/09_Reports/official_hanh_extraction_qc_report.md",
+  "official_hanh_image_analysis": "StartAgain_Assets/09_Reports/official_hanh_image_analysis_before_extraction.md",
+  "official_lam_asset_manifest": "StartAgain_Assets/01_Character_Portraits/Lam/asset_manifest.json",
+  "official_lam_extraction_qc": "StartAgain_Assets/09_Reports/official_lam_extraction_qc_report.md",
+  "official_lam_image_analysis": "StartAgain_Assets/09_Reports/official_lam_image_analysis_before_extraction.md",
+  "official_customer_regular_asset_manifest": "StartAgain_Assets/01_Character_Portraits/Customer_Regular/asset_manifest.json",
+  "official_customer_regular_extraction_qc": "StartAgain_Assets/09_Reports/official_customer_regular_extraction_qc_report.md",
+  "official_customer_regular_image_analysis": "StartAgain_Assets/09_Reports/official_customer_regular_image_analysis_before_extraction.md",
+  "official_walk_in_customer_asset_manifest": "StartAgain_Assets/01_Character_Portraits/Walk_In_Customer/asset_manifest.json",
+  "official_walk_in_customer_extraction_qc": "StartAgain_Assets/09_Reports/official_walk_in_customer_extraction_qc_report.md",
+  "official_walk_in_customer_image_analysis": "StartAgain_Assets/09_Reports/official_walk_in_customer_image_analysis_before_extraction.md"
+}
+

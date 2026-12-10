@@ -1,0 +1,1157 @@
+{
+  "manifest_version": "1.0",
+  "project": "START AGAIN",
+  "character_id": "npc_customer_regular",
+  "display_name": "Khách quen",
+  "role": "MVP Gameplay Archetype",
+  "extraction_batch": "Official Khách quen archetype image asset extraction — 2026-12-09",
+  "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+  "source_original_path": "D:/Saved Games/download/Bảng thiết kế NPC khách quen pixel art.png",
+  "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
+  "source_analysis": "StartAgain_Assets/09_Reports/official_customer_regular_image_analysis_before_extraction.md",
+  "palette_samples": "StartAgain_Assets/07_Processed_Assets/customer_regular_official_source_working/customer_regular_official_palette_samples.json",
+  "contact_sheets": [
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_dialogue_portraits_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_turnaround_cutouts_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_additional_poses_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_props_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_vfx_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_turnaround_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_expressions_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_palette_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_animation_reference_rows_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_additional_poses_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_props_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_vfx_reference_v01.png"
+  ],
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/customer_regular_official_source_working/extract_customer_regular_official_assets.ps1",
+  "segmentation_parameters": {
+    "minimum_channel": 150,
+    "detached_effect_policy": "largest character component retained for expression portraits",
+    "props_and_vfx_policy": "all source components retained for effect icons; largest component retained for props",
+    "background_connectivity": "4-connected perimeter flood",
+    "character_foreground_connectivity": "8-connected largest component",
+    "maximum_channel_chroma": 16
+  },
+  "overall_status": "REVIEW",
+  "asset_set_counts": {
+    "additional_pose_cutouts": 3,
+    "prop_cutouts": 4,
+    "opaque_reference_panels": 7,
+    "dialogue_portraits": 9,
+    "total": 32,
+    "vfx_icon_cutouts": 5,
+    "turnaround_cutouts": 4
+  },
+  "assets": [
+    {
+      "asset_id": "CUSTOMER-REGULAR-PORTRAIT-01",
+      "asset_name": "character_customer_regular_bustup_official_v01.png",
+      "asset_type": "bust-up dialogue portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 370,
+        "y": 620,
+        "x": 50,
+        "width": 378
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/Customer_Regular/character_customer_regular_bustup_official_v01.png",
+      "output_dimensions": [
+        378,
+        370
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. The source only shows the supplied bust crop, bounded by its lower panel edge.",
+      "observed_content": "Official bust portrait for the regular customer archetype",
+      "mask_pixels_retained": 76969,
+      "background_pixels_removed": 62891,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 76969
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-01",
+      "asset_name": "character_customer_regular_expression_01_neutral_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 171,
+        "y": 50,
+        "x": 798,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_01_neutral_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Neutral expression",
+      "mask_pixels_retained": 14299,
+      "background_pixels_removed": 13061,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 14299
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-02",
+      "asset_name": "character_customer_regular_expression_02_gentle_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 171,
+        "y": 50,
+        "x": 974,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_02_gentle_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Gentle smile",
+      "mask_pixels_retained": 14657,
+      "background_pixels_removed": 12703,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 14657
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-03",
+      "asset_name": "character_customer_regular_expression_03_laughing_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 171,
+        "y": 50,
+        "x": 1150,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_03_laughing_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Laughing with closed eyes",
+      "mask_pixels_retained": 14589,
+      "background_pixels_removed": 12771,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 14589
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-04",
+      "asset_name": "character_customer_regular_expression_04_alerted_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 171,
+        "y": 50,
+        "x": 1326,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_04_alerted_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. The exclamation mark remains in the reference panel.",
+      "observed_content": "Alert expression with detached exclamation mark in source panel",
+      "mask_pixels_retained": 14299,
+      "background_pixels_removed": 13061,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 14299
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-05",
+      "asset_name": "character_customer_regular_expression_05_calm_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 165,
+        "y": 228,
+        "x": 798,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_05_calm_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Calm expression",
+      "mask_pixels_retained": 13959,
+      "background_pixels_removed": 12441,
+      "foreground_component_count": 4,
+      "largest_component_pixels": 13959
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-06",
+      "asset_name": "character_customer_regular_expression_06_thoughtful_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 165,
+        "y": 228,
+        "x": 974,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_06_thoughtful_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Thoughtful expression with hand at chin",
+      "mask_pixels_retained": 14219,
+      "background_pixels_removed": 12181,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 14219
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-07",
+      "asset_name": "character_customer_regular_expression_07_laughing_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 165,
+        "y": 228,
+        "x": 1150,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_07_laughing_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Motion marks remain in the reference panel.",
+      "observed_content": "Laughing expression with detached motion marks in source panel",
+      "mask_pixels_retained": 14134,
+      "background_pixels_removed": 12266,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 14134
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-EXPRESSION-08",
+      "asset_name": "character_customer_regular_expression_08_worried_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 165,
+        "y": 228,
+        "x": 1326,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_08_worried_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. The sweat mark remains in the reference panel.",
+      "observed_content": "Worried expression with detached blue sweat mark in source panel",
+      "mask_pixels_retained": 13786,
+      "background_pixels_removed": 12614,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 13786
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-SPRITE-FRONT",
+      "asset_name": "character_customer_regular_standing_front_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 276,
+        "y": 82,
+        "x": 102,
+        "width": 122
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_front_official_v01.png",
+      "output_dimensions": [
+        122,
+        276
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Front view wearing light short-sleeve shirt, dark trousers, crossbody bag",
+      "mask_pixels_retained": 17229,
+      "background_pixels_removed": 16443,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 17229
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-SPRITE-RIGHT",
+      "asset_name": "character_customer_regular_standing_right_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 276,
+        "y": 82,
+        "x": 262,
+        "width": 130
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_right_official_v01.png",
+      "output_dimensions": [
+        130,
+        276
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Right-facing side view",
+      "mask_pixels_retained": 14645,
+      "background_pixels_removed": 21235,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 14645
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-SPRITE-BACK",
+      "asset_name": "character_customer_regular_standing_back_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 276,
+        "y": 82,
+        "x": 421,
+        "width": 130
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_back_official_v01.png",
+      "output_dimensions": [
+        130,
+        276
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Back view with crossbody bag strap",
+      "mask_pixels_retained": 17272,
+      "background_pixels_removed": 18608,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 17272
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-SPRITE-LEFT",
+      "asset_name": "character_customer_regular_standing_left_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 276,
+        "y": 82,
+        "x": 582,
+        "width": 128
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_left_official_v01.png",
+      "output_dimensions": [
+        128,
+        276
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Left-facing side view",
+      "mask_pixels_retained": 15017,
+      "background_pixels_removed": 20311,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 15017
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-POSE-01",
+      "asset_name": "character_customer_regular_pose_01_holding_drink_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 216,
+        "y": 449,
+        "x": 1208,
+        "width": 108
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_pose_01_holding_drink_official_v01.png",
+      "output_dimensions": [
+        108,
+        216
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Holding a drink cup",
+      "mask_pixels_retained": 10800,
+      "background_pixels_removed": 12528,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 10800
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-POSE-02",
+      "asset_name": "character_customer_regular_pose_02_checking_phone_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 216,
+        "y": 449,
+        "x": 1310,
+        "width": 108
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_pose_02_checking_phone_official_v01.png",
+      "output_dimensions": [
+        108,
+        216
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Looking at a phone",
+      "mask_pixels_retained": 10139,
+      "background_pixels_removed": 13189,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 10139
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-POSE-03",
+      "asset_name": "character_customer_regular_pose_03_folded_arms_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 216,
+        "y": 449,
+        "x": 1414,
+        "width": 108
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_pose_03_folded_arms_official_v01.png",
+      "output_dimensions": [
+        108,
+        216
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Standing with folded arms",
+      "mask_pixels_retained": 9823,
+      "background_pixels_removed": 13505,
+      "foreground_component_count": 12,
+      "largest_component_pixels": 9823
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-PROP-01",
+      "asset_name": "prop_customer_regular_tote_bag_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 112,
+        "y": 725,
+        "x": 1212,
+        "width": 80
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_tote_bag_official_v01.png",
+      "output_dimensions": [
+        80,
+        112
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edges and detail readability.",
+      "observed_content": "Light tote bag",
+      "mask_pixels_retained": 4915,
+      "background_pixels_removed": 4045,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 4915
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-PROP-02",
+      "asset_name": "prop_customer_regular_phone_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 112,
+        "y": 725,
+        "x": 1292,
+        "width": 75
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_phone_official_v01.png",
+      "output_dimensions": [
+        75,
+        112
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edges and detail readability.",
+      "observed_content": "Dark phone-like device",
+      "mask_pixels_retained": 3197,
+      "background_pixels_removed": 5203,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3197
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-PROP-03",
+      "asset_name": "prop_customer_regular_wallet_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 112,
+        "y": 725,
+        "x": 1367,
+        "width": 81
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_wallet_official_v01.png",
+      "output_dimensions": [
+        81,
+        112
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edges and detail readability.",
+      "observed_content": "Brown wallet",
+      "mask_pixels_retained": 3721,
+      "background_pixels_removed": 5351,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3721
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-PROP-04",
+      "asset_name": "prop_customer_regular_takeaway_drink_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 112,
+        "y": 725,
+        "x": 1448,
+        "width": 74
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_takeaway_drink_official_v01.png",
+      "output_dimensions": [
+        74,
+        112
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edges and detail readability.",
+      "observed_content": "Takeaway drink cup with straw",
+      "mask_pixels_retained": 3107,
+      "background_pixels_removed": 5181,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 3107
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-VFX-01",
+      "asset_name": "vfx_customer_regular_dialogue_bubble_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 68,
+        "y": 916,
+        "x": 1217,
+        "width": 72
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_dialogue_bubble_official_v01.png",
+      "output_dimensions": [
+        72,
+        68
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Dialogue bubble",
+      "mask_pixels_retained": 2296,
+      "background_pixels_removed": 2600,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2296
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-VFX-02",
+      "asset_name": "vfx_customer_regular_question_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 70,
+        "y": 914,
+        "x": 1285,
+        "width": 64
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_question_mark_official_v01.png",
+      "output_dimensions": [
+        64,
+        70
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Question mark",
+      "mask_pixels_retained": 1132,
+      "background_pixels_removed": 3348,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1132
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-VFX-03",
+      "asset_name": "vfx_customer_regular_exclamation_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 71,
+        "y": 913,
+        "x": 1343,
+        "width": 42
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_exclamation_mark_official_v01.png",
+      "output_dimensions": [
+        42,
+        71
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Exclamation mark",
+      "mask_pixels_retained": 986,
+      "background_pixels_removed": 1996,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 731
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-VFX-04",
+      "asset_name": "vfx_customer_regular_sparkles_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 71,
+        "y": 913,
+        "x": 1380,
+        "width": 76
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_sparkles_official_v01.png",
+      "output_dimensions": [
+        76,
+        71
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Sparkles",
+      "mask_pixels_retained": 1737,
+      "background_pixels_removed": 3659,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 749
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-VFX-05",
+      "asset_name": "vfx_customer_regular_heart_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 66,
+        "y": 918,
+        "x": 1458,
+        "width": 61
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_heart_official_v01.png",
+      "output_dimensions": [
+        61,
+        66
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Heart",
+      "mask_pixels_retained": 1478,
+      "background_pixels_removed": 2548,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1478
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-REF-TURNAROUND",
+      "asset_name": "character_customer_regular_turnaround_reference_v01.png",
+      "asset_type": "turnaround reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 356,
+        "y": 40,
+        "x": 14,
+        "width": 751
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_turnaround_reference_v01.png",
+      "output_dimensions": [
+        751,
+        356
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with labels, border, and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-REF-EXPRESSIONS",
+      "asset_name": "character_customer_regular_expressions_reference_v01.png",
+      "asset_type": "expressions reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 375,
+        "y": 20,
+        "x": 779,
+        "width": 742
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expressions_reference_v01.png",
+      "output_dimensions": [
+        742,
+        375
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with eight existing expressions and detached annotation marks; reference only."
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-REF-PALETTE",
+      "asset_name": "reference_customer_regular_color_palette_source_panel.png",
+      "asset_type": "color palette reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 210,
+        "y": 405,
+        "x": 14,
+        "width": 468
+      },
+      "output_file": "StartAgain_Assets/07_Processed_Assets/Customer_Regular/reference_customer_regular_color_palette_source_panel.png",
+      "output_dimensions": [
+        468,
+        210
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque source panel; printed hex labels are transcribed separately."
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-REF-ANIMATION",
+      "asset_name": "character_customer_regular_animation_rows_reference_v01.png",
+      "asset_type": "animation examples reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 592,
+        "y": 405,
+        "x": 488,
+        "width": 709
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_animation_rows_reference_v01.png",
+      "output_dimensions": [
+        709,
+        592
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five rows remain intact; exact frame rectangles, timing, pivots, and runtime frame size are unspecified."
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-REF-POSES",
+      "asset_name": "character_customer_regular_additional_poses_reference_v01.png",
+      "asset_type": "additional poses reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 266,
+        "y": 405,
+        "x": 1204,
+        "width": 317
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_additional_poses_reference_v01.png",
+      "output_dimensions": [
+        317,
+        266
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Three supplied poses remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-REF-PROPS",
+      "asset_name": "prop_customer_regular_items_reference_v01.png",
+      "asset_type": "props reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 171,
+        "y": 681,
+        "x": 1204,
+        "width": 317
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_items_reference_v01.png",
+      "output_dimensions": [
+        317,
+        171
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Four supplied items remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "CUSTOMER-REGULAR-REF-VFX",
+      "asset_name": "vfx_customer_regular_effects_reference_v01.png",
+      "asset_type": "VFX reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "height": 135,
+        "y": 861,
+        "x": 1204,
+        "width": 317
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_effects_reference_v01.png",
+      "output_dimensions": [
+        317,
+        135
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five supplied effects remain intact in the labeled source panel."
+    }
+  ]
+}
+

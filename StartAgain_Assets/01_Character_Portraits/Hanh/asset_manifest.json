@@ -1,0 +1,1267 @@
+{
+  "manifest_version": "1.0",
+  "project": "START AGAIN",
+  "character_id": "npc_hanh",
+  "npc_code": "NPC-003",
+  "display_name": "Cô Hạnh",
+  "role": "Market Coordinator",
+  "extraction_batch": "Official Cô Hạnh image asset extraction — 2026-12-08",
+  "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+  "source_original_path": "D:/Saved Games/download/Bảng nhân vật pixel art Cô Hạnh.png",
+  "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
+  "source_analysis": "StartAgain_Assets/09_Reports/official_hanh_image_analysis_before_extraction.md",
+  "palette_samples": "StartAgain_Assets/07_Processed_Assets/hanh_official_source_working/hanh_official_palette_samples.json",
+  "contact_sheets": [
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_dialogue_portraits_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_turnaround_cutouts_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_additional_poses_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_props_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_vfx_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_turnaround_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_expressions_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_palette_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_animation_reference_rows_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_additional_poses_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_props_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_vfx_reference_v01.png"
+  ],
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/hanh_official_source_working/extract_hanh_official_assets.ps1",
+  "segmentation_parameters": {
+    "props_and_vfx_policy": "all source components retained for effect icons; largest component retained for props",
+    "maximum_channel_chroma": 40,
+    "detached_effect_policy": "largest character component retained for expression portraits",
+    "background_connectivity": "4-connected perimeter flood",
+    "character_foreground_connectivity": "8-connected largest component",
+    "minimum_channel": 150
+  },
+  "overall_status": "REVIEW",
+  "asset_set_counts": {
+    "opaque_reference_panels": 7,
+    "dialogue_portraits": 9,
+    "prop_cutouts": 7,
+    "total": 35,
+    "turnaround_cutouts": 4,
+    "additional_pose_cutouts": 3,
+    "vfx_icon_cutouts": 5
+  },
+  "assets": [
+    {
+      "asset_id": "HANH-PORTRAIT-OFFICIAL-01",
+      "asset_name": "character_hanh_bustup_official_v01.png",
+      "asset_type": "bust-up dialogue portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 56,
+        "height": 376,
+        "width": 360,
+        "y": 620
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/Hanh/character_hanh_bustup_official_v01.png",
+      "output_dimensions": [
+        360,
+        376
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Lower torso is clipped by the source panel.",
+      "observed_content": "Official three-quarter bust portrait",
+      "mask_pixels_retained": 85003,
+      "background_pixels_removed": 50357,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 85003
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-01",
+      "asset_name": "character_hanh_expression_01_serious_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 810,
+        "height": 160,
+        "width": 150,
+        "y": 52
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_01_serious_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Serious, concerned expression",
+      "mask_pixels_retained": 14677,
+      "background_pixels_removed": 9323,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 14677
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-02",
+      "asset_name": "character_hanh_expression_02_gentle_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 986,
+        "height": 160,
+        "width": 150,
+        "y": 52
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_02_gentle_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Gentle expression with a slight smile",
+      "mask_pixels_retained": 15267,
+      "background_pixels_removed": 8733,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 15267
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-03",
+      "asset_name": "character_hanh_expression_03_laughing_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1162,
+        "height": 160,
+        "width": 150,
+        "y": 52
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_03_laughing_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Closed-eye laughing expression",
+      "mask_pixels_retained": 15598,
+      "background_pixels_removed": 8402,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 15598
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-04",
+      "asset_name": "character_hanh_expression_04_speaking_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1332,
+        "height": 160,
+        "width": 150,
+        "y": 52
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_04_speaking_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Largest-component mask omits detached annotation marks.",
+      "observed_content": "Open-mouth expression; detached exclamation mark remains in source panel",
+      "mask_pixels_retained": 15185,
+      "background_pixels_removed": 8815,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 15185
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-05",
+      "asset_name": "character_hanh_expression_05_worried_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 810,
+        "height": 160,
+        "width": 150,
+        "y": 224
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_05_worried_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Worried expression",
+      "mask_pixels_retained": 15017,
+      "background_pixels_removed": 8983,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 15017
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-06",
+      "asset_name": "character_hanh_expression_06_startled_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 986,
+        "height": 160,
+        "width": 150,
+        "y": 224
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_06_startled_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Largest-component mask omits detached annotation marks.",
+      "observed_content": "Open-mouth startled expression; detached exclamation mark remains in source panel",
+      "mask_pixels_retained": 14925,
+      "background_pixels_removed": 9075,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 14925
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-07",
+      "asset_name": "character_hanh_expression_07_tired_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1162,
+        "height": 160,
+        "width": 150,
+        "y": 224
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_07_tired_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Eyes-closed tired expression",
+      "mask_pixels_retained": 13445,
+      "background_pixels_removed": 10555,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 13445
+    },
+    {
+      "asset_id": "HANH-EXPRESSION-08",
+      "asset_name": "character_hanh_expression_08_thoughtful_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1332,
+        "height": 160,
+        "width": 150,
+        "y": 224
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_08_thoughtful_official_v01.png",
+      "output_dimensions": [
+        150,
+        160
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Largest-component mask omits detached annotation marks.",
+      "observed_content": "Chin-resting thoughtful expression; speech bubble remains in source panel",
+      "mask_pixels_retained": 13403,
+      "background_pixels_removed": 10597,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 13403
+    },
+    {
+      "asset_id": "HANH-SPRITE-FRONT",
+      "asset_name": "character_hanh_standing_front_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 103,
+        "height": 277,
+        "width": 128,
+        "y": 80
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_front_official_v01.png",
+      "output_dimensions": [
+        128,
+        277
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing",
+        "Ignored 2 top crop rows to remove unrelated title-bar residue; retained source RGB unchanged."
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The title bar intrudes by two source rows at the top of this crop; those rows are masked without reconstructing hidden pixels.The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Front view with purple blouse and tote bag",
+      "mask_pixels_retained": 19649,
+      "background_pixels_removed": 15807,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 19874
+    },
+    {
+      "asset_id": "HANH-SPRITE-RIGHT",
+      "asset_name": "character_hanh_standing_right_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 267,
+        "height": 277,
+        "width": 130,
+        "y": 80
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_right_official_v01.png",
+      "output_dimensions": [
+        130,
+        277
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Right-facing side view",
+      "mask_pixels_retained": 15911,
+      "background_pixels_removed": 20099,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 15911
+    },
+    {
+      "asset_id": "HANH-SPRITE-BACK",
+      "asset_name": "character_hanh_standing_back_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 430,
+        "height": 277,
+        "width": 122,
+        "y": 80
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_back_official_v01.png",
+      "output_dimensions": [
+        122,
+        277
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Back view with tied bun and shoulder tote",
+      "mask_pixels_retained": 18981,
+      "background_pixels_removed": 14813,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 18981
+    },
+    {
+      "asset_id": "HANH-SPRITE-LEFT",
+      "asset_name": "character_hanh_standing_left_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 598,
+        "height": 277,
+        "width": 125,
+        "y": 80
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_left_official_v01.png",
+      "output_dimensions": [
+        125,
+        277
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Left-facing side view",
+      "mask_pixels_retained": 15300,
+      "background_pixels_removed": 19325,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 15300
+    },
+    {
+      "asset_id": "HANH-POSE-01",
+      "asset_name": "character_hanh_pose_01_carrying_produce_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1214,
+        "height": 220,
+        "width": 105,
+        "y": 439
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_pose_01_carrying_produce_official_v01.png",
+      "output_dimensions": [
+        105,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Carrying a basket of produce",
+      "mask_pixels_retained": 11231,
+      "background_pixels_removed": 11869,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 11231
+    },
+    {
+      "asset_id": "HANH-POSE-02",
+      "asset_name": "character_hanh_pose_02_checking_clipboard_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1318,
+        "height": 220,
+        "width": 102,
+        "y": 439
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_pose_02_checking_clipboard_official_v01.png",
+      "output_dimensions": [
+        102,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Checking a clipboard",
+      "mask_pixels_retained": 10680,
+      "background_pixels_removed": 11760,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 10680
+    },
+    {
+      "asset_id": "HANH-POSE-03",
+      "asset_name": "character_hanh_pose_03_folded_arms_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1420,
+        "height": 220,
+        "width": 98,
+        "y": 439
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_pose_03_folded_arms_official_v01.png",
+      "output_dimensions": [
+        98,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Standing with folded arms",
+      "mask_pixels_retained": 9974,
+      "background_pixels_removed": 11586,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 9974
+    },
+    {
+      "asset_id": "HANH-PROP-01",
+      "asset_name": "prop_hanh_produce_basket_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1214,
+        "height": 77,
+        "width": 86,
+        "y": 715
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_produce_basket_official_v01.png",
+      "output_dimensions": [
+        86,
+        77
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Woven basket with produce",
+      "mask_pixels_retained": 3601,
+      "background_pixels_removed": 3021,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3601
+    },
+    {
+      "asset_id": "HANH-PROP-02",
+      "asset_name": "prop_hanh_clipboard_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1297,
+        "height": 76,
+        "width": 75,
+        "y": 715
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_clipboard_official_v01.png",
+      "output_dimensions": [
+        75,
+        76
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Clipboard with paper",
+      "mask_pixels_retained": 2939,
+      "background_pixels_removed": 2761,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2939
+    },
+    {
+      "asset_id": "HANH-PROP-03",
+      "asset_name": "prop_hanh_tote_bag_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1368,
+        "height": 85,
+        "width": 74,
+        "y": 706
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_tote_bag_official_v01.png",
+      "output_dimensions": [
+        74,
+        85
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Light tote bag with a leaf mark",
+      "mask_pixels_retained": 3362,
+      "background_pixels_removed": 2928,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 3362
+    },
+    {
+      "asset_id": "HANH-PROP-04",
+      "asset_name": "prop_hanh_paper_stack_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1448,
+        "height": 76,
+        "width": 68,
+        "y": 715
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_paper_stack_official_v01.png",
+      "output_dimensions": [
+        68,
+        76
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Stack of papers",
+      "mask_pixels_retained": 3334,
+      "background_pixels_removed": 1834,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3334
+    },
+    {
+      "asset_id": "HANH-PROP-05",
+      "asset_name": "prop_hanh_conical_hat_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1213,
+        "height": 76,
+        "width": 96,
+        "y": 795
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_conical_hat_official_v01.png",
+      "output_dimensions": [
+        96,
+        76
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Conical hat",
+      "mask_pixels_retained": 3836,
+      "background_pixels_removed": 3460,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 3836
+    },
+    {
+      "asset_id": "HANH-PROP-06",
+      "asset_name": "prop_hanh_leafy_greens_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1322,
+        "height": 76,
+        "width": 70,
+        "y": 795
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_leafy_greens_official_v01.png",
+      "output_dimensions": [
+        70,
+        76
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Leafy greens",
+      "mask_pixels_retained": 2986,
+      "background_pixels_removed": 2334,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2986
+    },
+    {
+      "asset_id": "HANH-PROP-07",
+      "asset_name": "prop_hanh_produce_crate_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1403,
+        "height": 78,
+        "width": 115,
+        "y": 795
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_produce_crate_official_v01.png",
+      "output_dimensions": [
+        115,
+        78
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Wooden crate with produce",
+      "mask_pixels_retained": 4332,
+      "background_pixels_removed": 4638,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 4332
+    },
+    {
+      "asset_id": "HANH-VFX-01",
+      "asset_name": "vfx_hanh_dialogue_bubble_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1221,
+        "height": 60,
+        "width": 70,
+        "y": 929
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_dialogue_bubble_official_v01.png",
+      "output_dimensions": [
+        70,
+        60
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Dialogue bubble",
+      "mask_pixels_retained": 1715,
+      "background_pixels_removed": 2485,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1715
+    },
+    {
+      "asset_id": "HANH-VFX-02",
+      "asset_name": "vfx_hanh_question_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1290,
+        "height": 62,
+        "width": 58,
+        "y": 925
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_question_mark_official_v01.png",
+      "output_dimensions": [
+        58,
+        62
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Question mark",
+      "mask_pixels_retained": 1074,
+      "background_pixels_removed": 2522,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1074
+    },
+    {
+      "asset_id": "HANH-VFX-03",
+      "asset_name": "vfx_hanh_exclamation_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1348,
+        "height": 65,
+        "width": 38,
+        "y": 924
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_exclamation_mark_official_v01.png",
+      "output_dimensions": [
+        38,
+        65
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Exclamation mark",
+      "mask_pixels_retained": 699,
+      "background_pixels_removed": 1771,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 533
+    },
+    {
+      "asset_id": "HANH-VFX-04",
+      "asset_name": "vfx_hanh_sparkles_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1391,
+        "height": 64,
+        "width": 67,
+        "y": 925
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_sparkles_official_v01.png",
+      "output_dimensions": [
+        67,
+        64
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Sparkles",
+      "mask_pixels_retained": 849,
+      "background_pixels_removed": 3439,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 397
+    },
+    {
+      "asset_id": "HANH-VFX-05",
+      "asset_name": "vfx_hanh_location_pin_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1458,
+        "height": 66,
+        "width": 57,
+        "y": 923
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_location_pin_official_v01.png",
+      "output_dimensions": [
+        57,
+        66
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Location pin",
+      "mask_pixels_retained": 1453,
+      "background_pixels_removed": 2309,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1453
+    },
+    {
+      "asset_id": "HANH-REF-TURNAROUND",
+      "asset_name": "character_hanh_turnaround_reference_v01.png",
+      "asset_type": "turnaround reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 15,
+        "height": 354,
+        "width": 750,
+        "y": 40
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_turnaround_reference_v01.png",
+      "output_dimensions": [
+        750,
+        354
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with title, labels, border, and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "HANH-REF-EXPRESSIONS",
+      "asset_name": "character_hanh_expressions_reference_v01.png",
+      "asset_type": "expressions reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 782,
+        "height": 375,
+        "width": 738,
+        "y": 18
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expressions_reference_v01.png",
+      "output_dimensions": [
+        738,
+        375
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with eight existing expressions and annotation marks; reference only."
+    },
+    {
+      "asset_id": "HANH-REF-PALETTE",
+      "asset_name": "reference_hanh_color_palette_source_panel.png",
+      "asset_type": "color palette reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 15,
+        "height": 206,
+        "width": 468,
+        "y": 398
+      },
+      "output_file": "StartAgain_Assets/07_Processed_Assets/Hanh/reference_hanh_color_palette_source_panel.png",
+      "output_dimensions": [
+        468,
+        206
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque source panel; printed hex labels are transcribed separately."
+    },
+    {
+      "asset_id": "HANH-REF-ANIMATION",
+      "asset_name": "character_hanh_animation_rows_reference_v01.png",
+      "asset_type": "animation examples reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 488,
+        "height": 600,
+        "width": 709,
+        "y": 398
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_animation_rows_reference_v01.png",
+      "output_dimensions": [
+        709,
+        600
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Rows stay intact; exact frame rectangles, timing, pivots, and runtime frame size are unspecified."
+    },
+    {
+      "asset_id": "HANH-REF-POSES",
+      "asset_name": "character_hanh_additional_poses_reference_v01.png",
+      "asset_type": "additional poses reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1204,
+        "height": 267,
+        "width": 316,
+        "y": 398
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_additional_poses_reference_v01.png",
+      "output_dimensions": [
+        316,
+        267
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Three supplied poses remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "HANH-REF-PROPS",
+      "asset_name": "prop_hanh_items_reference_v01.png",
+      "asset_type": "props reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1204,
+        "height": 214,
+        "width": 316,
+        "y": 676
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_items_reference_v01.png",
+      "output_dimensions": [
+        316,
+        214
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Seven supplied items remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "HANH-REF-VFX",
+      "asset_name": "vfx_hanh_effects_reference_v01.png",
+      "asset_type": "VFX reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1204,
+        "height": 106,
+        "width": 316,
+        "y": 891
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_effects_reference_v01.png",
+      "output_dimensions": [
+        316,
+        106
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five supplied effects remain intact in the labeled source panel."
+    }
+  ]
+}
+

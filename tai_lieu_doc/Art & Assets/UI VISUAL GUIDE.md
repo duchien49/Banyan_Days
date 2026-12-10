@@ -36,10 +36,18 @@ UI hiện đại, gọn và gần đời sống; gợi bảng ghi/chứng từ v
 | HUD/objective | Mục tiêu gần và trạng thái ca | Không che nhân vật/quầy |
 | Interaction hint | Hành động và phím/nút | Có icon/nhãn; hiển thị khi khả dụng |
 | Order/recipe panel | Yêu cầu, giá/chi phí và trạng thái | Không chỉ dựa vào màu |
-| Dialogue/choice | Tên người nói, nội dung, lựa chọn | Focus bàn phím rõ; consent không được chọn sẵn |
+| Dialogue/choice | Portrait nhân vật đang nói, tên người nói, nội dung, lựa chọn | Focus bàn phím rõ; consent không được chọn sẵn; portrait không che mặt bằng panel/text |
 | Shift summary | Đơn, doanh thu, chi phí, số dư/tồn kho | Phân biệt tổng và từng khoản |
 | Menu/pause/save | New/Continue/Pause, trạng thái lưu | Thao tác phá hủy cần xác nhận theo GDD |
 | Toast/status | Thành công, cảnh báo, lỗi | Có nội dung nguyên nhân/hệ quả, tự đóng chỉ khi an toàn |
+
+### Dialogue portrait
+
+- Dialogue presentation ưu tiên portrait bán thân cho nhân vật có tên đang nói, bắt đầu với Minh và Thu. Khách hàng không tên không cần portrait riêng.
+- Baseline concept hiện tại là portrait trong suốt 112 × 160 px trên viewport 480 × 270. Đây là kích thước sản xuất thử, cần kiểm tra runtime và bố cục trước khi khóa kỹ thuật.
+- Portrait dùng trạng thái biểu cảm có chủ đích theo node thoại. Giữ silhouette, crop, ánh sáng và trang phục; chỉ thay các nét mặt cần thiết.
+- Có thể cho panel thoại phủ phần thân dưới. Vùng mắt/mặt phải luôn thoáng; tên, câu thoại và choices là text/UI riêng, không vẽ vào PNG.
+- Reference hội thoại của người dùng là tham chiếu phân cấp trình bày, không phải chỉ dẫn đổi Art Direction sang anime hoặc sao chép UI trong ảnh.
 
 ## 5. Input và accessibility
 

@@ -1,0 +1,170 @@
+[
+  {
+    "printed": "#2E2F4A",
+    "y": 485,
+    "label": "LAM-NAVY-DARK",
+    "x": 60,
+    "sampled_rgb": [
+      68,
+      71,
+      91
+    ],
+    "sampled_hex": "#44475B",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#3F4A6B",
+    "y": 485,
+    "label": "LAM-NAVY-MID",
+    "x": 132,
+    "sampled_rgb": [
+      82,
+      92,
+      117
+    ],
+    "sampled_hex": "#525C75",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#6B7A9E",
+    "y": 485,
+    "label": "LAM-SLATE",
+    "x": 204,
+    "sampled_rgb": [
+      110,
+      123,
+      150
+    ],
+    "sampled_hex": "#6E7B96",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#A8B2C8",
+    "y": 485,
+    "label": "LAM-BLUE-GRAY-LIGHT",
+    "x": 278,
+    "sampled_rgb": [
+      188,
+      193,
+      208
+    ],
+    "sampled_hex": "#BCC1D0",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#D6D9E6",
+    "y": 485,
+    "label": "LAM-PALE-GRAY",
+    "x": 350,
+    "sampled_rgb": [
+      220,
+      220,
+      224
+    ],
+    "sampled_hex": "#DCDCE0",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#2B2B2B",
+    "y": 485,
+    "label": "LAM-CHARCOAL",
+    "x": 426,
+    "sampled_rgb": [
+      58,
+      58,
+      58
+    ],
+    "sampled_hex": "#3A3A3A",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#8B735F",
+    "y": 562,
+    "label": "LAM-WARM-BROWN",
+    "x": 60,
+    "sampled_rgb": [
+      154,
+      125,
+      103
+    ],
+    "sampled_hex": "#9A7D67",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#B3997A",
+    "y": 562,
+    "label": "LAM-SAND",
+    "x": 132,
+    "sampled_rgb": [
+      206,
+      177,
+      149
+    ],
+    "sampled_hex": "#CEB195",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#E3DCC4",
+    "y": 562,
+    "label": "LAM-KHAKI-LIGHT",
+    "x": 204,
+    "sampled_rgb": [
+      239,
+      227,
+      206
+    ],
+    "sampled_hex": "#EFE3CE",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#7ABF6B",
+    "y": 562,
+    "label": "LAM-GREEN-ACCENT",
+    "x": 278,
+    "sampled_rgb": [
+      135,
+      141,
+      115
+    ],
+    "sampled_hex": "#878D73",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#9E5F5F",
+    "y": 562,
+    "label": "LAM-RED-ACCENT",
+    "x": 350,
+    "sampled_rgb": [
+      162,
+      109,
+      106
+    ],
+    "sampled_hex": "#A26D6A",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#B0B0B0",
+    "y": 562,
+    "label": "LAM-GRAY",
+    "x": 426,
+    "sampled_rgb": [
+      183,
+      182,
+      183
+    ],
+    "sampled_hex": "#B7B6B7",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  }
+]
