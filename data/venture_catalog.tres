@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/venture_catalog.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+content_version = "mvp-1"
+start_balance = 30000000
+ingredients = {
+"tea": {"name": "Trà", "cost": 20000},
+"milk": {"name": "Sữa", "cost": 25000},
+"fruit": {"name": "Trái cây", "cost": 30000},
+"sugar": {"name": "Đường", "cost": 5000}
+}
+recipes = {
+"milk_tea": {"name": "Trà sữa", "items": {"tea": 1, "milk": 1, "sugar": 1}},
+"fruit_tea": {"name": "Trà trái cây", "items": {"tea": 1, "fruit": 1, "sugar": 1}}
+}
+orders = [{
+"id": "order_01", "recipe": "milk_tea", "price": 65000, "request": "Khách muốn một ly trà sữa."
+}, {
+"id": "order_02", "recipe": "fruit_tea", "price": 70000, "request": "Khách muốn một ly trà trái cây."
+}, {
+"id": "order_03", "recipe": "milk_tea", "price": 65000, "request": "Khách muốn thêm một ly trà sữa."
+}]

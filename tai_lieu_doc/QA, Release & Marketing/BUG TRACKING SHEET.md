@@ -1,4 +1,4 @@
-# BUG TRACKING SHEET — START AGAIN
+# BUG TRACKING SHEET — Banyan Days
 
 ## Thông tin bảng
 
@@ -6,7 +6,7 @@
 | :--- | :--- |
 | Phiên bản | 1.0 |
 | Cập nhật | 02/12/2026 |
-| Trạng thái | Bảng theo dõi dạng Markdown; chưa có test run hoặc defect gameplay xác nhận |
+| Trạng thái | Đã chạy kiểm thử MVP tự động và smoke-check Windows cục bộ |
 | Quy trình | [QA Test Plan](QA%20TEST%20PLAN.md), [Test Case / Test Checklist](TEST%20CASE%20TEST%20CHECKLIST.md) |
 
 ## 1. Quy tắc ghi bug
@@ -25,17 +25,18 @@
 
 ## 3. Defect register
 
-Chưa có gameplay defect nào được xác nhận bởi test run. Để bảng trống cho defect thực tế; blocker môi trường hiện tại được tách riêng bên dưới.
+Lỗi export đầu tiên được ghi dưới đây. Chưa ghi nhận lỗi gameplay qua bộ test tự động.
 
 | Bug ID | Build / revision | Title | Repro steps | Expected / actual | Severity / priority | Status | Owner | Evidence / workaround | Verify build |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| BUG-001 | 0.1.0, bản export đầu trong working tree | Export thiếu script phụ thuộc | Export preset chỉ chọn scene rồi mở bản xuất | Mong đợi menu chạy, thực tế lỗi preload | S1 / P1 | CLOSED | Codex trong phiên | Chuyển preset sang all_resources và loại test/công cụ | Debug/release bản sao sạch, 63 kiểm tra đạt |
 
 ## 4. Blocker môi trường đã quan sát (không phải bug gameplay đã test)
 
 | ID | Mô tả | Tác động | Trạng thái | Điều kiện gỡ |
 | :--- | :--- | :--- | :--- | :--- |
-| ENV-001 | Root có thư mục tên project.godot chứa temp.gd rỗng, không phải project configuration file hợp lệ | Không thể chạy test production project tại root | OPEN / BLOCKED | Repo maintainer kiểm kê và quyết định xử lý tên thư mục; sau đó tạo/mở project hợp lệ |
-| ENV-002 | Art prototype source có nhưng báo cáo ghi chưa chạy runtime test | Chưa có bằng chứng import/readability/input trong Godot | OPEN / NOT VERIFIED | Engine version được chọn; chạy checklist prototype và lưu kết quả |
+| ENV-001 | Root từng có thư mục project.godot chứa temp.gd | Từng chặn project root | CLOSED | Placeholder được giữ tại project_placeholder, project root đã chạy |
+| ENV-002 | Art prototype từng chưa được chạy | Cần bằng chứng import và render | CLOSED / LOCAL | Xem báo cáo rà soát trước và báo cáo triển khai MVP |
 
 ## 5. Mẫu bug report mới
 

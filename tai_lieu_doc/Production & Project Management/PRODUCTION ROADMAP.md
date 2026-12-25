@@ -5,7 +5,7 @@
 | Thuộc tính | Nội dung |
 | :--- | :--- |
 | Phiên bản | 1.0 |
-| Cập nhật | 02/12/2026 |
+| Cập nhật | 24/12/2026 |
 | Trạng thái | Milestone được tái xác nhận theo dependency; chưa có ngày lịch |
 | Cơ sở | [MVP Scope](../Game%20Vision%20%26%20Game%20Design/MVP%20SCOPE%20DOCUMENT.md), [Production Board](PRODUCTION%20BOARD.md) |
 
@@ -17,14 +17,14 @@ Roadmap dùng milestone có cổng nghiệm thu thay cho ngày tháng. Hiện ch
 
 | ID | Milestone | Phạm vi / đầu ra | Điều kiện hoàn thành | Trạng thái hiện tại | Gate tiếp theo |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| M0 | Production baseline & unblock | Owner/capacity/scope được xác nhận; xử lý xung đột thư mục project.godot; chốt phiên bản engine, branch và lịch review | Project production mở được từ root; baseline scope và owner được ghi; repo có điểm khôi phục được review | IN PROGRESS — tài liệu có, project/owner chưa | M1 |
-| M1 | Technical foundation | App shell, main menu, scene host, RunState khởi tạo, player movement/interact trong hub | Project chạy trong editor; di chuyển/tương tác hoạt động; không có lỗi chặn; branch/review flow dùng được | NOT STARTED | M2 |
-| M2 | Business core loop | Venture prep; hai recipe; stock/purchase; ba authored order; shift summary | Từ chuẩn bị đến đóng ca chạy được; invariants tiền/kho/order đúng; người chơi hiểu quyết định | NOT STARTED | M3 |
-| M3 | Narrative & persistence slice | Objective MVP, dialogue Thu, clue/consent, objective tiếp theo; save/continue/backup | Beat mở quầy đến manh mối hoàn tất; save/reload khôi phục đúng; lỗi không ghi đè save hợp lệ | NOT STARTED | M4 |
-| M4 | Art/UI integration | Asset MVP, Camera A, palette, UI, animation cần thiết, input/focus; chọn prototype test matrix | Build đại diện được kiểm tra readability/scale; asset đạt checklist; không thêm VFX nếu không có nhu cầu | NOT STARTED | M5 |
-| M5 | QA, playtest & MVP handoff | Chạy Test Case, triage defect, playtest, sửa blocker, smoke-check/export candidate và lưu evidence | Tất cả MUST HAVE PASS hoặc waiver; không có S0/S1 mở; build/revision, môi trường, bug và feedback có log | NOT STARTED | Đánh giá MVP / quyết định scope tiếp |
+| M0 | Production baseline & unblock | Project root, engine và baseline MVP | Project mở và baseline ghi nhận | TECH DONE — Godot 4.5.1, nhánh develop; capacity/lịch còn mở | M1 |
+| M1 | Technical foundation | Menu, RunState, hub, di chuyển/tương tác | Project chạy, movement và collision được kiểm tra | IMPLEMENTED — kiểm tra tự động đạt | M2 |
+| M2 | Business core loop | Nhập hàng, 2 recipe, 3 order, tổng kết | Giao dịch và tổng kết đúng | IMPLEMENTED — kiểm tra tự động đạt; cần playtest cân bằng | M3 |
+| M3 | Narrative & persistence slice | Thu, consent, clue, objective, save/backup | Luồng hoàn tất và khôi phục được | IMPLEMENTED — kiểm tra tự động đạt | M4 |
+| M4 | Art/UI integration | Camera A, palette, sprite và UI | Kiểm tra readability, scale và checklist asset | REVIEW — đã render và kiểm tra ảnh; cần duyệt art và playtest | M5 |
+| M5 | QA, playtest & MVP handoff | Test, triage, playtest, export candidate | MUST HAVE PASS hoặc waiver, không S0/S1 mở | PARTIAL — 63 kiểm tra và export cục bộ đạt; chờ playtest và máy sạch | Đánh giá MVP / quyết định scope tiếp |
 
-M0 chưa được xem là hoàn tất chỉ vì tài liệu đã có. Điều kiện project hợp lệ và owner là blocker trước implementation. Thứ tự M2/M3 có thể phát triển xen kẽ sau M1, nhưng M5 cần tích hợp đủ các luồng.
+M0 đã gỡ xung đột project root và khóa phiên bản thử nghiệm. Lịch cam kết, ngân sách và capacity vẫn cần chủ dự án xác nhận. M4 và M5 còn cổng duyệt art, playtest và kiểm tra máy độc lập. Xem báo cáo triển khai để biết bằng chứng.
 
 Public store page, campaign marketing và vận hành sau launch không nằm trong M5. Các việc đó chỉ mở bằng quyết định riêng sau khi platform, build purpose, budget và owner được xác nhận; xem [Store Page Specification](../QA,%20Release%20%26%20Marketing/STORE%20PAGE%20SPECIFICATION.md), [Marketing Asset Plan](../QA,%20Release%20%26%20Marketing/MARKETING%20ASSET%20PLAN.md) và [Post-Launch Plan](../QA,%20Release%20%26%20Marketing/POST-LAUNCH%20PLAN.md).
 

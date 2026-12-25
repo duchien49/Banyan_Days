@@ -5,7 +5,7 @@
 | Thuộc tính | Nội dung |
 | :--- | :--- |
 | Phiên bản | 1.0 |
-| Trạng thái | Kiến trúc MVP đề xuất; chưa có implementation production |
+| Trạng thái | Lát cắt MVP đã triển khai; các service được giữ gọn theo phạm vi hiện tại |
 | Ngày cập nhật | 01/12/2026 |
 | Nguồn gameplay | GAME SYSTEM.md |
 | Nguồn scope | MVP SCOPE DOCUMENT.md |
@@ -21,6 +21,8 @@
 7. Tổ chức theo trách nhiệm MVP; không dựng module cho hệ thống ngoài scope.
 
 ## 2. Sơ đồ runtime
+
+Trong bản thử hiện tại, main.gd giữ RunState và điều phối giao diện. run_state.gd xử lý giao dịch, đơn và lựa chọn; save_store.gd và settings_store.gd xử lý lưu trữ. Catalog là data/venture_catalog.tres.
 
     AppRoot
     ├── AppFlow

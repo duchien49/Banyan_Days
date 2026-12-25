@@ -5,7 +5,7 @@
 | Thuộc tính | Nội dung |
 | :--- | :--- |
 | Phiên bản | 1.0 |
-| Trạng thái | Baseline hành vi và schema; chưa có code SaveService production |
+| Trạng thái | Schema 1 được triển khai trong scripts/managers/save_store.gd và kiểm thử tự động |
 | Ngày cập nhật | 01/12/2026 |
 | Phạm vi | Một run save cục bộ, Continue, autosave, backup, migration và Settings |
 
