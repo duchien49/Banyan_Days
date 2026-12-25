@@ -16,6 +16,17 @@ Thư viện hiện nằm trong StartAgain_Assets. Bản gốc được lưu ở 
 
 Nguyên mẫu Godot trong Prototype/GodotArtStyle vẽ bố cục bằng GDScript và đã chạy headless với Godot 4.5.1. Kết quả này không xác nhận chất lượng hình ảnh hoặc việc tích hợp thư viện sprite.
 
+## Runtime MVP — cập nhật 24/12/2026
+
+| ID | Đầu ra | Trạng thái |
+|---|---|---|
+| CHR-MINH-001 / ANM-MINH-001 | Sprite Minh idle, walk, interact tại assets/characters/spritesheets | Review — sprite nguyên bản cho bản thử nghiệm, đã import và chạy |
+| CHR-THU-001 / ANM-THU-001 | Sprite Thu idle, talk tại assets/characters/spritesheets | Review — đã tích hợp, cần duyệt mỹ thuật |
+| ENV-TILE-001 / ENV-STALL-001 / ENV-HOME-001 / ENV-COMMUNITY-001 | Cảnh chợ vẽ bằng GDScript trong market_world.gd | Review — cảnh thử nghiệm, chưa phải bộ tile production |
+| UI-HUD-001 / UI-ORDER-001 / UI-DIALOGUE-001 / UI-SUMMARY-001 / UI-MENU-001 | Giao diện trong main.gd | Review — đã render, cần playtest |
+
+Bảng bên dưới ghi baseline thư viện và kế hoạch ban đầu. Các sprite mới được tạo từ tools/generate_pixel_assets.gd, không thay thế hay ghi đè ảnh tham chiếu. Xem nguồn và cấu trúc frame tại assets/characters/spritesheets/README.md.
+
 ## 2. Registry MVP
 
 | Asset ID | Tên/đầu ra | Nhóm | Ưu tiên | Vị trí hoặc đích | Trạng thái |

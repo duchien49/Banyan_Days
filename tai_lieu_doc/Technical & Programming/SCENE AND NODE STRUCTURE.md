@@ -38,7 +38,7 @@
       assets/
       data/
 
-Đây là chuẩn đặt mới; thư mục placeholder hiện có ở root chưa phải project Godot. Khi khởi tạo thật, đối chiếu Technical Design và giữ thư mục đã kiểm kê.
+Đây là chuẩn cho scene mới. Project root hiện mở được với Godot 4.5.1; giữ các thư mục placeholder đã kiểm kê.
 
 ## 2. Main scene
 
@@ -118,7 +118,7 @@ Order/recipe, venture prep, shift summary, pause/settings là scene Control riê
 
 ## 6. Tình trạng hiện tại
 
-Thư mục root scenes/ và scripts/ hiện chỉ có temp.txt 0 byte; chưa có scene tree production. Art prototype riêng trong tai_lieu_doc/Art & Assets/Prototype/GodotArtStyle không phải main scene của game.
+Scene chính là scenes/main/Main.tscn. scripts/managers/main.gd điều phối UI và run, scripts/player/market_world.gd hiển thị chợ và xử lý di chuyển. Art prototype cũ trong tai_lieu_doc/Art & Assets/Prototype/GodotArtStyle được giữ riêng.
 
 ---
 

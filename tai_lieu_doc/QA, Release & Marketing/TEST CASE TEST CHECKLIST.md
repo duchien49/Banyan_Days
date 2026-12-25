@@ -6,10 +6,12 @@
 | :--- | :--- |
 | Phiên bản | 1.0 |
 | Cập nhật | 02/12/2026 |
-| Trạng thái | Test cases dựa trên MVP; tất cả đang NOT RUN |
+| Trạng thái | Kiểm thử tự động đạt 63 kiểm tra; các bước nghiệm thu thủ công còn NOT RUN |
 | Hướng dẫn | [QA Test Plan](QA%20TEST%20PLAN.md), [Bug Tracking Sheet](BUG%20TRACKING%20SHEET.md) |
 
 **Quy ước trạng thái:** NOT RUN, PASS, FAIL, BLOCKED, N/A. Chỉ chọn PASS/FAIL sau khi có build/revision và ghi evidence. Ước lượng giá, thời lượng và số dư phải lấy từ data đã duyệt, không tự đặt trong case.
+
+Bằng chứng tự động trên source và Windows debug/release được ghi tại [MVP Implementation Report](MVP%20IMPLEMENTATION%20REPORT.md). Bảng dưới theo dõi nghiệm thu thủ công trên máy độc lập.
 
 ## 1. Test case register
 

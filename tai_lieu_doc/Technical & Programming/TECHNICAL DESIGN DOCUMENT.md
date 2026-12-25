@@ -5,9 +5,9 @@
 | Thuộc tính | Nội dung |
 | :--- | :--- |
 | Phiên bản | 1.0 |
-| Trạng thái | Baseline kỹ thuật cho MVP; chưa được xác nhận bằng project production chạy thật |
+| Trạng thái | Lát cắt MVP chạy và được kiểm thử bằng Godot 4.5.1 |
 | Ngày cập nhật | 01/12/2026 |
-| Engine | Godot 4.2 trở lên; chọn một bản cụ thể trước khi tạo project |
+| Engine | Godot 4.5.1 stable cho bản thử nghiệm |
 | Ngôn ngữ | GDScript có kiểu tĩnh |
 | Target hiện tại | Prototype desktop offline; Windows là môi trường thử nghiệm, chưa phải cam kết phát hành |
 

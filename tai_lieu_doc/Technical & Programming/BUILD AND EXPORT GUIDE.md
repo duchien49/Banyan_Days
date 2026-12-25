@@ -5,7 +5,7 @@
 | Thuộc tính | Nội dung |
 | :--- | :--- |
 | Phiên bản | 1.0 |
-| Trạng thái | Quy trình chuẩn bị build desktop MVP; chưa thể chạy do production project chưa được khởi tạo |
+| Trạng thái | Preset Windows Desktop đã xuất và smoke-check cục bộ với Godot 4.5.1 |
 | Ngày cập nhật | 01/12/2026 |
 | Nền tảng mục tiêu | Windows desktop trước; nền tảng khác chỉ thêm khi được xác nhận |
 | Engine | Godot 4.x; khóa một phiên bản cụ thể trước khi tạo project production |
@@ -16,7 +16,7 @@ Hướng dẫn tạo bản build có thể chuyển cho người khác chạy, g
 
 ## 2. Điều kiện trước khi export
 
-1. Project production có file project.godot hợp lệ tại thư mục gốc; hiện workspace chỉ có một thư mục tên project.godot chứa placeholder rỗng.
+1. Project production có file project.godot hợp lệ tại thư mục gốc. Placeholder cũ được giữ tại project_placeholder.
 2. Nhóm thống nhất phiên bản Godot 4.x và ghi số phiên bản chính xác trong release note.
 3. Cài Export Templates cùng phiên bản engine.
 4. Dự án mở và chạy được từ Editor; không còn lỗi parse/import nghiêm trọng.

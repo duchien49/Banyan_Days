@@ -6,7 +6,7 @@
 | :--- | :--- |
 | Phiên bản | 1.0 |
 | Cập nhật | 02/12/2026 |
-| Trạng thái | Checklist cho prototype/playtest; chưa có release candidate |
+| Trạng thái | Có build thử nghiệm Windows cục bộ; chưa có public release candidate |
 | Quy trình | [Platform / Build Requirements](PLATFORM%20BUILD%20REQUIREMENTS.md), [QA Test Plan](QA%20TEST%20PLAN.md), [Build & Export Guide](../Technical%20%26%20Programming/BUILD%20AND%20EXPORT%20GUIDE.md) |
 
 ## 1. Phân loại bản phát hành
@@ -15,7 +15,7 @@
 - **Playtest build:** chuyển cho nhóm tester có mục tiêu và feedback channel; chưa phải public launch.
 - **Public release:** chỉ mở checklist công khai sau khi platform, product metadata, quyền asset, support và người duyệt được xác nhận.
 
-Hiện trạng dự án: chưa có production build hoặc platform public đã chọn.
+Hiện trạng dự án: build thử nghiệm Windows đã xuất và smoke-check cục bộ. Platform public chưa được chọn.
 
 ## 2. Trước khi tạo candidate
 

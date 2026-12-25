@@ -1,4 +1,4 @@
-# DECISION LOG — START AGAIN
+# DECISION LOG — Banyan Days
 
 ## Thông tin tài liệu
 
@@ -29,6 +29,9 @@
 | DEC-007 | Không phát sinh khoản chi mới trước khi có cap và người duyệt ngân sách. | Proposed — Budget Plan | Chờ Project Owner | Dùng như kiểm soát tạm thời; cần phê duyệt/điều chỉnh. |
 | DEC-008 | Tên Project Lead, owner theo role, engine version cụ thể và xử lý thư mục project.godot chưa được xác nhận. | Open decision | Chưa có | Action tại [Meeting Notes / Action Items](MEETING%20NOTES%20ACTION%20ITEMS.md); blocker cho M0. |
 | DEC-009 | Desktop/offline là baseline cho MVP test; platform phát hành/store chưa chọn. Store page, public campaign và post-launch ở trạng thái deferred. | Inherited baseline + open decision — Platform/Build Requirements và QA group docs | Chưa có approver | Trước public distribution cần quyết định platform, build matrix, support owner và budget; không chặn chuẩn bị QA nội bộ. |
+| DEC-010 | Giữ nội dung thư mục placeholder cũ tại project_placeholder và tạo project.godot hợp lệ ở root. Dùng Godot 4.5.1 trên develop. | Applied — triển khai phiên 24/12/2026 | Chủ dự án giao quyền triển khai trong phiên | Giải PM-02/03; không di chuyển thư viện ảnh. |
+| DEC-011 | Dùng catalog Godot Resource cho dữ liệu cân bằng, JSON cho run và ConfigFile cho hiển thị. | Applied — triển khai phiên 24/12/2026 | Theo DEC-003 | Thông số chỉ là baseline thử nghiệm; cần playtest trước khi chốt. |
+| DEC-012 | Dùng sprite pixel MVP nguyên bản và cảnh chợ procedural trong bản thử nghiệm. | Applied — triển khai phiên 24/12/2026 | Chờ review mỹ thuật | Giữ nguyên ảnh nguồn; chưa đánh dấu asset Approved. |
 
 ## 3. Mẫu quyết định mới
 
