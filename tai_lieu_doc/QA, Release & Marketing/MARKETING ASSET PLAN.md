@@ -1,4 +1,4 @@
-# MARKETING ASSET PLAN — START AGAIN
+# MARKETING ASSET PLAN — Banyan Days
 
 ## Thông tin tài liệu
 
@@ -8,6 +8,12 @@
 | Cập nhật | 02/12/2026 |
 | Trạng thái | Lập kế hoạch theo stage; chưa sản xuất public marketing assets |
 | Liên kết | [Store Page Specification](STORE%20PAGE%20SPECIFICATION.md), [Asset Registry](../Art%20%26%20Assets/ASSET%20REGISTRY.md), [Release Checklist](RELEASE%20CHECKLIST.md) |
+
+## Nhận diện thương hiệu
+
+- Tên chính thức là Banyan Days.
+- Tagline chính là “A Place to Begin Again.”
+- Tagline marketing phụ là “Build a Life. Rebuild What Matters.”
 
 ## 1. Mục tiêu và nguyên tắc
 

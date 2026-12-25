@@ -1,4 +1,4 @@
-# VERSION CONTROL GUIDE — START AGAIN
+# VERSION CONTROL GUIDE — Banyan Days
 
 ## Thông tin tài liệu
 

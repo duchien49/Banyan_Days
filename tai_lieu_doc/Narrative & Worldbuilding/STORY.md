@@ -1,10 +1,10 @@
-# START AGAIN STORY — STORY DOCUMENT
+# Banyan Days STORY — STORY DOCUMENT
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | Start Again Story — Tuyến đường trở về |
+| Tên tài liệu | Banyan Days Story — Tuyến đường trở về |
 | Phiên bản | 1.2 |
 | Trạng thái | Tuyến truyện chính đã đồng bộ với Game Vision/Core và GDD — Quê Khởi Nghiệp |
 | Ngày cập nhật | 01/12/2026 |
@@ -20,7 +20,7 @@
 | Cấu trúc level | [LOCATION LEVEL DESIGN DOCUMENT.md](LOCATION%20LEVEL%20DESIGN%20DOCUMENT.md) |
 | Phạm vi | Premise, tuyến truyện chính, nhân vật chủ chốt, các bước hé lộ, lựa chọn và kết thúc |
 
-> **Phạm vi canon:** Đây là baseline câu chuyện cho Start Again theo định hướng hiện thực đã chốt. Bản GDD “Quê Khởi Nghiệp” được gửi sau khi Story v1.0 hoàn thành; các ý tưởng nghề và mục tiêu kinh tế trong bản đó đã được phân loại lại theo MVP và đồng bộ tại [GDD - Quê Khởi Nghiệp.md](GDD%20-%20Qu%C3%AA%20Kh%E1%BB%9Fi%20Nghi%E1%BB%87p.md) cùng [Story Integration Document](STORY%20INTEGRATION%20DOCUMENT.md). Quầy đồ uống là hoạt động đại diện duy nhất trong MVP.
+> **Phạm vi canon:** Đây là baseline câu chuyện cho Banyan Days theo định hướng hiện thực đã chốt. Bản GDD “Quê Khởi Nghiệp” được gửi sau khi Story v1.0 hoàn thành; các ý tưởng nghề và mục tiêu kinh tế trong bản đó đã được phân loại lại theo MVP và đồng bộ tại [GDD - Quê Khởi Nghiệp.md](GDD%20-%20Qu%C3%AA%20Kh%E1%BB%9Fi%20Nghi%E1%BB%87p.md) cùng [Story Integration Document](STORY%20INTEGRATION%20DOCUMENT.md). Quầy đồ uống là hoạt động đại diện duy nhất trong MVP.
 
 ---
 
@@ -47,7 +47,7 @@ Câu chuyện bắt đầu bằng mất mát và áp lực, sau đó chuyển d�
 
 ## 3. Canon nền tảng
 
-1. Start Again diễn ra trong một cộng đồng quê hiện đại ở Việt Nam, có khu chợ làm trung tâm. Địa danh cụ thể chưa được chốt; dùng “quê Minh” và “cộng đồng quanh chợ” theo World Building Document.
+1. Banyan Days diễn ra trong một cộng đồng quê hiện đại ở Việt Nam, có khu chợ làm trung tâm. Địa danh cụ thể chưa được chốt; dùng “quê Minh” và “cộng đồng quanh chợ” theo World Building Document.
 2. Minh từng rời quê, học và làm việc trong ngành công nghệ/logistics. Khi còn khó khăn, anh đã làm các công việc liên quan kho vận và giao hàng.
 3. Minh cùng cộng sự xây dựng một công ty cung cấp công cụ điều phối logistics. Công ty phát triển nhanh, sau đó Minh mất quyền kiểm soát trong một thương vụ chuyển nhượng gây tranh cãi.
 4. Mô hình điều phối của công ty được một mạng lưới phân phối khu vực sử dụng hoặc điều chỉnh. Cách chấm ưu tiên theo quy mô đơn hàng và lịch sử giao đúng giờ có thể khiến hộ nhỏ bị xếp sau; độ trễ sau đó lại làm điểm tin cậy của họ thấp hơn.
@@ -232,4 +232,4 @@ Character Document, NPC Database, World Building Document và Location/Level Des
 
 ---
 
-*Hết Start Again Story — Story Document.*
+*Hết Banyan Days Story — Story Document.*

@@ -1,8 +1,8 @@
-# START AGAIN - PROJECT GUIDELINES
+# Banyan Days - PROJECT GUIDELINES
 
 ## 1. Project Overview
 
-Project name: Start Again
+Project name: Banyan Days
 
 Game engine: Godot 4.x
 

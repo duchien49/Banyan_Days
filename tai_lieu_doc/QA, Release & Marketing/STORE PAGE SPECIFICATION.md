@@ -1,4 +1,4 @@
-# STORE PAGE SPECIFICATION — START AGAIN
+# STORE PAGE SPECIFICATION — Banyan Days
 
 ## Trạng thái
 
@@ -8,7 +8,9 @@
 
 | Trường | Trạng thái / nội dung |
 | :--- | :--- |
-| Tên game hiển thị | Start Again (working title; xác nhận thương hiệu/quyền tên trước public use) |
+| Tên game hiển thị | Banyan Days (tên chính thức; xác nhận quyền tên trước public use) |
+| Tagline chính | A Place to Begin Again. |
+| Tagline marketing phụ | Build a Life. Rebuild What Matters. |
 | Platform/store | TBD |
 | Product owner/contact | TBD |
 | Ngày/region phát hành | TBD |

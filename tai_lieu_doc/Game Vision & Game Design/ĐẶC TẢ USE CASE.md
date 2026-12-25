@@ -1,10 +1,10 @@
-# USE CASE SPECIFICATION — START AGAIN
+# USE CASE SPECIFICATION — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | Use Case Specification — Start Again (Đặc tả Use Case) |
+| Tên tài liệu | Use Case Specification — Banyan Days (Đặc tả Use Case) |
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline Use Case cho prototype/MVP |
 | Ngày cập nhật | 01/12/2026 |
@@ -568,4 +568,4 @@ Một nhóm tính năng có thể được đề xuất lại nếu có mục ti
 
 ---
 
-*Hết Use Case Specification — Start Again.*
+*Hết Use Case Specification — Banyan Days.*

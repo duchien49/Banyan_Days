@@ -1,6 +1,6 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference = 'Stop'
-$projectRoot = 'D:\Du_an_Start_Again_devteam\Start_Again'
+$projectRoot = (Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName
 $root = Join-Path $projectRoot 'StartAgain_Assets'
 $sourcePath = Join-Path $root '00_Source_References\Minh\minh_official_sprite_board_2026-12-08.png'
 $sourceRelative = 'StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png'

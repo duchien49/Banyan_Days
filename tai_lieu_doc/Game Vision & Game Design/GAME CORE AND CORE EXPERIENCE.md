@@ -1,10 +1,10 @@
-# GAME CORE & CORE EXPERIENCE — START AGAIN
+# GAME CORE & CORE EXPERIENCE — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | Game Core & Core Experience — Start Again |
+| Tên tài liệu | Game Core & Core Experience — Banyan Days |
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline thiết kế; đã đồng bộ narrative với Story và dùng làm căn cứ cho GDD/Game System |
 | Ngày cập nhật | 01/12/2026 |
@@ -22,7 +22,7 @@
 
 Game Core trả lời ba câu hỏi:
 
-1. Người chơi thường xuyên làm gì trong Start Again?
+1. Người chơi thường xuyên làm gì trong Banyan Days?
 2. Vì sao họ muốn tiếp tục làm những việc đó?
 3. Hành động và quyết định của họ tạo ra thay đổi gì?
 
@@ -30,7 +30,7 @@ Tài liệu này chuyển định hướng trong Game Vision thành một trải
 
 | Tài liệu | Trách nhiệm |
 | :--- | :--- |
-| Game Vision | Vì sao Start Again tồn tại; sản phẩm muốn tạo cảm nhận gì và tuân theo nguyên tắc nào. |
+| Game Vision | Vì sao Banyan Days tồn tại; sản phẩm muốn tạo cảm nhận gì và tuân theo nguyên tắc nào. |
 | Game Core & Core Experience | Người chơi làm gì thường xuyên, gameplay kết nối ra sao và cảm nhận nào cần hình thành. |
 | Story Document | Canon, nhân vật, động lực, sự kiện và nội dung cụ thể của câu chuyện. |
 | Game System / GDD | Luật chơi, dữ liệu, công thức, điều kiện, giao diện và cách các hệ thống phối hợp. |
@@ -43,7 +43,7 @@ Khi tài liệu nguồn mâu thuẫn, baseline của Game Vision được ưu ti
 
 ### 2.1. Core experience statement
 
-**Start Again cho người chơi trở về quê và từng bước gây dựng một cuộc sống mới thông qua con đường khởi nghiệp. Người chơi lựa chọn việc cần làm, thực hiện các hoạt động có mục đích, nhận thấy công sức tạo ra thay đổi trong công việc và cộng đồng, rồi dần khám phá những sự thật hiện thực nằm sau các sự kiện đời thường. Mỗi kết quả giúp họ quyết định bước tiếp theo.**
+**Banyan Days cho người chơi trở về quê và từng bước gây dựng một cuộc sống mới thông qua con đường khởi nghiệp. Người chơi lựa chọn việc cần làm, thực hiện các hoạt động có mục đích, nhận thấy công sức tạo ra thay đổi trong công việc và cộng đồng, rồi dần khám phá những sự thật hiện thực nằm sau các sự kiện đời thường. Mỗi kết quả giúp họ quyết định bước tiếp theo.**
 
 ### 2.2. Lời hứa cốt lõi với người chơi
 
@@ -156,7 +156,7 @@ Không phải mọi lựa chọn đều cần ảnh hưởng toàn bộ cốt tr
 
 ### 6.3. Phạm vi quyền chủ động
 
-Người chơi được quyết định thứ tự và cách tiếp cận một số mục tiêu, cách phân bổ nguồn lực và phản ứng trước các tình huống. Game vẫn kiểm soát luật chơi, điều kiện khả thi và nội dung được viết. Start Again không hứa hẹn mô phỏng cuộc sống hoàn toàn tự do hay thế giới mở không giới hạn.
+Người chơi được quyết định thứ tự và cách tiếp cận một số mục tiêu, cách phân bổ nguồn lực và phản ứng trước các tình huống. Game vẫn kiểm soát luật chơi, điều kiện khả thi và nội dung được viết. Banyan Days không hứa hẹn mô phỏng cuộc sống hoàn toàn tự do hay thế giới mở không giới hạn.
 
 ## 7. Tiến triển, phần thưởng và phản hồi
 
@@ -264,7 +264,7 @@ Mỗi nội dung chỉ nên được giữ khi giúp kiểm chứng trải nghi�
 
 1. **Khởi nghiệp là trục gameplay chính.** Các hoạt động khác cần kết nối với việc xây dựng cuộc sống, cộng đồng hoặc khám phá câu chuyện.
 2. **Cộng đồng và bí ẩn là thành phần gắn với hành động.** Chúng bổ sung cơ hội, nhân vật, thông tin và hệ quả cho vòng chơi, không phải trò chơi riêng biệt.
-3. **“Start Again” hiện là ý nghĩa của hành trình bắt đầu lại.** Tài liệu này không yêu cầu cơ chế chơi lại/reset nhiều lần. Không bổ sung vòng lặp meta trước khi có bằng chứng rằng nó làm trải nghiệm tốt hơn.
+3. **Hành trình bắt đầu lại là chủ đề của Banyan Days.** Tài liệu này không yêu cầu cơ chế chơi lại/reset nhiều lần. Không bổ sung vòng lặp meta trước khi có bằng chứng rằng nó làm trải nghiệm tốt hơn.
 4. **Quyết định quan trọng phải tạo hệ quả phù hợp và dễ nhận biết.** Không cần mọi lựa chọn đều phân nhánh cốt truyện.
 5. **Tính năng được ưu tiên theo trải nghiệm hoàn chỉnh và khả năng sản xuất.** Lát cắt chơi được có giá trị hơn danh sách hệ thống chưa kết nối.
 6. **Thế giới giữ nền tảng hiện thực.** Kịch tính và bí ẩn bắt nguồn từ con người, hoàn cảnh, lợi ích hoặc vấn đề xã hội.
@@ -327,7 +327,7 @@ Không cần đặc tả toàn bộ các hệ thống trong một lượt. Bắt
 
 | Thuật ngữ | Ý nghĩa trong tài liệu |
 | :--- | :--- |
-| Core Experience | Cảm nhận và giá trị lặp lại mà người chơi tìm đến trong Start Again. |
+| Core Experience | Cảm nhận và giá trị lặp lại mà người chơi tìm đến trong Banyan Days. |
 | Core Loop | Chuỗi hành động lặp lại để người chơi đạt một mục tiêu gameplay và thấy kết quả. |
 | Meaningful Choice | Quyết định tạo khác biệt nhận biết được trong chi phí, cách tiếp cận, quan hệ, thông tin, tiến triển hoặc mục tiêu sau đó. |
 | Progression | Thay đổi giúp người chơi có thêm khả năng, cơ hội, hiểu biết hoặc trạng thái mới. |

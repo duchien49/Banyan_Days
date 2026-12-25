@@ -4,7 +4,7 @@
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | GDD — Quê Khởi Nghiệp, bản tích hợp Start Again Story |
+| Tên tài liệu | GDD — Quê Khởi Nghiệp, bản tích hợp Banyan Days Story |
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline narrative/gameplay đã đồng bộ; nội dung mở rộng nghề vẫn là đề xuất dài hạn |
 | Ngày cập nhật | 01/12/2026 |
@@ -20,7 +20,7 @@
 | NPC Database | [NPC DATABASE.md](NPC%20DATABASE.md) |
 | World Building | [WORLD BUILDING DOCUMENT.md](WORLD%20BUILDING%20DOCUMENT.md) |
 | Location/Level Design | [LOCATION LEVEL DESIGN DOCUMENT.md](LOCATION%20LEVEL%20DESIGN%20DOCUMENT.md) |
-| Phạm vi | Kết nối premise, kinh doanh, nội dung nghề và tiến trình câu chuyện trong Start Again |
+| Phạm vi | Kết nối premise, kinh doanh, nội dung nghề và tiến trình câu chuyện trong Banyan Days |
 
 > **Thứ tự ưu tiên:** Game Vision và Game Core quyết định hướng sản phẩm; MVP Scope quyết định phần làm trước; GDD prototype và Game System mô tả luồng cùng luật gameplay. STORY.md là nguồn canon. Tài liệu này tích hợp concept “Quê Khởi Nghiệp” với các quyết định đó. Ý tưởng nguồn nào rộng hơn MVP được giữ làm backlog, không mặc định trở thành tính năng đã duyệt.
 
@@ -28,7 +28,7 @@
 
 ## 1. Tóm tắt thiết kế
 
-Start Again là game mô phỏng đời sống và khởi nghiệp 2D có câu chuyện dẫn dắt. Minh trở về quê sau khi mất quyền kiểm soát công ty logistics mình góp phần xây dựng. Anh có 30.000.000 VND vốn khởi đầu và một chiếc laptop, rồi bắt đầu một công việc nhỏ, kết nối với các hộ kinh doanh địa phương và tìm hiểu vì sao những chuyến giao hàng nhỏ thường bị trễ.
+Banyan Days là game mô phỏng đời sống và khởi nghiệp 2D có câu chuyện dẫn dắt. Minh trở về quê sau khi mất quyền kiểm soát công ty logistics mình góp phần xây dựng. Anh có 30.000.000 VND vốn khởi đầu và một chiếc laptop, rồi bắt đầu một công việc nhỏ, kết nối với các hộ kinh doanh địa phương và tìm hiểu vì sao những chuyến giao hàng nhỏ thường bị trễ.
 
 Trong lát cắt MVP, Minh vận hành một quầy đồ uống. Công việc cung cấp mục tiêu, lựa chọn về vốn/tồn kho và cơ hội gặp người trong cộng đồng. Câu chuyện mở ra từ sai lệch giữa phiếu giao và thời điểm hàng thực sự đến; nó không biến quầy thành một màn điều tra tách rời gameplay.
 
@@ -202,4 +202,4 @@ Các ID cụ thể, bảng objective và kiểm tra nội dung nằm trong [STOR
 
 ---
 
-*Hết GDD — Quê Khởi Nghiệp, bản tích hợp Start Again Story.*
+*Hết GDD — Quê Khởi Nghiệp, bản tích hợp Banyan Days Story.*

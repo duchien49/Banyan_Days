@@ -1,4 +1,4 @@
-# ANIMATION GUIDE — START AGAIN MVP
+# ANIMATION GUIDE — Banyan Days MVP
 
 ## Thông tin tài liệu
 
@@ -18,10 +18,10 @@ Animation cho người chơi biết nhân vật đang di chuyển, tương tác,
 - Sprite tham chiếu 16 × 24 px; anchor ở giữa bàn chân.
 - 4 hướng cơ bản: down, up, left, right; không tạo hướng chéo riêng trong MVP.
 - Pixel không anti-alias; giữ canvas và palette nhất quán qua frame.
-- Minh idle: 4 frame/hướng ở 4 fps; walk: 5 frame/hướng ở 6 fps; interact: 3 frame/hướng ở 6 fps. Cả ba thông số đã khóa theo sheet hiện có và quyết định ngày 08/12/2026.
+- Minh idle: 4 frame/hướng ở 4 fps; walk: 5 frame/hướng ở 6 fps; interact: 3 frame/hướng ở 6 fps. Đây là thông số thiết kế theo quyết định ngày 08/12/2026. Các bảng tư thế hiện có là tham chiếu, chưa xác nhận frame runtime.
 - Animation gameplay không khóa input lâu; tương tác và phục vụ phải phản hồi nhanh.
 - Chuyển state bằng animation tree/state logic ổn định, không dựa vào thời lượng clip để lưu gameplay.
-- Giữ nguyên số frame, thứ tự frame, tốc độ và loop theo sheet đã chốt. Nếu runtime review phát hiện vấn đề, ghi nhận để xin quyết định trước khi đổi sheet.
+- Khi sản xuất, dùng số frame, thứ tự hướng, tốc độ và loop đã chốt trong đặc tả. Nếu runtime review phát hiện vấn đề, ghi nhận để xin quyết định trước khi đổi sheet.
 
 ## 3. Animation bắt buộc
 

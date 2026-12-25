@@ -1,9 +1,10 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference='Stop'
-$projectRoot='D:\Du_an_Start_Again_devteam\Start_Again'
+$projectRoot=(Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName
 $outputRoot=Join-Path $projectRoot 'StartAgain_Assets'
 $sourceRelative='assets/characters/player/concept/minh_master_design.png'
 $sourcePath=Join-Path $projectRoot ($sourceRelative.Replace('/','\'))
+if (-not (Test-Path -LiteralPath $sourcePath -PathType Leaf)) { throw "Legacy source unavailable: $sourcePath. This historical extraction requires its original board." }
 $portraitDir=Join-Path $outputRoot '01_Character_Portraits\Minh'
 $expressionDir=Join-Path $outputRoot '02_Character_Expressions\Minh'
 $legacyManifestDir=Join-Path $outputRoot '09_Reports\legacy'

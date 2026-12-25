@@ -1,10 +1,10 @@
-# MVP SCOPE DOCUMENT — START AGAIN
+# MVP SCOPE DOCUMENT — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | MVP Scope Document — Start Again |
+| Tên tài liệu | MVP Scope Document — Banyan Days |
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline phạm vi prototype/MVP |
 | Ngày cập nhật | 01/12/2026 |
@@ -195,4 +195,4 @@ Không thêm feature chỉ vì nó xuất hiện trong Use Case cũ hoặc thư�
 
 ---
 
-*Hết MVP Scope Document — Start Again.*
+*Hết MVP Scope Document — Banyan Days.*

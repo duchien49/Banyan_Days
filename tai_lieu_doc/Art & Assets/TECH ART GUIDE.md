@@ -1,20 +1,17 @@
-# TECH ART GUIDE — START AGAIN
+# TECH ART GUIDE — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
 | Phiên bản | 1.0 |
-| Trạng thái | Baseline kỹ thuật đề xuất; chưa xác nhận trên Godot project thực tế |
+| Trạng thái | Baseline kỹ thuật; nguyên mẫu đã qua kiểm tra headless |
 | Ngày cập nhật | 01/12/2026 |
 | Phạm vi | Kích thước, import, filtering, sorting, cấu trúc và kiểm tra |
 
 ## 1. Trạng thái xác nhận
 
-Workspace hiện chưa có file project.godot chạy được ở thư mục gốc; thư mục mang tên project.godot chỉ chứa temp.gd rỗng. Không tìm thấy Godot executable trong PATH hoặc các vị trí cài đặt phổ biến đã kiểm tra. Vì vậy hướng dẫn này chốt **baseline sản xuất thử**, không tuyên bố thông số đã được engine xác nhận.
-
-Prototype riêng ở thư mục Prototype/GodotArtStyle có file project.godot, Main.tscn và Main.gd để mở trong Godot 4.2 trở lên. Mốc 4.2+ cần cho integer stretch scale; runtime test cần thực hiện khi engine có sẵn.
-
+Thư mục project.godot ở root chỉ chứa placeholder. Nguyên mẫu riêng tại Prototype/GodotArtStyle có project.godot, Main.tscn và Main.gd. Bản sao nguyên mẫu đã import và chạy headless bằng Godot 4.5.1. Cần kiểm tra hình ảnh trong cửa sổ và sprite thực tế khi tích hợp trước khi duyệt asset runtime.
 ## 2. Baseline art/runtime
 
 | Hạng mục | Baseline |

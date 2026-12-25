@@ -1,4 +1,4 @@
-# TRAINING PLAN — START AGAIN
+# TRAINING PLAN — Banyan Days
 
 ## Thông tin tài liệu
 

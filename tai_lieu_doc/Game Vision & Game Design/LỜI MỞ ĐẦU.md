@@ -1,9 +1,9 @@
-Tài liệu này trình bày đặc tả hệ thống cho dự án game 2D **START AGAIN**. Mục đích của tài liệu là mô tả một cách có hệ thống các chức năng, tác nhân, phạm vi và quy trình tương tác giữa người chơi với hệ thống, làm cơ sở cho quá trình phân tích, thiết kế, lập trình và kiểm thử sản phẩm.  
+Tài liệu này trình bày đặc tả hệ thống cho dự án game 2D **Banyan Days**. Mục đích của tài liệu là mô tả một cách có hệ thống các chức năng, tác nhân, phạm vi và quy trình tương tác giữa người chơi với hệ thống, làm cơ sở cho quá trình phân tích, thiết kế, lập trình và kiểm thử sản phẩm.  
 Tài liệu tập trung mô tả hệ thống dưới góc nhìn của người chơi, trong đó Người chơi là Actor chính thực hiện các thao tác và tương tác với những chức năng được cung cấp trong trò chơi.  
 Nội dung tài liệu được tổ chức thành các phần chính gồm: giới thiệu, tổng quan hệ thống, danh sách Use Case và đặc tả chi tiết từng Use Case. Trong quá trình phát triển dự án, tài liệu có thể tiếp tục được cập nhật khi các chức năng, quy tắc nghiệp vụ và yêu cầu của trò chơi được xác định rõ hơn.  
 Đối với những thông tin chưa được xác định trong phạm vi dữ liệu hiện tại, tài liệu sử dụng các ký hiệu **\[CẦN BỔ SUNG\]** hoặc **\[CẦN XÁC NHẬN\]** nhằm tránh đưa các giả định chưa được thống nhất vào đặc tả chính thức
 
-**START AGAIN** là một game 2D trong đó người chơi điều khiển hoặc định hướng nhân vật trong thế giới game, tương tác với các chức năng của hệ thống và phát triển nhân vật thông qua quá trình chơi.  
+**Banyan Days** là một game 2D trong đó người chơi điều khiển hoặc định hướng nhân vật trong thế giới game, tương tác với các chức năng của hệ thống và phát triển nhân vật thông qua quá trình chơi.  
 Trò chơi tập trung vào các hoạt động liên quan đến lựa chọn, tùy chỉnh và phát triển nhân vật. Trong đó, chức năng Quản lý nghề cho phép người chơi truy cập thông tin về nghề, kiểm tra trạng thái và điều kiện liên quan, lựa chọn nghề và thực hiện các thao tác liên quan theo quy tắc của trò chơi.  
 **Các mục tiêu cụ thể khác của trò chơi:**
 
@@ -13,7 +13,7 @@ Trò chơi tập trung vào các hoạt động liên quan đến lựa chọn, 
 
 Tài liệu đặc tả được xây dựng nhằm:
 
-* Mô tả phạm vi và tổng quan của hệ thống START AGAIN.  
+* Mô tả phạm vi và tổng quan của hệ thống Banyan Days.  
 * Xác định Actor tương tác với hệ thống.  
 * Xác định các Use Case đã được phân tích.  
 * Mô tả mục đích và phạm vi của từng Use Case.  
@@ -24,7 +24,7 @@ Tài liệu đặc tả được xây dựng nhằm:
 * Hỗ trợ kiểm thử xây dựng các trường hợp kiểm thử dựa trên luồng chính, luồng thay thế và luồng ngoại lệ.  
 * Làm cơ sở để các thành viên trong nhóm thống nhất cách hiểu về chức năng của hệ thống.
 
-START AGAIN là một game 2D cho phép Người chơi điều khiển hoặc định hướng nhân vật trong thế giới game và tương tác với các chức năng được hệ thống cung cấp.  
+Banyan Days là một game 2D cho phép Người chơi điều khiển hoặc định hướng nhân vật trong thế giới game và tương tác với các chức năng được hệ thống cung cấp.  
 Trong phạm vi thông tin hiện tại, đã xác định chức năng ở mục 2.3 Các nhóm chức năng chính  
 Các chức năng khác của hệ thống:  
 **Sẽ bổ sung thêm (nếu có)**  
@@ -54,7 +54,7 @@ Các thành phần khác:
 **Kinh doanh**  
 chưa có thông tin :v 
 
-1. Player / Người chơi: Người sử dụng và tương tác trực tiếp với trò chơi START AGAIN.   
+1. Player / Người chơi: Người sử dụng và tương tác trực tiếp với trò chơi Banyan Days.   
 2. Character / Nhân vật: Đối tượng do người chơi điều khiển hoặc định hướng trong thế giới game. (NPC)  
 3. Actor: Đối tượng bên ngoài tương tác với hệ thống để thực hiện một Use Case.   
 4. Use case: Một chức năng hoặc nhóm hành vi mà Actor thực hiện với hệ thống nhằm đạt được một mục tiêu cụ thể.   
@@ -80,7 +80,7 @@ Project Status: [Project Status \- Google Trang tính](https://docs.google.com/s
 
 **TÀI LIỆU KHÁC**
 
-**START AGAIN** là một game 2D trong đó Người chơi tương tác với thế giới game thông qua nhân vật và các chức năng được hệ thống cung cấp.  
+**Banyan Days** là một game 2D trong đó Người chơi tương tác với thế giới game thông qua nhân vật và các chức năng được hệ thống cung cấp.  
 Người chơi giữ vai trò chính trong quá trình trải nghiệm game. Người chơi có thể thực hiện các thao tác liên quan đến nhân vật và sử dụng những chức năng được mở ra trong quá trình chơi.  
 Một chức năng đã được xác định là Quản lý nghề. Thông qua chức năng này, người chơi có thể truy cập danh sách nghề, kiểm tra trạng thái mở khóa và điều kiện liên quan, lựa chọn nghề và thực hiện các thao tác liên quan đến nghề theo quy tắc của trò chơi.  
 Vòng lặp chơi tổng quát hiện có thể xác định ở mức:  
@@ -106,7 +106,7 @@ Mục tiêu cụ thể của trò chơi:
 * Tương tác với các NPC để mở khóa thêm các nhiệm vụ ẩn, cốt truyện ẩn  
 * Xây dựng hệ thống và kiếm được 30 tỷ VNĐ
 
-Người chơi (Player) là Actor chính của START AGAIN.  
+Người chơi (Player) là Actor chính của Banyan Days.  
 Người chơi tương tác trực tiếp với hệ thống để:
 
 * Truy cập các chức năng được cung cấp.  
@@ -163,7 +163,7 @@ Các bước liên quan đến tạo/chọn nhân vật, lưu tiến trình, k�
 **\[CẦN XÁC NHẬN\]**  
 **Thông tin cần xác nhận**
 
-1. Mục tiêu chính của người chơi trong START AGAIN.  
+1. Mục tiêu chính của người chơi trong Banyan Days.  
 2. Vòng lặp gameplay đầy đủ.  
 3. Các chức năng chính ngoài Quản lý nghề.  
 4. Có hay không hệ thống tạo/chọn nhân vật.  
@@ -203,7 +203,7 @@ Các bước liên quan đến tạo/chọn nhân vật, lưu tiến trình, k�
 - [x] ~~Kiểm tra toàn bộ mã Use Case sau khi có danh sách chính thức.~~  
 - [x] ~~Actor chính "Người chơi" đã được thống nhất.~~  
 3. Thông tin dự án còn thiếu  
-- [x] ~~Mục tiêu/trải nghiệm chính của START AGAIN.~~  
+- [x] ~~Mục tiêu/trải nghiệm chính của Banyan Days.~~  
 - [ ] Gameplay loop đầy đủ.  
 - [x] ~~Danh sách Use Case chính thức.~~  
 - [ ] Danh sách nghề.  

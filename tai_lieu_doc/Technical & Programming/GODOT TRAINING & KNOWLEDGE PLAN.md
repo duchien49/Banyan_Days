@@ -1,4 +1,4 @@
-# GODOT TRAINING & KNOWLEDGE PLAN — START AGAIN
+# GODOT TRAINING & KNOWLEDGE PLAN — Banyan Days
 
 ## Thông tin tài liệu
 
@@ -26,7 +26,7 @@ Mỗi chặng tạo ra một sản phẩm kiểm tra được. Chỉ chuyển sa
 
 ## 3. Lộ trình học và thực hành
 
-| Chặng | Chủ đề | Thực hành Start Again | Sản phẩm đạt |
+| Chặng | Chủ đề | Thực hành Banyan Days | Sản phẩm đạt |
 | :--- | :--- | :--- | :--- |
 | 0. Môi trường | Editor, project, filesystem, run/debug, Git | Mở prototype art hiện có; xác nhận phiên bản engine; làm project sandbox | Project mở được; log ghi phiên bản và lỗi |
 | 1. Scene, Node, GDScript | Node tree, scene reusable, script, biến/hàm, kiểu dữ liệu, `@export`, `@onready` | Dựng Player scene, quầy và Hub scene bằng node đơn giản | Scene tách được; người học giải thích root/child và lifecycle |

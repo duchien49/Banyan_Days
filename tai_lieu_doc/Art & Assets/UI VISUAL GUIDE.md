@@ -1,4 +1,4 @@
-# UI VISUAL GUIDE — START AGAIN
+# UI VISUAL GUIDE — Banyan Days
 
 ## Thông tin tài liệu
 

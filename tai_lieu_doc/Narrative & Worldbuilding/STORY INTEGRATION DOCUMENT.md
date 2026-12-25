@@ -1,10 +1,10 @@
-# STORY INTEGRATION DOCUMENT — START AGAIN
+# STORY INTEGRATION DOCUMENT — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | Story Integration Document — Start Again |
+| Tên tài liệu | Story Integration Document — Banyan Days |
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline tích hợp narrative cho MVP và hướng mở rộng nghề |
 | Ngày cập nhật | 01/12/2026 |

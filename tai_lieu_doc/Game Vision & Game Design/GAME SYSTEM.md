@@ -1,10 +1,10 @@
-# GAME SYSTEM DOCUMENT — START AGAIN
+# GAME SYSTEM DOCUMENT — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | Game System Document — Start Again |
+| Tên tài liệu | Game System Document — Banyan Days |
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline hệ thống cho prototype; nội dung narrative đã đồng bộ, chi tiết cân bằng cấu hình sau khi có playtest |
 | Ngày cập nhật | 01/12/2026 |

@@ -1,10 +1,10 @@
-# NPC DATABASE — START AGAIN
+# NPC DATABASE — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | NPC Database — Start Again |
+| Tên tài liệu | NPC Database — Banyan Days |
 | Phiên bản | 1.0 |
 | Trạng thái | Dữ liệu NPC narrative baseline; danh sách MVP đã phân loại |
 | Ngày cập nhật | 01/12/2026 |

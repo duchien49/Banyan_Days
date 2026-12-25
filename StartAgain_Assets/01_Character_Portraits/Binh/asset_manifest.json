@@ -1,6 +1,6 @@
 {
   "manifest_version": "1.0",
-  "project": "START AGAIN",
+  "project": "Banyan Days",
   "character_id": "npc_binh",
   "npc_code": "NPC-002",
   "display_name": "Bình",
@@ -15,7 +15,7 @@
   ],
   "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
   "source_analysis": "StartAgain_Assets/09_Reports/official_binh_image_analysis_before_extraction.md",
-  "palette_samples": "StartAgain_Assets/07_Processed_Assets/binh_official_source_working/binh_official_palette_samples.json",
+  "palette_samples": "StartAgain_Assets/07_Processed_Assets/binh_official_source_working/thu_official_palette_samples.json",
   "contact_sheets": [
     "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_dialogue_portraits_v01.png",
     "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_turnaround_cutouts_v01.png",

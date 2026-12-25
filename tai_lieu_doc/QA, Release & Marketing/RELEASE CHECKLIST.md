@@ -1,4 +1,4 @@
-# RELEASE CHECKLIST — START AGAIN
+# RELEASE CHECKLIST — Banyan Days
 
 ## Thông tin tài liệu
 

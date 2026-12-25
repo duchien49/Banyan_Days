@@ -1,4 +1,4 @@
-# CHARACTER DESIGN GUIDE — START AGAIN
+# CHARACTER DESIGN GUIDE — Banyan Days
 
 ## Thông tin tài liệu
 
@@ -68,7 +68,7 @@ Minh là playable character, không phải NPC. Danh sách runtime và điều k
 
 ## 5. Dialogue portrait
 
-Dialogue portrait là asset ưu tiên cho các nhân vật có tên và lời thoại trực tiếp trong MVP, trước hết là Minh và Thu. Khách hàng không tên không cần portrait riêng. Ảnh tham khảo dialogue trong phiên chỉ xác định vai trò nổi bật của nhân vật và độ đọc biểu cảm; nó không thay đổi Pixel Art, palette hay UI style của Start Again.
+Dialogue portrait là asset ưu tiên cho các nhân vật có tên và lời thoại trực tiếp trong MVP, trước hết là Minh và Thu. Khách hàng không tên không cần portrait riêng. Ảnh tham khảo dialogue trong phiên chỉ xác định vai trò nổi bật của nhân vật và độ đọc biểu cảm; nó không thay đổi Pixel Art, palette hay UI style của Banyan Days.
 
 - Canvas thử nghiệm hiện tại: **112 × 160 px**, PNG RGBA nền trong suốt; đây là kích thước thiết kế để thử trong viewport 480 × 270, còn chờ runtime review.
 - Khung hình bán thân 3/4, hướng mặt vào vùng hội thoại; cùng crop, tỉ lệ đầu-vai, hướng sáng và vị trí nhân vật giữa các trạng thái.

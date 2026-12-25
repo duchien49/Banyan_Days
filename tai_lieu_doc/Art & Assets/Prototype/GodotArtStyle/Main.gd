@@ -16,6 +16,9 @@ const SKY := "#7799A1"
 var show_grid := false
 var show_dim_test := false
 
+func _ready() -> void:
+	get_window().title = "Banyan Days - Art Style Prototype"
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_G:
@@ -145,7 +148,7 @@ func _draw_person(x: int, y: int, shirt: String) -> void:
 func _draw_hud() -> void:
 	_box(8, 8, 177, 36, INK)
 	_box(10, 10, 173, 32, PAPER)
-	_label(Vector2(16, 21), "START AGAIN  |  MVP ART TEST", INK, 7)
+	_label(Vector2(16, 21), "Banyan Days  |  MVP ART TEST", INK, 7)
 	_label(Vector2(16, 34), "CAMERA A  -  3/4 TOP-DOWN  -  2D", TEAL, 6)
 	_box(337, 8, 135, 36, INK)
 	_box(339, 10, 131, 32, PAPER)

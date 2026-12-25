@@ -1,4 +1,4 @@
-# QA TEST PLAN — START AGAIN
+# QA TEST PLAN — Banyan Days
 
 ## Thông tin tài liệu
 

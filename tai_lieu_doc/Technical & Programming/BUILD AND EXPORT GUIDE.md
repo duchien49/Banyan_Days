@@ -1,4 +1,4 @@
-# BUILD AND EXPORT GUIDE — START AGAIN
+# BUILD AND EXPORT GUIDE — Banyan Days
 
 ## Thông tin tài liệu
 
@@ -28,7 +28,7 @@ Hướng dẫn tạo bản build có thể chuyển cho người khác chạy, g
 
 - Tạo preset Windows Desktop trong Project > Export.
 - Chọn architecture theo máy đích của nhóm; ưu tiên x86_64 nếu không có yêu cầu khác.
-- Đặt tên artifact có phiên bản, ví dụ StartAgain_0.1.0_windows_x86_64.
+- Đặt tên artifact có phiên bản, ví dụ BanyanDays_0.1.0_windows_x86_64.
 - Dùng preset debug cho QA nội bộ. Chỉ tạo release preset khi signing, debug symbols và yêu cầu phân phối đã được thống nhất.
 - Cấu hình icon, product name, version và file filters khi có metadata chính thức; không tự điền thông tin pháp lý chưa được cung cấp.
 - Lưu export preset trong repo sau khi được xác nhận, nhưng không lưu secret, certificate hoặc khóa ký.

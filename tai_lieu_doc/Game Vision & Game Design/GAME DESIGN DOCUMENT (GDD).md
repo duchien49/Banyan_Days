@@ -1,10 +1,10 @@
-# GAME DESIGN DOCUMENT (GDD) — START AGAIN
+# GAME DESIGN DOCUMENT (GDD) — Banyan Days
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-| Tên tài liệu | Game Design Document — Start Again |
+| Tên tài liệu | Game Design Document — Banyan Days |
 | Phiên bản | 1.2 |
 | Trạng thái | Baseline thiết kế cho prototype; canon đã đồng bộ với Story Document |
 | Ngày cập nhật | 01/12/2026 |
@@ -49,7 +49,7 @@ GDD không khẳng định tính năng đã được lập trình. Mã nguồn h
 
 | Hạng mục | Thiết kế baseline |
 | :--- | :--- |
-| Tên | Start Again |
+| Tên | Banyan Days |
 | Thể loại | Mô phỏng đời sống và khởi nghiệp có dẫn dắt bằng câu chuyện; yếu tố bí ẩn/kịch tính hiện thực. |
 | Người chơi | Một người; offline trong prototype. |
 | Góc nhìn sản phẩm | Game 2D phát triển bằng Godot. |
