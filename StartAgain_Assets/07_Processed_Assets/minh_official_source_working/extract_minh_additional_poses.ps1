@@ -1,12 +1,7 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference='Stop'
-<<<<<<< HEAD
 $projectRoot=(Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName;$root=Join-Path $projectRoot 'StartAgain_Assets'
 $sourceRelative='StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png';$source= [System.Drawing.Bitmap]::new((Join-Path $root '00_Source_References\Minh\minh_official_sprite_board_2026-12-08.png'))
-=======
-$projectRoot='D:\Du_an_Start_Again_devteam\Start_Again';$root=Join-Path $projectRoot 'StartAgain_Assets'
-$sourceRelative='StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png';$source= [System.Drawing.Bitmap]::new((Join-Path $root '00_Source_References\minh_official_sprite_board_2026-12-08.png'))
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $outDir=Join-Path $root '03_Character_Sprites\Minh';New-Item -ItemType Directory -Force -Path $outDir|Out-Null
 $items=@(
   @{n=1;pose='arms_crossed';x=1223;y=422;w=96;h=150;observed='Standing with arms crossed'},
@@ -17,11 +12,7 @@ $items=@(
   @{n=6;pose='backpack_view';x=1419;y=570;w=96;h=140;observed='Standing turned away with backpack visible'}
 )
 $manifestPath=Join-Path $root '01_Character_Portraits\Minh\asset_manifest.json';$manifest=Get-Content $manifestPath -Raw|ConvertFrom-Json
-<<<<<<< HEAD
 $created=[System.Collections.Generic.List[object]]::new();$previews=[System.Collections.Generic.List[object]]::new();$sourceHash=(Get-FileHash -LiteralPath (Join-Path $root '00_Source_References\Minh\minh_official_sprite_board_2026-12-08.png') -Algorithm SHA256).Hash
-=======
-$created=[System.Collections.Generic.List[object]]::new();$previews=[System.Collections.Generic.List[object]]::new();$sourceHash=(Get-FileHash -LiteralPath (Join-Path $root '00_Source_References\minh_official_sprite_board_2026-12-08.png') -Algorithm SHA256).Hash
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 foreach($it in $items){
   $w=[int]$it.w;$h=[int]$it.h;$count=$w*$h;$crop=$source.Clone([System.Drawing.Rectangle]::new($it.x,$it.y,$w,$h),[System.Drawing.Imaging.PixelFormat]::Format24bppRgb);$colors=[System.Drawing.Color[]]::new($count);$candidate=[bool[]]::new($count)
   for($y=0;$y -lt $h;$y++){for($x=0;$x -lt $w;$x++){$i=$y*$w+$x;$c=$crop.GetPixel($x,$y);$colors[$i]=$c;$mx=[Math]::Max($c.R,[Math]::Max($c.G,$c.B));$mn=[Math]::Min($c.R,[Math]::Min($c.G,$c.B));$candidate[$i]=($mn -ge 150 -and ($mx-$mn) -le 40)}}

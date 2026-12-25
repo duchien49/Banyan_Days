@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # ART STYLE PROTOTYPE REPORT — Banyan Days
-=======
-# ART STYLE PROTOTYPE REPORT — START AGAIN
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
@@ -59,10 +55,7 @@ Prototype source đã được tạo riêng để mở trực tiếp trong Godot
 ---
 
 *Hết Art Style Prototype Report.*
-<<<<<<< HEAD
 
 ## Kiểm tra bổ sung
 
 Trạng thái ở đầu báo cáo ghi nhận lần lập tài liệu ban đầu. Trong lần rà soát Banyan Days, bản sao nguyên mẫu đã import và chạy headless thành công với Godot 4.5.1. Kiểm tra này chưa xác nhận chất lượng hình ảnh trong cửa sổ hoặc khả năng export.
-=======
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f

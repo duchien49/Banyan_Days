@@ -1,18 +1,10 @@
-<<<<<<< HEAD
 # CHARACTER DOCUMENT — Banyan Days
-=======
-# CHARACTER DOCUMENT — START AGAIN
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-<<<<<<< HEAD
 | Tên tài liệu | Character Document — Banyan Days |
-=======
-| Tên tài liệu | Character Document — Start Again |
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.0 |
 | Trạng thái | Baseline character bible cho tuyến chính; NPC runtime được tách riêng |
 | Ngày cập nhật | 01/12/2026 |

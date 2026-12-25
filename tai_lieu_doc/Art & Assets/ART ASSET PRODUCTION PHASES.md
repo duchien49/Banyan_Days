@@ -1,16 +1,8 @@
-<<<<<<< HEAD
 # Banyan Days — ART ASSET PRODUCTION PHASES
 
 ## Mục đích
 
 Chia toàn bộ tài nguyên hình ảnh của dự án **Banyan Days** thành **09 đợt sản xuất** có đầu ra, thư mục lưu trữ, ràng buộc kỹ thuật và cổng kiểm duyệt riêng. Các đường dẫn dưới đây thuộc kế hoạch ban đầu. Nguồn chuẩn từng nhân vật hiện nằm trong StartAgain_Assets/00_Source_References và được ghi trong source_reference_manifest.json.
-=======
-# START AGAIN — ART ASSET PRODUCTION PHASES
-
-## Mục đích
-
-Chia toàn bộ tài nguyên hình ảnh của dự án **Start Again** thành **09 đợt sản xuất** có đầu ra, thư mục lưu trữ, ràng buộc kỹ thuật và cổng kiểm duyệt riêng. Ba ảnh tham chiếu do người dùng cung cấp được dùng làm định hướng thị giác chính thức:
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 - `assets/environment/concept/sa_master_style_reference.jpg`: định hướng phong cách tổng thể & bối cảnh cộng đồng quê Việt Nam hiện đại.
 - `assets/environment/concept/sa_concept_props_sprites_reference.jpg`: định hướng bố cục concept, props, cây cối và sprite 4 hướng.
@@ -35,15 +27,9 @@ Nội dung chữ hoặc vật thể xuất hiện trong ảnh tham chiếu khôn
 
 | Đợt | Nội dung | Ưu tiên | Thư mục đích dự kiến | Trạng thái hiện tại |
 |---|---|---|---|---|
-<<<<<<< HEAD
 | **01** | Master Art Style & Environment | **Cao** | Dự kiến bộ môi trường | **Planned** — Camera A hiện có nguyên mẫu vẽ bằng mã |
 | **02** | Main Character Design | **Cao** | StartAgain_Assets/01_Character_Portraits/Minh | **Review** — Có chân dung và bảng tham chiếu Minh |
 | **03** | Main Character Sprite & Animation | **Cao** | StartAgain_Assets/03_Character_Sprites/Minh | **Review** — Có bảng tư thế tham chiếu, chưa có sheet runtime được xác nhận |
-=======
-| **01** | Master Art Style & Environment | **Cao** | `assets/environment/style_test/` & `concept/` & `metadata/` | **Review** — Đã tạo Style Board, Camera A sample (`480×270` / `2×` / grid) |
-| **02** | Main Character Design | **Cao** | `assets/characters/player/concept/`, `portraits/`, `metadata/` | **Review** — Đã có `minh_master_design.png`, turnaround `16×24`, portrait `48×48`, 8 expressions `32×32` |
-| **03** | Main Character Sprite & Animation | **Cao** | `assets/characters/player/spritesheets/` & `metadata/` | **Review** — Đã hoàn thiện 6 sheet `16×24` 4 hướng pixel-exact; chờ test Godot runtime |
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | **04** | NPC Character Library | **Cao** | `assets/characters/npc/` | **Planned** — Chờ khóa Đợt 01–03 |
 | **05** | Buildings & Interior | **Trung bình** | `assets/environment/buildings/` | **Planned** — Chờ khóa Đợt 01 |
 | **06** | Props & Interactive Objects | **Cao** | `assets/environment/props/` | **Planned** — Chờ khóa Đợt 01 |
@@ -76,11 +62,7 @@ Nội dung chữ hoặc vật thể xuất hiện trong ảnh tham chiếu khôn
   - MVP bắt buộc: `minh_idle.png` (`64×96`, 4 frames, 4 fps, loop), `minh_walk.png` (`80×96`, 5 frames, 6 fps, loop), `minh_interact.png` (`48×96`, 3 frames, 6 fps, non-loop).
   - Mở rộng theo reference sheet (đánh dấu ngoài MVP baseline trong metadata): `minh_run.png` (`96×96`, 6 frames, 8 fps, loop), `minh_talk.png` (`48×96`, 3 frames, 4 fps, loop), `minh_hit_react.png` (`48×96`, 3 frames, 6 fps, non-loop).
   - Bản review non-runtime: `concept/minh_spritesheet_review_2x.png` + `metadata/minh_assets.json`.
-<<<<<<< HEAD
 - **Quyết định frame count (08/12/2026):** Thông số thiết kế cho sheet Minh: Idle `4 frame/hướng @ 4 fps`, Walk `5 frame/hướng @ 6 fps`, Interact `3 frame/hướng @ 6 fps`. Animation Guide và metadata được đồng bộ; asset vẫn chờ kiểm tra runtime Godot.
-=======
-- **Quyết định frame count (08/12/2026):** Đã chốt theo sheet Minh hiện có: Idle `4 frame/hướng @ 4 fps`, Walk `5 frame/hướng @ 6 fps`, Interact `3 frame/hướng @ 6 fps`. Animation Guide và metadata được đồng bộ; asset vẫn chờ kiểm tra runtime Godot.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 - **Cổng hoàn thành:** Không lệch chân/anchor, không halo alpha, chuyển hướng mượt, chạy test `Nearest` trên nền sáng/tối và trong Godot.
 
 ### Đợt 04 — NPC Character Library (Ưu tiên: Cao)

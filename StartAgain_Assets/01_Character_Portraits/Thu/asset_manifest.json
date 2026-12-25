@@ -1,10 +1,6 @@
 {
   "manifest_version": "1.0",
-<<<<<<< HEAD
   "project": "Banyan Days",
-=======
-  "project": "START AGAIN",
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
   "character_id": "npc_thu",
   "display_name": "Thu",
   "extraction_batch": "Official Thu image asset extraction — 2026-12-08",

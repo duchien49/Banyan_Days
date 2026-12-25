@@ -1,10 +1,6 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference = 'Stop'
-<<<<<<< HEAD
 $projectRoot = (Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName
-=======
-$projectRoot = 'D:\Du_an_Start_Again_devteam\Start_Again'
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $reportDir = Join-Path $projectRoot 'StartAgain_Assets\09_Reports'
 $inventoryPath = Join-Path $reportDir 'source_image_inventory.csv'
 $supported = @('.png', '.jpg', '.jpeg', '.webp', '.bmp', '.tif', '.tiff')

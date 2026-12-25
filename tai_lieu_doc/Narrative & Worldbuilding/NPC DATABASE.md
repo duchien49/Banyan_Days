@@ -1,18 +1,10 @@
-<<<<<<< HEAD
 # NPC DATABASE — Banyan Days
-=======
-# NPC DATABASE — START AGAIN
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-<<<<<<< HEAD
 | Tên tài liệu | NPC Database — Banyan Days |
-=======
-| Tên tài liệu | NPC Database — Start Again |
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.0 |
 | Trạng thái | Dữ liệu NPC narrative baseline; danh sách MVP đã phân loại |
 | Ngày cập nhật | 01/12/2026 |

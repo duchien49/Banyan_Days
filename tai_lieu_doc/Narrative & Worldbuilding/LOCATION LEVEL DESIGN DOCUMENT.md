@@ -1,18 +1,10 @@
-<<<<<<< HEAD
 # LOCATION / LEVEL DESIGN DOCUMENT — Banyan Days
-=======
-# LOCATION / LEVEL DESIGN DOCUMENT — START AGAIN
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-<<<<<<< HEAD
 | Tên tài liệu | Location/Level Design Document — Banyan Days |
-=======
-| Tên tài liệu | Location/Level Design Document — Start Again |
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.0 |
 | Trạng thái | Baseline không gian MVP; Camera A/grid/scale theo Art Vision v1.0, runtime validation còn chờ |
 | Ngày cập nhật | 01/12/2026 |

@@ -1,16 +1,9 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference='Stop'
-<<<<<<< HEAD
 $projectRoot=(Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName;$root=Join-Path $projectRoot 'StartAgain_Assets'
 $manifestPath=Join-Path $root '01_Character_Portraits\Thu\asset_manifest.json';$manifest=Get-Content $manifestPath -Raw|ConvertFrom-Json
 $sourcePath=Join-Path $projectRoot ($manifest.source_file.Replace('/','\'));$source=[System.Drawing.Bitmap]::new($sourcePath)
 $sourceHash=(Get-FileHash -LiteralPath $sourcePath -Algorithm SHA256).Hash;$originalHash=$(if (Test-Path -LiteralPath $manifest.source_original_path -PathType Leaf) { (Get-FileHash -LiteralPath $manifest.source_original_path -Algorithm SHA256).Hash } else { $null })
-=======
-$projectRoot='D:\Du_an_Start_Again_devteam\Start_Again';$root=Join-Path $projectRoot 'StartAgain_Assets'
-$manifestPath=Join-Path $root '01_Character_Portraits\Thu\asset_manifest.json';$manifest=Get-Content $manifestPath -Raw|ConvertFrom-Json
-$sourcePath=Join-Path $projectRoot ($manifest.source_file.Replace('/','\'));$source=[System.Drawing.Bitmap]::new($sourcePath)
-$sourceHash=(Get-FileHash -LiteralPath $sourcePath -Algorithm SHA256).Hash;$originalHash=(Get-FileHash -LiteralPath $manifest.source_original_path -Algorithm SHA256).Hash
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $contacts=@{
   'THU-PORTRAIT-OFFICIAL-01'='thu_official_dialogue_portraits_v01.png'
   'THU-EXPRESSION-01'='thu_official_dialogue_portraits_v01.png';'THU-EXPRESSION-02'='thu_official_dialogue_portraits_v01.png';'THU-EXPRESSION-03'='thu_official_dialogue_portraits_v01.png'
@@ -28,7 +21,7 @@ foreach($asset in $manifest.assets){
   if($exists){$image=[System.Drawing.Bitmap]::new($outputPath);$actual=('{0}x{1}' -f $image.Width,$image.Height);$dimensionMatch=($image.Width -eq [int]$asset.output_dimensions[0] -and $image.Height -eq [int]$asset.output_dimensions[1]);$r=$asset.source_region
     for($y=0;$y -lt [int]$r.height;$y++){for($x=0;$x -lt [int]$r.width;$x++){$s=$source.GetPixel(([int]$r.x+$x),([int]$r.y+$y));$o=$image.GetPixel($x,$y);if($o.A -eq 0){$alphaZero++;continue};if($o.A -eq 255){$alpha255++}else{$alphaOther++};if($s.R -ne $o.R -or $s.G -ne $o.G -or $s.B -ne $o.B){$mismatch++}}};$image.Dispose()
   }
-  $contactPath=Join-Path $root ('08_Contact_Sheets\'+$contacts[$asset.asset_id]);$contactExists=Test-Path -LiteralPath $contactPath
+  $contactPath=Join-Path $root ('08_Contact_Sheets\Thu\'+$contacts[$asset.asset_id]);$contactExists=Test-Path -LiteralPath $contactPath
   $alphaClass=if($alphaOther){'non-binary'}elseif($alphaZero){'binary RGBA'}else{'opaque RGB'}
   $ok=$exists -and $dimensionMatch -and ($mismatch -eq 0) -and ($alphaOther -eq 0) -and $contactExists
   $results.Add([PSCustomObject]@{asset_id=$asset.asset_id;asset_name=$asset.asset_name;exists=$exists;expected_dimensions=('{0}x{1}' -f $asset.output_dimensions[0],$asset.output_dimensions[1]);actual_dimensions=$actual;dimension_match=$dimensionMatch;alpha_class=$alphaClass;transparent_pixels=$alphaZero;opaque_pixels=$alpha255;nonbinary_alpha_pixels=$alphaOther;visible_rgb_pixel_mismatches=$mismatch;visible_source_pixels_match=($mismatch -eq 0);contact_sheet_present=$contactExists;automated_status=if($ok){'PASS — file/structure/source-pixel checks'}else{'FAILED — inspect check columns'};visual_quality_status=$asset.quality_status})
@@ -38,11 +31,7 @@ $qcCsv=Join-Path $root '09_Reports\official_thu_extraction_qc.csv';$results|Expo
 $palette=Get-Content (Join-Path $projectRoot $manifest.palette_samples.Replace('/','\')) -Raw|ConvertFrom-Json
 $contactCount=@($manifest.contact_sheets|Where-Object{Test-Path -LiteralPath (Join-Path $projectRoot $_.Replace('/','\'))}).Count
 $total=$results.Count;$present=@($results|Where-Object exists).Count;$dims=@($results|Where-Object dimension_match).Count;$exact=@($results|Where-Object visible_source_pixels_match).Count;$binary=@($results|Where-Object nonbinary_alpha_pixels -eq 0).Count
-<<<<<<< HEAD
 Write-Output ('Original source and archive hash equal: '+$(if ($null -eq $originalHash) { 'Original unavailable; archive used' } else { $sourceHash -eq $originalHash }))
-=======
-Write-Output ('Original source and archive hash equal: '+($sourceHash -eq $originalHash))
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Write-Output ('Manifest entries: '+$total+'; files: '+$present+'; dimensions: '+$dims+'; visible source RGB exact: '+$exact+'; alpha binary/opaque: '+$binary)
 Write-Output ('Contact sheets present: '+$contactCount+'/'+$manifest.contact_sheets.Count+'; palette swatches recorded: '+$palette.Count)
 Write-Output ('QC CSV: '+$qcCsv)

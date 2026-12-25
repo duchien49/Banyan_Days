@@ -1,18 +1,10 @@
-<<<<<<< HEAD
 # WORLD BUILDING DOCUMENT — Banyan Days
-=======
-# WORLD BUILDING DOCUMENT — START AGAIN
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
-<<<<<<< HEAD
 | Tên tài liệu | World Building Document — Banyan Days |
-=======
-| Tên tài liệu | World Building Document — Start Again |
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.0 |
 | Trạng thái | Baseline thế giới hiện thực; địa danh và địa lý chi tiết cố ý chưa đặt tên |
 | Ngày cập nhật | 01/12/2026 |
@@ -28,11 +20,7 @@
 
 ## 1. Bản sắc thế giới
 
-<<<<<<< HEAD
 Banyan Days diễn ra tại một cộng đồng quê hiện đại ở Việt Nam. Câu chuyện dùng không gian thị trấn nhỏ có khu chợ làm trung tâm để nhân vật có thể gặp nhà cung cấp, người bán và người làm dịch vụ trong những hoạt động thường ngày. Đây là nơi có đời sống kinh tế và kết nối với mạng lưới vận chuyển khu vực, không phải làng biệt lập hoặc không có công nghệ.
-=======
-Start Again diễn ra tại một cộng đồng quê hiện đại ở Việt Nam. Câu chuyện dùng không gian thị trấn nhỏ có khu chợ làm trung tâm để nhân vật có thể gặp nhà cung cấp, người bán và người làm dịch vụ trong những hoạt động thường ngày. Đây là nơi có đời sống kinh tế và kết nối với mạng lưới vận chuyển khu vực, không phải làng biệt lập hoặc không có công nghệ.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 Tên tỉnh, xã, chợ và vùng miền chưa được chốt. Tài liệu dùng cụm **quê Minh** hoặc **cộng đồng quanh chợ** làm cách gọi thống nhất cho đến khi nhóm quyết định địa danh hư cấu. Không lấy địa danh có thật, phương ngữ cụ thể hoặc kiến trúc đặc trưng của một vùng làm canon khi chưa có nghiên cứu/duyệt nội dung.
 

@@ -1,23 +1,15 @@
 ## Lời dẫn và nguyên tắc xây dựng tài liệu
 
-<<<<<<< HEAD
 Game Vision không đơn thuần là tài liệu mô tả một trò chơi. Đây là tài liệu xác định Banyan Days muốn trở thành game như thế nào, muốn mang lại trải nghiệm gì cho người chơi và cần dựa vào những nguyên tắc nào để đưa ra quyết định phát triển nhất quán.  
-=======
-Game Vision không đơn thuần là tài liệu mô tả một trò chơi. Đây là tài liệu xác định Start Again muốn trở thành game như thế nào, muốn mang lại trải nghiệm gì cho người chơi và cần dựa vào những nguyên tắc nào để đưa ra quyết định phát triển nhất quán.  
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Tài liệu này được xây dựng nhằm trở thành điểm tham chiếu chung cho Game Designer, Programmer, Artist, UI/UX Designer, QA và Project Manager trong suốt quá trình phát triển dự án.
 
 ## **1.1. Thông tin tài liệu**
 
 | Thuộc tính | Nội dung |
 | ----- | ----- |
-<<<<<<< HEAD
 | Tên tài liệu | Game Vision Document — Banyan Days |
 | Tagline chính | A Place to Begin Again. |
 | Tagline marketing phụ | Build a Life. Rebuild What Matters. |
-=======
-| Tên tài liệu | Game Vision Document — Start Again |
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline Vision — premise đã được đối chiếu với Story v1.1; tiếp tục rà soát các tài liệu liên quan  |
 | Mục đích | Thống nhất tầm nhìn sản phẩm, trải nghiệm người chơi, Design Pillars và nguyên tắc ra quyết định  |
@@ -30,11 +22,7 @@ Tài liệu này được xây dựng nhằm trở thành điểm tham chiếu c
 
 ## **1.2. Mục đích và phạm vi**
 
-<<<<<<< HEAD
 Game Vision xác định Banyan Days muốn trở thành trò chơi như thế nào, muốn người chơi cảm nhận điều gì và những nguyên tắc nào cần được giữ vững trong suốt quá trình phát triển. Đây là điểm tham chiếu chung để đánh giá ý tưởng, tính năng, nội dung, mỹ thuật và quyết định kỹ thuật.
-=======
-Game Vision xác định Start Again muốn trở thành trò chơi như thế nào, muốn người chơi cảm nhận điều gì và những nguyên tắc nào cần được giữ vững trong suốt quá trình phát triển. Đây là điểm tham chiếu chung để đánh giá ý tưởng, tính năng, nội dung, mỹ thuật và quyết định kỹ thuật.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 Tài liệu trả lời các câu hỏi: Vì sao dự án tồn tại? Trải nghiệm nào là trọng tâm? Người chơi mục tiêu là ai ở mức giả thuyết? Giá trị nào định hình thiết kế? Nhóm cần ưu tiên điều gì để tạo ra sản phẩm hoàn chỉnh trong nguồn lực hiện có?
 
@@ -54,22 +42,14 @@ Tài liệu trả lời các câu hỏi: Vì sao dự án tồn tại? Trải ng
 Câu tuyên bố kết nối ba trục định hướng: hành trình trở về và làm lại cuộc đời; quá trình xây dựng cuộc sống/khởi nghiệp tại quê nhà; và việc dần đối diện với những góc khuất, sự thật khắc nghiệt trong xã hội hiện đại. Đây là định vị trải nghiệm, không phải tóm tắt toàn bộ cốt truyện hay lời hứa về số lượng nhánh kết thúc.
 
 **2.2. Product Vision**  
-<<<<<<< HEAD
 Banyan Days là một trò chơi 2D lấy bối cảnh thế giới hiện thực, xoay quanh hành trình một nhân vật trở về quê và bắt đầu xây dựng lại cuộc sống thông qua con đường khởi nghiệp. Trong quá trình đó, người chơi từng bước tham gia vào đời sống địa phương, phát triển công việc và các mối quan hệ, đồng thời khám phá những vấn đề, mâu thuẫn và sự thật khắc nghiệt ẩn sau vẻ bình dị của cộng đồng.
-=======
-Start Again là một trò chơi 2D lấy bối cảnh thế giới hiện thực, xoay quanh hành trình một nhân vật trở về quê và bắt đầu xây dựng lại cuộc sống thông qua con đường khởi nghiệp. Trong quá trình đó, người chơi từng bước tham gia vào đời sống địa phương, phát triển công việc và các mối quan hệ, đồng thời khám phá những vấn đề, mâu thuẫn và sự thật khắc nghiệt ẩn sau vẻ bình dị của cộng đồng.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 Trò chơi hướng đến sự kết hợp giữa trải nghiệm xây dựng/phát triển, mô phỏng đời sống và kể chuyện có chiều sâu. Yếu tố bí ẩn và kịch tính được dùng để tạo tò mò, thúc đẩy khám phá và làm nổi bật các vấn đề xã hội; chúng không biến thế giới game thành vũ trụ Fantasy hay siêu nhiên. Nền tảng của thế giới vẫn là đời sống con người và những vấn đề có thể tồn tại trong xã hội hiện đại.
 
 Người chơi cần cảm nhận được mối liên hệ giữa công sức bỏ ra, quyết định được đưa ra và sự thay đổi trong cuộc sống của nhân vật cũng như môi trường xung quanh. Tầm nhìn ưu tiên một hành trình có ý nghĩa và nhất quán hơn số lượng tính năng.
 
 **2.3. Elevator Pitch**  
-<<<<<<< HEAD
 Banyan Days là game 2D kể về hành trình trở về quê để khởi nghiệp và làm lại cuộc đời. Người chơi từng bước xây dựng công việc, hòa nhập với cuộc sống địa phương và khám phá những câu chuyện phía sau cộng đồng tưởng chừng bình yên. Bên cạnh cảm giác phát triển và tiến bộ, trò chơi khai thác những góc khuất của xã hội hiện đại bằng sắc thái bí ẩn, kịch tính nhưng vẫn đặt trong một thế giới gần gũi và hiện thực.
-=======
-Start Again là game 2D kể về hành trình trở về quê để khởi nghiệp và làm lại cuộc đời. Người chơi từng bước xây dựng công việc, hòa nhập với cuộc sống địa phương và khám phá những câu chuyện phía sau cộng đồng tưởng chừng bình yên. Bên cạnh cảm giác phát triển và tiến bộ, trò chơi khai thác những góc khuất của xã hội hiện đại bằng sắc thái bí ẩn, kịch tính nhưng vẫn đặt trong một thế giới gần gũi và hiện thực.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 **2.4. Experience Promise**
 
@@ -82,11 +62,7 @@ Start Again là game 2D kể về hành trình trở về quê để khởi nghi
 | Quyết định có trọng lượng | Người chơi hiểu các quyết định quan trọng và tác động của chúng. | Không hứa hẹn phân nhánh lớn nếu nội dung/nguồn lực chưa hỗ trợ. |
 
 **3.1. Nền tảng thể loại**  
-<<<<<<< HEAD
 Banyan Days không nên được định vị bằng một danh sách thể loại dài. Các yếu tố thể loại chỉ có giá trị khi mô tả đúng hoạt động người chơi thực hiện và cùng phục vụ một trải nghiệm thống nhất.
-=======
-Start Again không nên được định vị bằng một danh sách thể loại dài. Các yếu tố thể loại chỉ có giá trị khi mô tả đúng hoạt động người chơi thực hiện và cùng phục vụ một trải nghiệm thống nhất.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 | Thành phần | Vai trò | Nguyên tắc |
 | :---- | :---- | :---- |
@@ -104,11 +80,7 @@ Start Again không nên được định vị bằng một danh sách thể lo�
 * Bí ẩn có cơ sở hiện thực: kịch tính đến từ con người, hoàn cảnh, mâu thuẫn và vấn đề xã hội; không mặc định có phép thuật hay thế lực siêu nhiên.  
 * Quy mô có kiểm soát: ưu tiên chiều sâu của trải nghiệm đại diện hơn mở rộng quá nhiều hệ thống.
 
-<<<<<<< HEAD
 **3.3. Những điều Banyan Days không hướng tới**
-=======
-**3.3. Những điều Start Again không hướng tới**
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 * Không phải game Fantasy thuần túy hoặc một thế giới siêu nhiên.  
 * Không lấy chiến đấu, phép thuật hay phiêu lưu giả tưởng làm bản sắc mặc định.  
@@ -120,11 +92,7 @@ Start Again không nên được định vị bằng một danh sách thể lo�
 Chủ đề trung tâm là cơ hội làm lại cuộc đời và cái giá của việc xây dựng một tương lai mới trong một xã hội có những bất công, áp lực và sự thật không dễ đối diện. Hành trình trở về quê không chỉ là thay đổi địa điểm sống; đó là điểm khởi đầu để nhân vật đối diện với bản thân, cộng đồng và những vấn đề rộng hơn.
 
 **4.2. Bối cảnh hiện thực với sắc thái bí ẩn**  
-<<<<<<< HEAD
 Thế giới Banyan Days phải được nhận diện là thế giới gần với đời sống thực. Địa điểm, nhân vật, sự kiện và các yếu tố trình bày có thể được cách điệu để tạo bản sắc, nhưng không được khiến người chơi hiểu nhầm rằng trò chơi diễn ra trong vũ trụ Fantasy.
-=======
-Thế giới Start Again phải được nhận diện là thế giới gần với đời sống thực. Địa điểm, nhân vật, sự kiện và các yếu tố trình bày có thể được cách điệu để tạo bản sắc, nhưng không được khiến người chơi hiểu nhầm rằng trò chơi diễn ra trong vũ trụ Fantasy.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 Sắc thái bí ẩn được tạo ra thông qua thông tin chưa đầy đủ, hành vi khó hiểu, mâu thuẫn lợi ích, bí mật cá nhân hoặc vấn đề xã hội bị che giấu. Kịch tính cần xuất phát từ nguyên nhân có thể hiểu được trong bối cảnh.
 
@@ -216,11 +184,7 @@ Người chơi hiểu hành động và quyết định đóng góp gì cho mụ
 5. Mở rộng nội dung, biến thể và polish sau khi trải nghiệm nền tảng ổn định.
 
 **7.1. Trải nghiệm mong muốn**  
-<<<<<<< HEAD
 Banyan Days hướng tới sự đan xen giữa cảm giác xây dựng/phát triển và động lực khám phá câu chuyện. Người chơi nên thấy mình đang từng bước tạo dựng một cuộc sống mới, đồng thời có lý do để quan tâm đến con người và những sự việc diễn ra xung quanh.
-=======
-Start Again hướng tới sự đan xen giữa cảm giác xây dựng/phát triển và động lực khám phá câu chuyện. Người chơi nên thấy mình đang từng bước tạo dựng một cuộc sống mới, đồng thời có lý do để quan tâm đến con người và những sự việc diễn ra xung quanh.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 | Chặng trải nghiệm | Cảm nhận cần hướng tới | Câu hỏi kiểm chứng |
 | :---- | :---- | :---- |
@@ -261,11 +225,7 @@ Không nên duy trì sắc thái u tối hoặc căng thẳng liên tục. Sự 
 Game Vision xác định thế giới là hiện thực và có sắc thái bí ẩn/kịch tính. Art Vision v1.0 chuyển định hướng thành ngôn ngữ hình ảnh 2D Stylized Pixel Art với Camera A, tỷ lệ, palette, ánh sáng, môi trường, nhân vật, UI và animation. Mỹ thuật có thể cách điệu nhưng không làm sai lệch bản chất hiện thực của bối cảnh. Runtime test Godot được ghi riêng trong Art Style Prototype Report.
 
 **9.1. Tầm nhìn dài hạn và MVP**  
-<<<<<<< HEAD
 Tầm nhìn dài hạn mô tả trải nghiệm Banyan Days muốn hướng tới. MVP là phạm vi nhỏ nhất đủ hoàn chỉnh để kiểm chứng các giả thuyết quan trọng. MVP phải có luồng chơi liền mạch để người chơi hiểu mục tiêu, thực hiện hành động, nhận kết quả và biết bước tiếp theo.
-=======
-Tầm nhìn dài hạn mô tả trải nghiệm Start Again muốn hướng tới. MVP là phạm vi nhỏ nhất đủ hoàn chỉnh để kiểm chứng các giả thuyết quan trọng. MVP phải có luồng chơi liền mạch để người chơi hiểu mục tiêu, thực hiện hành động, nhận kết quả và biết bước tiếp theo.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 **9.2. Nguyên tắc xác định MVP**
 
@@ -319,11 +279,7 @@ Không đặt KPI định lượng tùy ý khi chưa có baseline. Trước tiê
 
 **11.1. Non-Goals**
 
-<<<<<<< HEAD
 * Không biến Banyan Days thành game Fantasy chỉ vì sử dụng thủ pháp hình ảnh cách điệu.  
-=======
-* Không biến Start Again thành game Fantasy chỉ vì sử dụng thủ pháp hình ảnh cách điệu.  
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 * Không triển khai mọi thể loại hoặc hệ thống có thể liên tưởng từ Life Simulation hay RPG.  
 * Không xây dựng thế giới quá rộng trước khi một khu vực đại diện có trải nghiệm hoàn chỉnh.  
 * Không tạo hàng loạt NPC, nhiệm vụ hoặc nhánh truyện nếu không có vai trò rõ ràng.  
@@ -380,15 +336,9 @@ Game Vision chốt định hướng sản phẩm ở cấp cao nhưng không t�
 **14.1. Quy tắc cập nhật Vision**  
 Nếu tài liệu tiếp theo cung cấp bằng chứng cho thấy một chi tiết trong Vision chưa chính xác, Vision phải được cập nhật. Vision là chuẩn định hướng nhưng không bất biến. Mọi thay đổi phải có lý do, phiên bản và ghi nhận quyết định.
 
-<<<<<<< HEAD
 Banyan Days là trò chơi 2D phát triển bằng Godot, lấy thế giới hiện thực làm nền tảng. Trò chơi xoay quanh hành trình một nhân vật trở về quê, bắt đầu xây dựng lại cuộc sống thông qua con đường khởi nghiệp, tham gia đời sống cộng đồng và dần khám phá những sự thật khắc nghiệt ẩn sau bề mặt bình dị. Sắc thái bí ẩn và kịch tính tạo động lực khám phá nhưng không biến bối cảnh thành thế giới Fantasy.
 
 Trải nghiệm Banyan Days hướng tới kết hợp cảm giác xây dựng/phát triển với đời sống cộng đồng và kể chuyện có chiều sâu. Người chơi cần hiểu vì sao mình bắt đầu, thấy nỗ lực tạo ra thay đổi, quan tâm đến con người và có động lực tìm hiểu những vấn đề đang diễn ra.
-=======
-Start Again là trò chơi 2D phát triển bằng Godot, lấy thế giới hiện thực làm nền tảng. Trò chơi xoay quanh hành trình một nhân vật trở về quê, bắt đầu xây dựng lại cuộc sống thông qua con đường khởi nghiệp, tham gia đời sống cộng đồng và dần khám phá những sự thật khắc nghiệt ẩn sau bề mặt bình dị. Sắc thái bí ẩn và kịch tính tạo động lực khám phá nhưng không biến bối cảnh thành thế giới Fantasy.
-
-Trải nghiệm Start Again hướng tới kết hợp cảm giác xây dựng/phát triển với đời sống cộng đồng và kể chuyện có chiều sâu. Người chơi cần hiểu vì sao mình bắt đầu, thấy nỗ lực tạo ra thay đổi, quan tâm đến con người và có động lực tìm hiểu những vấn đề đang diễn ra.
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 Năm Design Pillars định hình quyết định thiết kế:
 

@@ -2,14 +2,10 @@ config_version=5
 
 [application]
 
-<<<<<<< HEAD
 config/name="Banyan Days"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="Godot/app_userdata/Start Again - Art Style Prototype"
 config/description="Banyan Days — A Place to Begin Again."
-=======
-config/name="Start Again - Art Style Prototype"
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 run/main_scene="res://Main.tscn"
 config/features=PackedStringArray("4.2", "GL Compatibility")
 

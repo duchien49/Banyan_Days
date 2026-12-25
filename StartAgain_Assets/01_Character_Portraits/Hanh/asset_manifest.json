@@ -1,10 +1,6 @@
 {
   "manifest_version": "1.0",
-<<<<<<< HEAD
   "project": "Banyan Days",
-=======
-  "project": "START AGAIN",
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
   "character_id": "npc_hanh",
   "npc_code": "NPC-003",
   "display_name": "Cô Hạnh",
@@ -19,11 +15,7 @@
   ],
   "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
   "source_analysis": "StartAgain_Assets/09_Reports/official_hanh_image_analysis_before_extraction.md",
-<<<<<<< HEAD
   "palette_samples": "StartAgain_Assets/07_Processed_Assets/hanh_official_source_working/thu_official_palette_samples.json",
-=======
-  "palette_samples": "StartAgain_Assets/07_Processed_Assets/hanh_official_source_working/hanh_official_palette_samples.json",
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
   "contact_sheets": [
     "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_dialogue_portraits_v01.png",
     "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_turnaround_cutouts_v01.png",

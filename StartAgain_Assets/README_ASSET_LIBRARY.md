@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # Banyan Days — Asset Library Map
-=======
-# Start Again — Asset Library Map
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 All deliverable images are grouped by major asset category, then by character. Character folders are flat: keep the related images directly inside the character folder and do not add nested folders.
 

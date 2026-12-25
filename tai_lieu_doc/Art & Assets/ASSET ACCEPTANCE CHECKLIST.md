@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # ASSET ACCEPTANCE CHECKLIST — Banyan Days
-=======
-# ASSET ACCEPTANCE CHECKLIST — START AGAIN
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
@@ -66,11 +62,7 @@
 | assets/characters/temp.txt | REJECT placeholder | 0 byte, không phải hình ảnh/asset |
 | assets/environment/temp.txt | REJECT placeholder | 0 byte, không phải hình ảnh/asset |
 | assets/ui/temp.txt | REJECT placeholder | 0 byte, không phải hình ảnh/asset |
-<<<<<<< HEAD
 | Prototype Main.gd/Main.tscn | Không phải production art | Hình minh họa procedural, đã chạy headless với Godot 4.5.1; chưa phải art runtime |
-=======
-| Prototype Main.gd/Main.tscn | Không phải production art | Hình minh họa procedural, runtime chưa được mở bằng Godot |
->>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 Các file temp.txt có thể được giữ làm dấu thư mục nhưng phải loại khỏi danh sách asset và không được gán trạng thái Approved.
 
