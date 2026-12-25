@@ -1,0 +1,180 @@
+{
+  "status": "draft",
+  "frame_size": [
+    16,
+    24
+  ],
+  "layout": [
+    4,
+    1
+  ],
+  "fps": 4,
+  "loop": true,
+  "anchor_proposal": [
+    8,
+    24
+  ],
+  "palette": {
+    ".": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "o": [
+      60,
+      59,
+      65,
+      255
+    ],
+    "h": [
+      62,
+      57,
+      57,
+      255
+    ],
+    "H": [
+      127,
+      103,
+      96,
+      255
+    ],
+    "s": [
+      221,
+      168,
+      148,
+      255
+    ],
+    "S": [
+      244,
+      232,
+      221,
+      255
+    ],
+    "w": [
+      238,
+      237,
+      238,
+      255
+    ],
+    "g": [
+      196,
+      196,
+      197,
+      255
+    ],
+    "b": [
+      69,
+      77,
+      86,
+      255
+    ]
+  },
+  "frames": [
+    [
+      "................",
+      ".....oooooo.....",
+      "....ohHHhhho....",
+      "...ohHHhhhhho...",
+      "..ohHHhhhhhhho..",
+      "..ohhhhhhhhhho..",
+      ".ohhhHhhhhhhhho.",
+      ".ohhhsshhsshhho.",
+      "..ohosSssSsso...",
+      "...osSosSosso...",
+      "...osSSssSSso...",
+      ".....osssso.....",
+      ".....obbbbo.....",
+      "....obwwwwbo....",
+      "...obgwwwwgbo...",
+      "...osgwwwwgso...",
+      "...osbwwwwbso...",
+      "...osbggggbso...",
+      "....oobbbboo....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      "....owwoowwo....",
+      "....ooo..ooo...."
+    ],
+    [
+      "................",
+      ".....oooooo.....",
+      "....ohHHhhho....",
+      "...ohHHhhhhho...",
+      "..ohHHhhhhhhho..",
+      "..ohhhhhhhhhho..",
+      ".ohhhHhhhhhhhho.",
+      ".ohhhsshhsshhho.",
+      "..ohosSssSsso...",
+      "...osSosSosso...",
+      "...osSSssSSso...",
+      ".....osssso.....",
+      ".....obbbbo.....",
+      "....obgwwgbo....",
+      "...obgwwwwgbo...",
+      "...osgwwwwgso...",
+      "...osbwwwwbso...",
+      "...osbggggbso...",
+      "....oobbbboo....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      "....owwoowwo....",
+      "....ooo..ooo...."
+    ],
+    [
+      "................",
+      "................",
+      ".....oooooo.....",
+      "....ohHHhhho....",
+      "...ohHHhhhhho...",
+      "..ohHHhhhhhhho..",
+      "..ohhhhhhhhhho..",
+      ".ohhhHhhhhhhhho.",
+      ".ohhhsshhsshhho.",
+      "..ohosSssSsso...",
+      "...osSosSosso...",
+      "...osSSssSSso...",
+      ".....osssso.....",
+      ".....obbbbo.....",
+      "...obgwwwwgbo...",
+      "...osgwwwwgso...",
+      "...osbwwwwbso...",
+      "...osbggggbso...",
+      "....oobbbboo....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      "....owwoowwo....",
+      "....ooo..ooo...."
+    ],
+    [
+      "................",
+      ".....oooooo.....",
+      "....ohHHhhho....",
+      "...ohHHhhhhho...",
+      "..ohHHhhhhhhho..",
+      "..ohhhhhhhhhho..",
+      ".ohhhHhhhhhhhho.",
+      ".ohhhsshhsshhho.",
+      "..ohosSssSsso...",
+      "...osSosSosso...",
+      "...osSSssSSso...",
+      ".....osssso.....",
+      ".....obbbbo.....",
+      "....obgwwgbo....",
+      "...obgwwwwgbo...",
+      "...osgwwwwgso...",
+      "...osbwwwwbso...",
+      "...osbggggbso...",
+      "....oobbbboo....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      ".....obobbo.....",
+      "....owwoowwo....",
+      "....ooo..ooo...."
+    ]
+  ],
+  "reference": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_front_official_v01.png"
+}

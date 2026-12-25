@@ -1,0 +1,1163 @@
+{
+  "manifest_version": "1.0",
+  "project": "Banyan Days",
+  "character_id": "npc_thu",
+  "display_name": "Thu",
+  "extraction_batch": "Official Thu image asset extraction — 2026-12-08",
+  "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+  "source_original_path": "D:/Saved Games/download/Bảng nhân vật pixel art Thu.png",
+  "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+  "source_dimensions": [
+    1535,
+    1024
+  ],
+  "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
+  "source_analysis": "StartAgain_Assets/09_Reports/official_thu_image_analysis_before_extraction.md",
+  "palette_samples": "StartAgain_Assets/07_Processed_Assets/thu_official_source_working/thu_official_palette_samples.json",
+  "contact_sheets": [
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_dialogue_portraits_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_turnaround_cutouts_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_additional_poses_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_props_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_vfx_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_turnaround_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_expressions_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_palette_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_animation_reference_rows_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_additional_poses_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_props_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Thu/thu_vfx_reference_v01.png"
+  ],
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/thu_official_source_working/extract_thu_official_assets.ps1",
+  "segmentation_parameters": {
+    "background_connectivity": "4-connected perimeter flood",
+    "character_foreground_connectivity": "8-connected largest component",
+    "minimum_channel": 150,
+    "prop_and_vfx_policy": "all remaining source components retained to preserve disconnected icon details",
+    "maximum_channel_chroma": 40
+  },
+  "asset_set_counts": {
+    "total": 32,
+    "additional_pose_cutouts": 3,
+    "prop_cutouts": 7,
+    "turnaround_cutouts": 4,
+    "vfx_icon_cutouts": 4,
+    "dialogue_portraits": 7,
+    "opaque_reference_panels": 7
+  },
+  "assets": [
+    {
+      "asset_id": "THU-PORTRAIT-OFFICIAL-01",
+      "asset_name": "character_thu_bustup_official_v01.png",
+      "asset_type": "bust-up dialogue portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 318,
+        "y": 616,
+        "height": 372,
+        "x": 88
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/Thu/character_thu_bustup_official_v01.png",
+      "output_dimensions": [
+        318,
+        372
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Lower torso is clipped by the source panel.",
+      "observed_content": "Official high-detail three-quarter bust portrait",
+      "mask_pixels_retained": 75900,
+      "background_pixels_removed": 42396,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 75900
+    },
+    {
+      "asset_id": "THU-EXPRESSION-01",
+      "asset_name": "character_thu_expression_01_neutral_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 176,
+        "y": 72,
+        "height": 172,
+        "x": 868
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_01_neutral_official_v01.png",
+      "output_dimensions": [
+        176,
+        172
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. The top-left crop clears the overlapping panel-header chrome above the hair.",
+      "observed_content": "Neutral expression",
+      "mask_pixels_retained": 17527,
+      "background_pixels_removed": 12745,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 18513
+    },
+    {
+      "asset_id": "THU-EXPRESSION-02",
+      "asset_name": "character_thu_expression_02_gentle_smile_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 176,
+        "y": 72,
+        "height": 172,
+        "x": 1060
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_02_gentle_smile_official_v01.png",
+      "output_dimensions": [
+        176,
+        172
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Gentle smile",
+      "mask_pixels_retained": 16964,
+      "background_pixels_removed": 13308,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 16964
+    },
+    {
+      "asset_id": "THU-EXPRESSION-03",
+      "asset_name": "character_thu_expression_03_stern_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 176,
+        "y": 72,
+        "height": 172,
+        "x": 1243
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_03_stern_official_v01.png",
+      "output_dimensions": [
+        176,
+        172
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Serious gaze and slightly furrowed brow",
+      "mask_pixels_retained": 17015,
+      "background_pixels_removed": 13257,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 17015
+    },
+    {
+      "asset_id": "THU-EXPRESSION-04",
+      "asset_name": "character_thu_expression_04_concerned_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 176,
+        "y": 230,
+        "height": 156,
+        "x": 868
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_04_concerned_official_v01.png",
+      "output_dimensions": [
+        176,
+        156
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Open-mouth concerned expression",
+      "mask_pixels_retained": 14584,
+      "background_pixels_removed": 12872,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 14584
+    },
+    {
+      "asset_id": "THU-EXPRESSION-05",
+      "asset_name": "character_thu_expression_05_serious_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 176,
+        "y": 230,
+        "height": 156,
+        "x": 1060
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_05_serious_official_v01.png",
+      "output_dimensions": [
+        176,
+        156
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Serious expression",
+      "mask_pixels_retained": 13614,
+      "background_pixels_removed": 13842,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 13614
+    },
+    {
+      "asset_id": "THU-EXPRESSION-06",
+      "asset_name": "character_thu_expression_06_thoughtful_official_v01.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 176,
+        "y": 230,
+        "height": 156,
+        "x": 1243
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_06_thoughtful_official_v01.png",
+      "output_dimensions": [
+        176,
+        156
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Thoughtful chin-resting pose",
+      "mask_pixels_retained": 13922,
+      "background_pixels_removed": 13534,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 13922
+    },
+    {
+      "asset_id": "THU-SPRITE-FRONT",
+      "asset_name": "character_thu_standing_front_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 120,
+        "y": 84,
+        "height": 272,
+        "x": 121
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_front_official_v01.png",
+      "output_dimensions": [
+        120,
+        272
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Front view; apron-free green jacket and shoulder bag straps visible",
+      "mask_pixels_retained": 17088,
+      "background_pixels_removed": 15552,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 17088
+    },
+    {
+      "asset_id": "THU-SPRITE-RIGHT",
+      "asset_name": "character_thu_standing_right_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 120,
+        "y": 84,
+        "height": 272,
+        "x": 277
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_right_official_v01.png",
+      "output_dimensions": [
+        120,
+        272
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Right-facing view with crossbody bag",
+      "mask_pixels_retained": 13681,
+      "background_pixels_removed": 18959,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 13681
+    },
+    {
+      "asset_id": "THU-SPRITE-BACK",
+      "asset_name": "character_thu_standing_back_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 120,
+        "y": 84,
+        "height": 272,
+        "x": 440
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_back_official_v01.png",
+      "output_dimensions": [
+        120,
+        272
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Back view with crossbody strap",
+      "mask_pixels_retained": 16848,
+      "background_pixels_removed": 15792,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 16848
+    },
+    {
+      "asset_id": "THU-SPRITE-LEFT",
+      "asset_name": "character_thu_standing_left_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 120,
+        "y": 84,
+        "height": 272,
+        "x": 595
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_left_official_v01.png",
+      "output_dimensions": [
+        120,
+        272
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Left-facing view with crossbody bag",
+      "mask_pixels_retained": 14103,
+      "background_pixels_removed": 18537,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 14103
+    },
+    {
+      "asset_id": "THU-POSE-01",
+      "asset_name": "character_thu_pose_01_carrying_produce_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 106,
+        "y": 440,
+        "height": 220,
+        "x": 1206
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_pose_01_carrying_produce_official_v01.png",
+      "output_dimensions": [
+        106,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Carrying a produce crate",
+      "mask_pixels_retained": 10847,
+      "background_pixels_removed": 12473,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 10847
+    },
+    {
+      "asset_id": "THU-POSE-02",
+      "asset_name": "character_thu_pose_02_checking_paper_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 106,
+        "y": 440,
+        "height": 220,
+        "x": 1314
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_pose_02_checking_paper_official_v01.png",
+      "output_dimensions": [
+        106,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Holding and looking at paper",
+      "mask_pixels_retained": 10462,
+      "background_pixels_removed": 12858,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 10462
+    },
+    {
+      "asset_id": "THU-POSE-03",
+      "asset_name": "character_thu_pose_03_folded_arms_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 96,
+        "y": 440,
+        "height": 220,
+        "x": 1420
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_pose_03_folded_arms_official_v01.png",
+      "output_dimensions": [
+        96,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Standing with folded arms",
+      "mask_pixels_retained": 10238,
+      "background_pixels_removed": 10882,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 10238
+    },
+    {
+      "asset_id": "THU-PROP-01",
+      "asset_name": "prop_thu_produce_crate_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 84,
+        "y": 724,
+        "height": 70,
+        "x": 1219
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_produce_crate_official_v01.png",
+      "output_dimensions": [
+        84,
+        70
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Wooden produce crate with leafy greens",
+      "mask_pixels_retained": 3632,
+      "background_pixels_removed": 2248,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3632
+    },
+    {
+      "asset_id": "THU-PROP-02",
+      "asset_name": "prop_thu_receipt_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 62,
+        "y": 724,
+        "height": 72,
+        "x": 1308
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_receipt_official_v01.png",
+      "output_dimensions": [
+        62,
+        72
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Paper receipt",
+      "mask_pixels_retained": 2357,
+      "background_pixels_removed": 2107,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2357
+    },
+    {
+      "asset_id": "THU-PROP-03",
+      "asset_name": "prop_thu_ledger_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 66,
+        "y": 724,
+        "height": 72,
+        "x": 1380
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_ledger_official_v01.png",
+      "output_dimensions": [
+        66,
+        72
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Brown ledger or book",
+      "mask_pixels_retained": 2529,
+      "background_pixels_removed": 2223,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2529
+    },
+    {
+      "asset_id": "THU-PROP-04",
+      "asset_name": "prop_thu_tote_bag_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 60,
+        "y": 714,
+        "height": 82,
+        "x": 1449
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_tote_bag_official_v01.png",
+      "output_dimensions": [
+        60,
+        82
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Light canvas tote bag",
+      "mask_pixels_retained": 3716,
+      "background_pixels_removed": 1204,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3716
+    },
+    {
+      "asset_id": "THU-PROP-05",
+      "asset_name": "prop_thu_leafy_greens_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 72,
+        "y": 798,
+        "height": 70,
+        "x": 1218
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_leafy_greens_official_v01.png",
+      "output_dimensions": [
+        72,
+        70
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Leafy green vegetable bunch",
+      "mask_pixels_retained": 3152,
+      "background_pixels_removed": 1888,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3152
+    },
+    {
+      "asset_id": "THU-PROP-06",
+      "asset_name": "prop_thu_tomatoes_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 74,
+        "y": 802,
+        "height": 68,
+        "x": 1318
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_tomatoes_official_v01.png",
+      "output_dimensions": [
+        74,
+        68
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Two tomatoes",
+      "mask_pixels_retained": 2530,
+      "background_pixels_removed": 2502,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2530
+    },
+    {
+      "asset_id": "THU-PROP-07",
+      "asset_name": "prop_thu_cucumbers_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 94,
+        "y": 802,
+        "height": 70,
+        "x": 1397
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_cucumbers_official_v01.png",
+      "output_dimensions": [
+        94,
+        70
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Several cucumbers",
+      "mask_pixels_retained": 3082,
+      "background_pixels_removed": 3498,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3082
+    },
+    {
+      "asset_id": "THU-VFX-01",
+      "asset_name": "vfx_thu_dialogue_bubble_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 74,
+        "y": 925,
+        "height": 68,
+        "x": 1215
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_dialogue_bubble_official_v01.png",
+      "output_dimensions": [
+        74,
+        68
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Speech bubble with ellipsis",
+      "mask_pixels_retained": 1667,
+      "background_pixels_removed": 3365,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1667
+    },
+    {
+      "asset_id": "THU-VFX-02",
+      "asset_name": "vfx_thu_checkmark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 76,
+        "y": 925,
+        "height": 68,
+        "x": 1295
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_checkmark_official_v01.png",
+      "output_dimensions": [
+        76,
+        68
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Green circle with a white check mark",
+      "mask_pixels_retained": 1956,
+      "background_pixels_removed": 3212,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1956
+    },
+    {
+      "asset_id": "THU-VFX-03",
+      "asset_name": "vfx_thu_question_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 72,
+        "y": 925,
+        "height": 68,
+        "x": 1375
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_question_mark_official_v01.png",
+      "output_dimensions": [
+        72,
+        68
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Blue question mark",
+      "mask_pixels_retained": 1163,
+      "background_pixels_removed": 3733,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1163
+    },
+    {
+      "asset_id": "THU-VFX-04",
+      "asset_name": "vfx_thu_sparkles_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 66,
+        "y": 925,
+        "height": 68,
+        "x": 1450
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_sparkles_official_v01.png",
+      "output_dimensions": [
+        66,
+        68
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Four golden sparkle marks",
+      "mask_pixels_retained": 887,
+      "background_pixels_removed": 3601,
+      "foreground_component_count": 4,
+      "largest_component_pixels": 405
+    },
+    {
+      "asset_id": "THU-REF-TURNAROUND",
+      "asset_name": "character_thu_turnaround_reference_v01.png",
+      "asset_type": "turnaround reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 755,
+        "y": 45,
+        "height": 348,
+        "x": 15
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_turnaround_reference_v01.png",
+      "output_dimensions": [
+        755,
+        348
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with title/border/labels and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "THU-REF-EXPRESSIONS",
+      "asset_name": "character_thu_expressions_reference_v01.png",
+      "asset_type": "expressions reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 733,
+        "y": 47,
+        "height": 346,
+        "x": 786
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expressions_reference_v01.png",
+      "output_dimensions": [
+        733,
+        346
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with all six supplied expressions and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "THU-REF-PALETTE",
+      "asset_name": "reference_thu_color_palette_source_panel.png",
+      "asset_type": "color palette reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 468,
+        "y": 404,
+        "height": 202,
+        "x": 15
+      },
+      "output_file": "StartAgain_Assets/07_Processed_Assets/Thu/reference_thu_color_palette_source_panel.png",
+      "output_dimensions": [
+        468,
+        202
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque source panel. Palette text is also transcribed into a separate JSON record."
+    },
+    {
+      "asset_id": "THU-REF-ANIMATION",
+      "asset_name": "character_thu_animation_rows_reference_v01.png",
+      "asset_type": "animation examples reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 704,
+        "y": 404,
+        "height": 594,
+        "x": 492
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_animation_rows_reference_v01.png",
+      "output_dimensions": [
+        704,
+        594
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Eight rows remain intact; cell bounds, timing, pivots, and runtime frame size are unspecified."
+    },
+    {
+      "asset_id": "THU-REF-POSES",
+      "asset_name": "character_thu_additional_poses_reference_v01.png",
+      "asset_type": "additional poses reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 318,
+        "y": 404,
+        "height": 262,
+        "x": 1201
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_additional_poses_reference_v01.png",
+      "output_dimensions": [
+        318,
+        262
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Three supplied poses remain intact in their labeled panel."
+    },
+    {
+      "asset_id": "THU-REF-PROPS",
+      "asset_name": "prop_thu_items_reference_v01.png",
+      "asset_type": "props reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 318,
+        "y": 674,
+        "height": 213,
+        "x": 1201
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_items_reference_v01.png",
+      "output_dimensions": [
+        318,
+        213
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Seven small supplied items remain intact in their labeled panel."
+    },
+    {
+      "asset_id": "THU-REF-VFX",
+      "asset_name": "vfx_thu_effects_reference_v01.png",
+      "asset_type": "VFX reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_dimensions": [
+        1535,
+        1024
+      ],
+      "source_region": {
+        "width": 318,
+        "y": 892,
+        "height": 112,
+        "x": 1201
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_effects_reference_v01.png",
+      "output_dimensions": [
+        318,
+        112
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Four small supplied effects remain intact in their labeled panel."
+    }
+  ],
+  "source_role": "Local Agricultural Supplier",
+  "npc_code": "NPC-001",
+  "supporting_processing_scripts": [
+    "StartAgain_Assets/07_Processed_Assets/thu_official_source_working/extract_thu_official_assets.ps1",
+    "StartAgain_Assets/07_Processed_Assets/thu_official_source_working/verify_thu_official_assets.ps1",
+    "StartAgain_Assets/07_Processed_Assets/minh_official_source_working/scan_project_images.ps1"
+  ],
+  "overall_status": "REVIEW",
+  "folder_scheme": "Canonical outputs categorized to mirror the user-established Minh folders; dialogue portrait expressions remain with portraits, while the source expressions panel is under 02_Character_Expressions/Thu."
+}
+

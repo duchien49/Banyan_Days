@@ -1,0 +1,1230 @@
+{
+  "manifest_version": "1.0",
+  "project": "Banyan Days",
+  "character_id": "npc_binh",
+  "npc_code": "NPC-002",
+  "display_name": "Bình",
+  "role": "Delivery driver",
+  "extraction_batch": "Official Bình image asset extraction — 2026-12-08",
+  "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+  "source_original_path": "D:/Saved Games/download/Bảng nhân vật pixel Bình — Tài xế giao hàng.png",
+  "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
+  "source_analysis": "StartAgain_Assets/09_Reports/official_binh_image_analysis_before_extraction.md",
+  "palette_samples": "StartAgain_Assets/07_Processed_Assets/binh_official_source_working/thu_official_palette_samples.json",
+  "contact_sheets": [
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_dialogue_portraits_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_turnaround_cutouts_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_additional_poses_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_props_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_vfx_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_turnaround_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_expressions_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_palette_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_animation_reference_rows_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_additional_poses_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_props_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Binh/binh_vfx_reference_v01.png"
+  ],
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/binh_official_source_working/extract_binh_official_assets.ps1",
+  "segmentation_parameters": {
+    "detached_effect_policy": "largest character component retained for expression portraits",
+    "minimum_channel": 150,
+    "character_foreground_connectivity": "8-connected largest component",
+    "props_and_vfx_policy": "all source components retained for effect icons; largest component retained for props",
+    "maximum_channel_chroma": 40,
+    "background_connectivity": "4-connected perimeter flood"
+  },
+  "overall_status": "REVIEW",
+  "asset_set_counts": {
+    "turnaround_cutouts": 4,
+    "prop_cutouts": 6,
+    "opaque_reference_panels": 7,
+    "vfx_icon_cutouts": 5,
+    "additional_pose_cutouts": 3,
+    "dialogue_portraits": 9,
+    "total": 34
+  },
+  "assets": [
+    {
+      "asset_id": "BINH-PORTRAIT-OFFICIAL-01",
+      "asset_name": "character_binh_bustup_official_v01.png",
+      "asset_type": "bust-up dialogue portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 354,
+        "x": 54,
+        "height": 376,
+        "y": 620
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/Binh/character_binh_bustup_official_v01.png",
+      "output_dimensions": [
+        354,
+        376
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. The lower torso is clipped by the source panel.",
+      "observed_content": "Official three-quarter bust portrait with a serious expression",
+      "mask_pixels_retained": 79612,
+      "background_pixels_removed": 53492,
+      "foreground_component_count": 4,
+      "largest_component_pixels": 79612
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-01",
+      "asset_name": "character_binh_expression_01_solemn_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 816,
+        "height": 150,
+        "y": 70
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_01_solemn_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Solemn, restrained expression",
+      "mask_pixels_retained": 11472,
+      "background_pixels_removed": 11028,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 11472
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-02",
+      "asset_name": "character_binh_expression_02_serious_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 992,
+        "height": 150,
+        "y": 70
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_02_serious_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Serious expression with lowered gaze",
+      "mask_pixels_retained": 11469,
+      "background_pixels_removed": 11031,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 11469
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-03",
+      "asset_name": "character_binh_expression_03_speaking_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 1168,
+        "height": 150,
+        "y": 70
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_03_speaking_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Open-mouth speaking expression",
+      "mask_pixels_retained": 11518,
+      "background_pixels_removed": 10982,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 11518
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-04",
+      "asset_name": "character_binh_expression_04_smiling_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 1344,
+        "height": 150,
+        "y": 70
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_04_smiling_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Closed-eye smile",
+      "mask_pixels_retained": 11485,
+      "background_pixels_removed": 11015,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 11485
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-05",
+      "asset_name": "character_binh_expression_05_concerned_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 816,
+        "height": 150,
+        "y": 225
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_05_concerned_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Largest-component mask omits detached annotation marks when they are separate from the character.",
+      "observed_content": "Concerned expression; detached tear mark remains visible in the opaque source panel",
+      "mask_pixels_retained": 11346,
+      "background_pixels_removed": 11154,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 11346
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-06",
+      "asset_name": "character_binh_expression_06_surprised_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 992,
+        "height": 150,
+        "y": 225
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_06_surprised_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Largest-component mask omits detached annotation marks when they are separate from the character.",
+      "observed_content": "Surprised expression with detached exclamation mark in the source panel",
+      "mask_pixels_retained": 11228,
+      "background_pixels_removed": 11272,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 11228
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-07",
+      "asset_name": "character_binh_expression_07_worried_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 1168,
+        "height": 150,
+        "y": 225
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_07_worried_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Largest-component mask omits detached annotation marks when they are separate from the character.",
+      "observed_content": "Worried expression with a detached breath-puff mark in the source panel",
+      "mask_pixels_retained": 11660,
+      "background_pixels_removed": 10840,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 11660
+    },
+    {
+      "asset_id": "BINH-EXPRESSION-08",
+      "asset_name": "character_binh_expression_08_tired_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 150,
+        "x": 1344,
+        "height": 150,
+        "y": 225
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_08_tired_official_v01.png",
+      "output_dimensions": [
+        150,
+        150
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Tired expression with closed eyes",
+      "mask_pixels_retained": 11564,
+      "background_pixels_removed": 10936,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 11564
+    },
+    {
+      "asset_id": "BINH-SPRITE-FRONT",
+      "asset_name": "character_binh_standing_front_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 130,
+        "x": 110,
+        "height": 284,
+        "y": 72
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_front_official_v01.png",
+      "output_dimensions": [
+        130,
+        284
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Front view with delivery uniform and crossbody bag",
+      "mask_pixels_retained": 17787,
+      "background_pixels_removed": 19133,
+      "foreground_component_count": 6,
+      "largest_component_pixels": 17787
+    },
+    {
+      "asset_id": "BINH-SPRITE-RIGHT",
+      "asset_name": "character_binh_standing_right_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 120,
+        "x": 278,
+        "height": 284,
+        "y": 72
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_right_official_v01.png",
+      "output_dimensions": [
+        120,
+        284
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Right-facing side view",
+      "mask_pixels_retained": 13964,
+      "background_pixels_removed": 20116,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 13964
+    },
+    {
+      "asset_id": "BINH-SPRITE-BACK",
+      "asset_name": "character_binh_standing_back_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 122,
+        "x": 434,
+        "height": 284,
+        "y": 72
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_back_official_v01.png",
+      "output_dimensions": [
+        122,
+        284
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Back view with diagonal delivery strap",
+      "mask_pixels_retained": 18171,
+      "background_pixels_removed": 16477,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 18171
+    },
+    {
+      "asset_id": "BINH-SPRITE-LEFT",
+      "asset_name": "character_binh_standing_left_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 122,
+        "x": 606,
+        "height": 284,
+        "y": 72
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_left_official_v01.png",
+      "output_dimensions": [
+        122,
+        284
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Left-facing side view",
+      "mask_pixels_retained": 15266,
+      "background_pixels_removed": 19382,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 15266
+    },
+    {
+      "asset_id": "BINH-POSE-01",
+      "asset_name": "character_binh_pose_01_carrying_parcel_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 111,
+        "x": 1213,
+        "height": 220,
+        "y": 439
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_pose_01_carrying_parcel_official_v01.png",
+      "output_dimensions": [
+        111,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Carrying a cardboard parcel",
+      "mask_pixels_retained": 10439,
+      "background_pixels_removed": 13981,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 10439
+    },
+    {
+      "asset_id": "BINH-POSE-02",
+      "asset_name": "character_binh_pose_02_checking_receipt_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 106,
+        "x": 1317,
+        "height": 220,
+        "y": 439
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_pose_02_checking_receipt_official_v01.png",
+      "output_dimensions": [
+        106,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Checking a receipt",
+      "mask_pixels_retained": 9348,
+      "background_pixels_removed": 13972,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 9348
+    },
+    {
+      "asset_id": "BINH-POSE-03",
+      "asset_name": "character_binh_pose_03_delivery_bag_back_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 103,
+        "x": 1415,
+        "height": 220,
+        "y": 439
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_pose_03_delivery_bag_back_official_v01.png",
+      "output_dimensions": [
+        103,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Back view showing the delivery bag",
+      "mask_pixels_retained": 9954,
+      "background_pixels_removed": 12706,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 9954
+    },
+    {
+      "asset_id": "BINH-PROP-01",
+      "asset_name": "prop_binh_cardboard_parcel_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 75,
+        "x": 1223,
+        "height": 58,
+        "y": 720
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_cardboard_parcel_official_v01.png",
+      "output_dimensions": [
+        75,
+        58
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Cardboard delivery parcel",
+      "mask_pixels_retained": 3306,
+      "background_pixels_removed": 1044,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3306
+    },
+    {
+      "asset_id": "BINH-PROP-02",
+      "asset_name": "prop_binh_receipt_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 70,
+        "x": 1306,
+        "height": 66,
+        "y": 716
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_receipt_official_v01.png",
+      "output_dimensions": [
+        70,
+        66
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Paper receipt",
+      "mask_pixels_retained": 2156,
+      "background_pixels_removed": 2464,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2156
+    },
+    {
+      "asset_id": "BINH-PROP-03",
+      "asset_name": "prop_binh_smartphone_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 50,
+        "x": 1382,
+        "height": 66,
+        "y": 720
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_smartphone_official_v01.png",
+      "output_dimensions": [
+        50,
+        66
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Smartphone",
+      "mask_pixels_retained": 1787,
+      "background_pixels_removed": 1513,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1787
+    },
+    {
+      "asset_id": "BINH-PROP-04",
+      "asset_name": "prop_binh_delivery_backpack_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 64,
+        "x": 1440,
+        "height": 72,
+        "y": 715
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_delivery_backpack_official_v01.png",
+      "output_dimensions": [
+        64,
+        72
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Delivery backpack",
+      "mask_pixels_retained": 2644,
+      "background_pixels_removed": 1964,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2644
+    },
+    {
+      "asset_id": "BINH-PROP-05",
+      "asset_name": "prop_binh_motorcycle_helmet_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 90,
+        "x": 1220,
+        "height": 83,
+        "y": 788
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_motorcycle_helmet_official_v01.png",
+      "output_dimensions": [
+        90,
+        83
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Motorcycle helmet",
+      "mask_pixels_retained": 4380,
+      "background_pixels_removed": 3090,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 4380
+    },
+    {
+      "asset_id": "BINH-PROP-06",
+      "asset_name": "prop_binh_scooter_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 153,
+        "x": 1327,
+        "height": 94,
+        "y": 784
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_scooter_official_v01.png",
+      "output_dimensions": [
+        153,
+        94
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Delivery scooter",
+      "mask_pixels_retained": 7673,
+      "background_pixels_removed": 6709,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 7673
+    },
+    {
+      "asset_id": "BINH-VFX-01",
+      "asset_name": "vfx_binh_dialogue_bubble_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 62,
+        "x": 1223,
+        "height": 55,
+        "y": 936
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_dialogue_bubble_official_v01.png",
+      "output_dimensions": [
+        62,
+        55
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Dialogue bubble",
+      "mask_pixels_retained": 1820,
+      "background_pixels_removed": 1590,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1820
+    },
+    {
+      "asset_id": "BINH-VFX-02",
+      "asset_name": "vfx_binh_question_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 49,
+        "x": 1298,
+        "height": 58,
+        "y": 933
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_question_mark_official_v01.png",
+      "output_dimensions": [
+        49,
+        58
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Question mark",
+      "mask_pixels_retained": 1035,
+      "background_pixels_removed": 1807,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1035
+    },
+    {
+      "asset_id": "BINH-VFX-03",
+      "asset_name": "vfx_binh_exclamation_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 31,
+        "x": 1360,
+        "height": 58,
+        "y": 933
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_exclamation_mark_official_v01.png",
+      "output_dimensions": [
+        31,
+        58
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Exclamation mark",
+      "mask_pixels_retained": 671,
+      "background_pixels_removed": 1127,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 516
+    },
+    {
+      "asset_id": "BINH-VFX-04",
+      "asset_name": "vfx_binh_sparkles_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 61,
+        "x": 1397,
+        "height": 55,
+        "y": 934
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_sparkles_official_v01.png",
+      "output_dimensions": [
+        61,
+        55
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Sparkles",
+      "mask_pixels_retained": 810,
+      "background_pixels_removed": 2545,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 370
+    },
+    {
+      "asset_id": "BINH-VFX-05",
+      "asset_name": "vfx_binh_location_pin_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 48,
+        "x": 1458,
+        "height": 58,
+        "y": 931
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_location_pin_official_v01.png",
+      "output_dimensions": [
+        48,
+        58
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon from a flattened checkerboard source; inspect every edge before production use.",
+      "observed_content": "Location pin",
+      "mask_pixels_retained": 1461,
+      "background_pixels_removed": 1323,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1461
+    },
+    {
+      "asset_id": "BINH-REF-TURNAROUND",
+      "asset_name": "character_binh_turnaround_reference_v01.png",
+      "asset_type": "turnaround reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 750,
+        "x": 16,
+        "height": 346,
+        "y": 47
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_turnaround_reference_v01.png",
+      "output_dimensions": [
+        750,
+        346
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with title, labels, border, and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "BINH-REF-EXPRESSIONS",
+      "asset_name": "character_binh_expressions_reference_v01.png",
+      "asset_type": "expressions reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 738,
+        "x": 782,
+        "height": 358,
+        "y": 35
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expressions_reference_v01.png",
+      "output_dimensions": [
+        738,
+        358
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with eight existing expressions and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "BINH-REF-PALETTE",
+      "asset_name": "reference_binh_color_palette_source_panel.png",
+      "asset_type": "color palette reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 465,
+        "x": 16,
+        "height": 205,
+        "y": 398
+      },
+      "output_file": "StartAgain_Assets/07_Processed_Assets/Binh/reference_binh_color_palette_source_panel.png",
+      "output_dimensions": [
+        465,
+        205
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque source panel; printed hex labels are transcribed separately."
+    },
+    {
+      "asset_id": "BINH-REF-ANIMATION",
+      "asset_name": "character_binh_animation_rows_reference_v01.png",
+      "asset_type": "animation examples reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 709,
+        "x": 488,
+        "height": 600,
+        "y": 398
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_animation_rows_reference_v01.png",
+      "output_dimensions": [
+        709,
+        600
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Rows stay intact; exact frame rectangles, timing, pivots, and runtime frame size are unspecified."
+    },
+    {
+      "asset_id": "BINH-REF-POSES",
+      "asset_name": "character_binh_additional_poses_reference_v01.png",
+      "asset_type": "additional poses reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 316,
+        "x": 1204,
+        "height": 266,
+        "y": 398
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_additional_poses_reference_v01.png",
+      "output_dimensions": [
+        316,
+        266
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Three supplied poses remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "BINH-REF-PROPS",
+      "asset_name": "prop_binh_items_reference_v01.png",
+      "asset_type": "props reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 316,
+        "x": 1204,
+        "height": 214,
+        "y": 676
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_items_reference_v01.png",
+      "output_dimensions": [
+        316,
+        214
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Six supplied item drawings remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "BINH-REF-VFX",
+      "asset_name": "vfx_binh_effects_reference_v01.png",
+      "asset_type": "VFX reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 316,
+        "x": 1204,
+        "height": 99,
+        "y": 898
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_effects_reference_v01.png",
+      "output_dimensions": [
+        316,
+        99
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five supplied effects remain intact in the labeled source panel."
+    }
+  ]
+}
+

@@ -1,0 +1,170 @@
+[
+  {
+    "printed": "#2F2E3A",
+    "label": "BINH-INK",
+    "x": 63,
+    "y": 470,
+    "sampled_rgb": [
+      59,
+      56,
+      61
+    ],
+    "sampled_hex": "#3B383D",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#4A5D7A",
+    "label": "BINH-UNIFORM",
+    "x": 134,
+    "y": 470,
+    "sampled_rgb": [
+      79,
+      92,
+      117
+    ],
+    "sampled_hex": "#4F5C75",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#6F8CB8",
+    "label": "BINH-UNIFORM-LIGHT",
+    "x": 207,
+    "y": 470,
+    "sampled_rgb": [
+      103,
+      127,
+      157
+    ],
+    "sampled_hex": "#677F9D",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#D9D9D9",
+    "label": "BINH-NEUTRAL-LIGHT",
+    "x": 280,
+    "y": 470,
+    "sampled_rgb": [
+      222,
+      222,
+      223
+    ],
+    "sampled_hex": "#DEDEDF",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#F4C9A9",
+    "label": "BINH-SKIN-LIGHT",
+    "x": 353,
+    "y": 470,
+    "sampled_rgb": [
+      244,
+      208,
+      180
+    ],
+    "sampled_hex": "#F4D0B4",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#8B705F",
+    "label": "BINH-LEATHER",
+    "x": 426,
+    "y": 470,
+    "sampled_rgb": [
+      175,
+      137,
+      114
+    ],
+    "sampled_hex": "#AF8972",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#2B3A47",
+    "label": "BINH-DARK-TEAL",
+    "x": 63,
+    "y": 552,
+    "sampled_rgb": [
+      45,
+      54,
+      62
+    ],
+    "sampled_hex": "#2D363E",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#3F4F6B",
+    "label": "BINH-DARK-BLUE",
+    "x": 134,
+    "y": 552,
+    "sampled_rgb": [
+      71,
+      82,
+      99
+    ],
+    "sampled_hex": "#475263",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#9CA3AF",
+    "label": "BINH-NEUTRAL-MID",
+    "x": 207,
+    "y": 552,
+    "sampled_rgb": [
+      144,
+      149,
+      160
+    ],
+    "sampled_hex": "#9095A0",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#5E6B8A",
+    "label": "BINH-BLUE-GRAY",
+    "x": 280,
+    "y": 552,
+    "sampled_rgb": [
+      99,
+      111,
+      134
+    ],
+    "sampled_hex": "#636F86",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#8A9EB3",
+    "label": "BINH-HAIR-LIGHT",
+    "x": 353,
+    "y": 552,
+    "sampled_rgb": [
+      119,
+      135,
+      157
+    ],
+    "sampled_hex": "#77879D",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "printed": "#C0C6D4",
+    "label": "BINH-NEUTRAL-COOL",
+    "x": 426,
+    "y": 552,
+    "sampled_rgb": [
+      190,
+      195,
+      207
+    ],
+    "sampled_hex": "#BEC3CF",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  }
+]

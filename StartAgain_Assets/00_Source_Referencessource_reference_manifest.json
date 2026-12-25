@@ -1,0 +1,15 @@
+{
+  "source_references": [
+    {
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "path": "assets/characters/player/concept/minh_master_design.png",
+      "sha256": "B3F94B7998284F8FB8D13DF114FDD3252EE95915D92E9137B1328203FDDC5EC3",
+      "note": "Canonical Minh source; original file remains in assets/ unchanged."
+    }
+  ],
+  "inventory": "StartAgain_Assets/09_Reports/source_image_inventory.csv",
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/minh_master_design_working/extract_minh_source_portraits.ps1"
+}

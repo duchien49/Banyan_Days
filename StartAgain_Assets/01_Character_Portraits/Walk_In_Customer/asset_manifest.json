@@ -1,0 +1,1195 @@
+{
+  "manifest_version": "1.0",
+  "project": "Banyan Days",
+  "character_id": "npc_walk_in_customer",
+  "npc_code": "NPC-006",
+  "display_name": "Khách Vãng Lai",
+  "role": "Walk-In Customer",
+  "extraction_batch": "Official NPC-006 Walk-In Customer image asset extraction — 2026-12-09",
+  "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+  "source_original_path": "D:/Saved Games/download/Bảng thiết kế NPC Khách Vãng Lai.png",
+  "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
+  "source_analysis": "StartAgain_Assets/09_Reports/official_walk_in_customer_image_analysis_before_extraction.md",
+  "palette_samples": "StartAgain_Assets/07_Processed_Assets/walk_in_customer_official_source_working/walk_in_customer_official_palette_samples.json",
+  "contact_sheets": [
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_dialogue_portraits_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_turnaround_cutouts_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_additional_poses_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_props_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_vfx_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_turnaround_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_expressions_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_palette_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_animation_reference_rows_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_additional_poses_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_props_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_vfx_reference_v01.png"
+  ],
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/walk_in_customer_official_source_working/extract_walk_in_customer_official_assets.ps1",
+  "segmentation_parameters": {
+    "detached_effect_policy": "largest character component retained for expression portraits",
+    "character_foreground_connectivity": "8-connected largest component",
+    "maximum_channel_chroma": 16,
+    "props_and_vfx_policy": "largest connected item component retained for props; all remaining source components retained for effect icons",
+    "minimum_channel": 150,
+    "background_connectivity": "4-connected perimeter flood"
+  },
+  "overall_status": "REVIEW",
+  "asset_set_counts": {
+    "opaque_reference_panels": 7,
+    "prop_cutouts": 5,
+    "dialogue_portraits": 9,
+    "total": 33,
+    "vfx_icon_cutouts": 5,
+    "additional_pose_cutouts": 3,
+    "turnaround_cutouts": 4
+  },
+  "assets": [
+    {
+      "asset_id": "WALK-IN-CUSTOMER-PORTRAIT-01",
+      "asset_name": "character_walk_in_customer_bustup_official_v01.png",
+      "asset_type": "bust-up dialogue portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 50,
+        "height": 370,
+        "y": 620,
+        "width": 410
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/Walk_In_Customer/character_walk_in_customer_bustup_official_v01.png",
+      "output_dimensions": [
+        410,
+        370
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. The supplied portrait crop includes the visible phone and ends at the original panel framing; no missing body was reconstructed.",
+      "observed_content": "Official bust portrait; source crop includes smartphone at lower-right",
+      "mask_pixels_retained": 93749,
+      "background_pixels_removed": 57951,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 93749
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-01",
+      "asset_name": "character_walk_in_customer_expression_01_smiling_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 798,
+        "height": 171,
+        "y": 50,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_01_smiling_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Smiling expression with hand raised near chest",
+      "mask_pixels_retained": 16556,
+      "background_pixels_removed": 10804,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 16556
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-02",
+      "asset_name": "character_walk_in_customer_expression_02_neutral_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 974,
+        "height": 171,
+        "y": 50,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_02_neutral_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Neutral/slight smile expression",
+      "mask_pixels_retained": 16865,
+      "background_pixels_removed": 10495,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 16865
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-03",
+      "asset_name": "character_walk_in_customer_expression_03_laughing_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1150,
+        "height": 171,
+        "y": 50,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_03_laughing_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Detached mark is retained only in the opaque expressions panel.",
+      "observed_content": "Laughing with closed eyes and source exclamation mark outside portrait crop",
+      "mask_pixels_retained": 16612,
+      "background_pixels_removed": 10748,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 16612
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-04",
+      "asset_name": "character_walk_in_customer_expression_04_surprised_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1326,
+        "height": 171,
+        "y": 50,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_04_surprised_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Detached mark is retained only in the opaque expressions panel.",
+      "observed_content": "Surprised expression; exclamation mark is outside portrait crop",
+      "mask_pixels_retained": 16512,
+      "background_pixels_removed": 10848,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 16512
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-05",
+      "asset_name": "character_walk_in_customer_expression_05_calm_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 798,
+        "height": 165,
+        "y": 228,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_05_calm_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Calm expression",
+      "mask_pixels_retained": 16408,
+      "background_pixels_removed": 9992,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 16408
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-06",
+      "asset_name": "character_walk_in_customer_expression_06_thoughtful_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 974,
+        "height": 165,
+        "y": 228,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_06_thoughtful_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Thoughtful expression with hand at chin",
+      "mask_pixels_retained": 16611,
+      "background_pixels_removed": 9789,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 16611
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-07",
+      "asset_name": "character_walk_in_customer_expression_07_questioning_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1150,
+        "height": 165,
+        "y": 228,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_07_questioning_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Detached mark is retained only in the opaque expressions panel.",
+      "observed_content": "Questioning/curious expression with question mark outside portrait crop",
+      "mask_pixels_retained": 15513,
+      "background_pixels_removed": 10887,
+      "foreground_component_count": 4,
+      "largest_component_pixels": 15513
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-08",
+      "asset_name": "character_walk_in_customer_expression_08_worried_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1326,
+        "height": 165,
+        "y": 228,
+        "width": 160
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_08_worried_official_v01.png",
+      "output_dimensions": [
+        160,
+        165
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Detached marks are retained only in the opaque expressions panel.",
+      "observed_content": "Worried expression with source sweat marks outside portrait crop",
+      "mask_pixels_retained": 15863,
+      "background_pixels_removed": 10537,
+      "foreground_component_count": 4,
+      "largest_component_pixels": 15863
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-SPRITE-FRONT",
+      "asset_name": "character_walk_in_customer_standing_front_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 88,
+        "height": 288,
+        "y": 70,
+        "width": 140
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_front_official_v01.png",
+      "output_dimensions": [
+        140,
+        288
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing",
+        "Ignored 12 top crop rows to remove unrelated title-bar residue; retained source RGB unchanged."
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Source section badge overlaps the top of the hair; badge pixels were excluded, and covered hair detail cannot be recovered.",
+      "observed_content": "Front view with cream hoodie, jeans, phone, and leaf tote",
+      "mask_pixels_retained": 22304,
+      "background_pixels_removed": 18016,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 23679
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-SPRITE-RIGHT",
+      "asset_name": "character_walk_in_customer_standing_right_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 262,
+        "height": 288,
+        "y": 70,
+        "width": 133
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_right_official_v01.png",
+      "output_dimensions": [
+        133,
+        288
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Right-facing side view with tote bag",
+      "mask_pixels_retained": 16904,
+      "background_pixels_removed": 21400,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 16904
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-SPRITE-BACK",
+      "asset_name": "character_walk_in_customer_standing_back_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 430,
+        "height": 288,
+        "y": 70,
+        "width": 137
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_back_official_v01.png",
+      "output_dimensions": [
+        137,
+        288
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Back view with hoodie and tote bag",
+      "mask_pixels_retained": 21215,
+      "background_pixels_removed": 18241,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 21215
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-SPRITE-LEFT",
+      "asset_name": "character_walk_in_customer_standing_left_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 599,
+        "height": 288,
+        "y": 70,
+        "width": 119
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_left_official_v01.png",
+      "output_dimensions": [
+        119,
+        288
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Left-facing side view with tote bag",
+      "mask_pixels_retained": 16598,
+      "background_pixels_removed": 17674,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 16598
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-POSE-01",
+      "asset_name": "character_walk_in_customer_pose_01_holding_drink_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1209,
+        "height": 224,
+        "y": 444,
+        "width": 107
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_pose_01_holding_drink_official_v01.png",
+      "output_dimensions": [
+        107,
+        224
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Holding a takeaway drink; tote bag also visible",
+      "mask_pixels_retained": 11343,
+      "background_pixels_removed": 12625,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 11343
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-POSE-02",
+      "asset_name": "character_walk_in_customer_pose_02_checking_phone_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1314,
+        "height": 224,
+        "y": 444,
+        "width": 109
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_pose_02_checking_phone_official_v01.png",
+      "output_dimensions": [
+        109,
+        224
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Checking smartphone while carrying tote",
+      "mask_pixels_retained": 10772,
+      "background_pixels_removed": 13644,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 10772
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-POSE-03",
+      "asset_name": "character_walk_in_customer_pose_03_folded_arms_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1415,
+        "height": 224,
+        "y": 444,
+        "width": 107
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_pose_03_folded_arms_official_v01.png",
+      "output_dimensions": [
+        107,
+        224
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Standing with folded arms and tote",
+      "mask_pixels_retained": 10517,
+      "background_pixels_removed": 13451,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 10517
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-PROP-01",
+      "asset_name": "prop_walk_in_customer_leaf_tote_bag_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1209,
+        "height": 123,
+        "y": 719,
+        "width": 76
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_leaf_tote_bag_official_v01.png",
+      "output_dimensions": [
+        76,
+        123
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small prop in a flattened checkerboard source; inspect pale details and edge alpha.",
+      "observed_content": "Pale tote bag with leaf print",
+      "mask_pixels_retained": 4555,
+      "background_pixels_removed": 4793,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 4555
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-PROP-02",
+      "asset_name": "prop_walk_in_customer_phone_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1283,
+        "height": 123,
+        "y": 719,
+        "width": 58
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_phone_official_v01.png",
+      "output_dimensions": [
+        58,
+        123
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small prop in a flattened checkerboard source; inspect edge alpha.",
+      "observed_content": "Dark smartphone",
+      "mask_pixels_retained": 1720,
+      "background_pixels_removed": 5414,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 1720
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-PROP-03",
+      "asset_name": "prop_walk_in_customer_takeaway_drink_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1337,
+        "height": 123,
+        "y": 719,
+        "width": 69
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_takeaway_drink_official_v01.png",
+      "output_dimensions": [
+        69,
+        123
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small prop in a flattened checkerboard source; inspect pale cup details and edge alpha.",
+      "observed_content": "Takeaway drink cup with straw",
+      "mask_pixels_retained": 2489,
+      "background_pixels_removed": 5998,
+      "foreground_component_count": 4,
+      "largest_component_pixels": 2489
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-PROP-04",
+      "asset_name": "prop_walk_in_customer_pink_tote_bag_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1402,
+        "height": 123,
+        "y": 719,
+        "width": 62
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_pink_tote_bag_official_v01.png",
+      "output_dimensions": [
+        62,
+        123
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small prop in a flattened checkerboard source; inspect pale edges and handle.",
+      "observed_content": "Pink tote bag",
+      "mask_pixels_retained": 3543,
+      "background_pixels_removed": 4083,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 3543
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-PROP-05",
+      "asset_name": "prop_walk_in_customer_wallet_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1460,
+        "height": 123,
+        "y": 719,
+        "width": 64
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_wallet_official_v01.png",
+      "output_dimensions": [
+        64,
+        123
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small prop in a flattened checkerboard source; inspect edge alpha.",
+      "observed_content": "Brown wallet",
+      "mask_pixels_retained": 2078,
+      "background_pixels_removed": 5794,
+      "foreground_component_count": 13,
+      "largest_component_pixels": 2078
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-VFX-01",
+      "asset_name": "vfx_walk_in_customer_dialogue_bubble_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1214,
+        "height": 77,
+        "y": 910,
+        "width": 77
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_dialogue_bubble_official_v01.png",
+      "output_dimensions": [
+        77,
+        77
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Dialogue bubble",
+      "mask_pixels_retained": 2312,
+      "background_pixels_removed": 3617,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2312
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-VFX-02",
+      "asset_name": "vfx_walk_in_customer_question_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1288,
+        "height": 77,
+        "y": 910,
+        "width": 55
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_question_mark_official_v01.png",
+      "output_dimensions": [
+        55,
+        77
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Question mark",
+      "mask_pixels_retained": 1295,
+      "background_pixels_removed": 2940,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 1034
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-VFX-03",
+      "asset_name": "vfx_walk_in_customer_exclamation_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1344,
+        "height": 77,
+        "y": 910,
+        "width": 47
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_exclamation_mark_official_v01.png",
+      "output_dimensions": [
+        47,
+        77
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Exclamation mark",
+      "mask_pixels_retained": 1147,
+      "background_pixels_removed": 2472,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1147
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-VFX-04",
+      "asset_name": "vfx_walk_in_customer_sparkles_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1389,
+        "height": 77,
+        "y": 910,
+        "width": 68
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_sparkles_official_v01.png",
+      "output_dimensions": [
+        68,
+        77
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Sparkles",
+      "mask_pixels_retained": 1469,
+      "background_pixels_removed": 3767,
+      "foreground_component_count": 5,
+      "largest_component_pixels": 591
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-VFX-05",
+      "asset_name": "vfx_walk_in_customer_heart_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1458,
+        "height": 77,
+        "y": 910,
+        "width": 64
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_heart_official_v01.png",
+      "output_dimensions": [
+        64,
+        77
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected near-neutral light checkerboard pixels with minimum RGB 150 and maximum channel chroma 16",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect alpha edges before production use.",
+      "observed_content": "Heart",
+      "mask_pixels_retained": 1460,
+      "background_pixels_removed": 3468,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1460
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-REF-TURNAROUND",
+      "asset_name": "character_walk_in_customer_turnaround_reference_v01.png",
+      "asset_type": "turnaround reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 14,
+        "height": 356,
+        "y": 40,
+        "width": 751
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_turnaround_reference_v01.png",
+      "output_dimensions": [
+        751,
+        356
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with labels, border and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-REF-EXPRESSIONS",
+      "asset_name": "character_walk_in_customer_expressions_reference_v01.png",
+      "asset_type": "expressions reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 779,
+        "height": 375,
+        "y": 20,
+        "width": 742
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expressions_reference_v01.png",
+      "output_dimensions": [
+        742,
+        375
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with eight existing expressions and detached annotation marks; reference only."
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-REF-PALETTE",
+      "asset_name": "reference_walk_in_customer_color_palette_source_panel.png",
+      "asset_type": "color palette reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 14,
+        "height": 203,
+        "y": 405,
+        "width": 468
+      },
+      "output_file": "StartAgain_Assets/07_Processed_Assets/Walk_In_Customer/reference_walk_in_customer_color_palette_source_panel.png",
+      "output_dimensions": [
+        468,
+        203
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque source panel; printed hex labels are transcribed separately."
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-REF-ANIMATION",
+      "asset_name": "character_walk_in_customer_animation_rows_reference_v01.png",
+      "asset_type": "animation examples reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 488,
+        "height": 592,
+        "y": 405,
+        "width": 709
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_animation_rows_reference_v01.png",
+      "output_dimensions": [
+        709,
+        592
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Eight labeled action rows remain intact; exact frame rectangles, timing, pivots, and runtime dimensions are unspecified."
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-REF-POSES",
+      "asset_name": "character_walk_in_customer_additional_poses_reference_v01.png",
+      "asset_type": "additional poses reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1204,
+        "height": 266,
+        "y": 405,
+        "width": 317
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_additional_poses_reference_v01.png",
+      "output_dimensions": [
+        317,
+        266
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Three supplied poses remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-REF-PROPS",
+      "asset_name": "prop_walk_in_customer_items_reference_v01.png",
+      "asset_type": "props reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1204,
+        "height": 171,
+        "y": 681,
+        "width": 317
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_items_reference_v01.png",
+      "output_dimensions": [
+        317,
+        171
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five supplied items remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "WALK-IN-CUSTOMER-REF-VFX",
+      "asset_name": "vfx_walk_in_customer_effects_reference_v01.png",
+      "asset_type": "VFX reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "x": 1204,
+        "height": 135,
+        "y": 861,
+        "width": 317
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_effects_reference_v01.png",
+      "output_dimensions": [
+        317,
+        135
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five supplied effects remain intact in the labeled source panel."
+    }
+  ]
+}
+

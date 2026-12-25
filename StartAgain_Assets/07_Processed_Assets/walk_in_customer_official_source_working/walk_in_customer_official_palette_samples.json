@@ -1,0 +1,170 @@
+[
+  {
+    "x": 59,
+    "label": "WALK-IN-CUSTOMER-CHARCOAL",
+    "y": 474,
+    "printed": "#2B2220",
+    "sampled_rgb": [
+      60,
+      55,
+      53
+    ],
+    "sampled_hex": "#3C3735",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 133,
+    "label": "WALK-IN-CUSTOMER-WARM-DARK",
+    "y": 474,
+    "printed": "#4A3A34",
+    "sampled_rgb": [
+      92,
+      78,
+      71
+    ],
+    "sampled_hex": "#5C4E47",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 207,
+    "label": "WALK-IN-CUSTOMER-WARM-BROWN",
+    "y": 474,
+    "printed": "#8F6F5E",
+    "sampled_rgb": [
+      147,
+      117,
+      101
+    ],
+    "sampled_hex": "#937565",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 281,
+    "label": "WALK-IN-CUSTOMER-HOODIE",
+    "y": 474,
+    "printed": "#F1EAE2",
+    "sampled_rgb": [
+      243,
+      234,
+      222
+    ],
+    "sampled_hex": "#F3EADE",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 355,
+    "label": "WALK-IN-CUSTOMER-LIGHT-DENIM",
+    "y": 474,
+    "printed": "#A9B7D1",
+    "sampled_rgb": [
+      185,
+      196,
+      209
+    ],
+    "sampled_hex": "#B9C4D1",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 429,
+    "label": "WALK-IN-CUSTOMER-DARK-BLUE",
+    "y": 474,
+    "printed": "#3F4E6B",
+    "sampled_rgb": [
+      72,
+      82,
+      96
+    ],
+    "sampled_hex": "#485260",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 59,
+    "label": "WALK-IN-CUSTOMER-SLATE",
+    "y": 552,
+    "printed": "#5A6B7E",
+    "sampled_rgb": [
+      92,
+      108,
+      122
+    ],
+    "sampled_hex": "#5C6C7A",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 133,
+    "label": "WALK-IN-CUSTOMER-SAND",
+    "y": 552,
+    "printed": "#D6C9AB",
+    "sampled_rgb": [
+      222,
+      201,
+      173
+    ],
+    "sampled_hex": "#DEC9AD",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 207,
+    "label": "WALK-IN-CUSTOMER-MID-GRAY",
+    "y": 552,
+    "printed": "#8B8B8B",
+    "sampled_rgb": [
+      158,
+      157,
+      158
+    ],
+    "sampled_hex": "#9E9D9E",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 281,
+    "label": "WALK-IN-CUSTOMER-GRAY",
+    "y": 552,
+    "printed": "#A7A7A7",
+    "sampled_rgb": [
+      177,
+      178,
+      177
+    ],
+    "sampled_hex": "#B1B2B1",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 355,
+    "label": "WALK-IN-CUSTOMER-PALE-BLUE",
+    "y": 552,
+    "printed": "#C7E1E6",
+    "sampled_rgb": [
+      201,
+      219,
+      223
+    ],
+    "sampled_hex": "#C9DBDF",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 429,
+    "label": "WALK-IN-CUSTOMER-PALE",
+    "y": 552,
+    "printed": "#E6F1F7",
+    "sampled_rgb": [
+      233,
+      237,
+      241
+    ],
+    "sampled_hex": "#E9EDF1",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  }
+]

@@ -1,0 +1,1195 @@
+{
+  "manifest_version": "1.0",
+  "project": "Banyan Days",
+  "character_id": "npc_lam",
+  "npc_code": "NPC-005",
+  "display_name": "Lâm",
+  "role": "Operations Partner",
+  "extraction_batch": "Official Lâm image asset extraction — 2026-12-09",
+  "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+  "source_original_path": "D:/Saved Games/download/Bảng nhân vật pixel art Lâm – NPC-005.png",
+  "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "source_pixel_format": "PNG / opaque Format24bppRgb / baked checkerboard",
+  "source_analysis": "StartAgain_Assets/09_Reports/official_lam_image_analysis_before_extraction.md",
+  "palette_samples": "StartAgain_Assets/07_Processed_Assets/lam_official_source_working/lam_official_palette_samples.json",
+  "contact_sheets": [
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_dialogue_portraits_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_turnaround_cutouts_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_additional_poses_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_props_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_vfx_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_turnaround_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_expressions_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_palette_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_animation_reference_rows_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_additional_poses_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_props_reference_v01.png",
+    "StartAgain_Assets/08_Contact_Sheets/Lam/lam_vfx_reference_v01.png"
+  ],
+  "processing_script": "StartAgain_Assets/07_Processed_Assets/lam_official_source_working/extract_lam_official_assets.ps1",
+  "segmentation_parameters": {
+    "maximum_channel_chroma": 40,
+    "detached_effect_policy": "largest character component retained for expression portraits",
+    "background_connectivity": "4-connected perimeter flood",
+    "minimum_channel": 150,
+    "props_and_vfx_policy": "all source components retained for effect icons; largest component retained for props",
+    "character_foreground_connectivity": "8-connected largest component"
+  },
+  "overall_status": "REVIEW",
+  "asset_set_counts": {
+    "turnaround_cutouts": 4,
+    "dialogue_portraits": 9,
+    "additional_pose_cutouts": 3,
+    "prop_cutouts": 5,
+    "vfx_icon_cutouts": 5,
+    "total": 33,
+    "opaque_reference_panels": 7
+  },
+  "assets": [
+    {
+      "asset_id": "LAM-PORTRAIT-OFFICIAL-01",
+      "asset_name": "character_lam_bustup_official_v01.png",
+      "asset_type": "bust-up dialogue portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 378,
+        "y": 620,
+        "height": 376,
+        "x": 50
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/Lam/character_lam_bustup_official_v01.png",
+      "output_dimensions": [
+        378,
+        376
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. The source portrait is bounded by the portrait panel and does not show a full-body figure.",
+      "observed_content": "Official three-quarter bust portrait",
+      "mask_pixels_retained": 77697,
+      "background_pixels_removed": 64431,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 77697
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-01",
+      "asset_name": "character_lam_expression_01_neutral_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 50,
+        "height": 171,
+        "x": 798
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_01_neutral_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Closed-mouth neutral expression",
+      "mask_pixels_retained": 14690,
+      "background_pixels_removed": 12670,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 14690
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-02",
+      "asset_name": "character_lam_expression_02_serious_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 50,
+        "height": 171,
+        "x": 974
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_02_serious_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Serious expression",
+      "mask_pixels_retained": 15284,
+      "background_pixels_removed": 12076,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 15284
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-03",
+      "asset_name": "character_lam_expression_03_speaking_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 50,
+        "height": 171,
+        "x": 1150
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_03_speaking_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Open-mouth speaking expression",
+      "mask_pixels_retained": 15664,
+      "background_pixels_removed": 11696,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 15664
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-04",
+      "asset_name": "character_lam_expression_04_laughing_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 50,
+        "height": 171,
+        "x": 1326
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_04_laughing_official_v01.png",
+      "output_dimensions": [
+        160,
+        171
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Eyes-closed laughing expression",
+      "mask_pixels_retained": 15308,
+      "background_pixels_removed": 12052,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 15308
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-05",
+      "asset_name": "character_lam_expression_05_concerned_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 230,
+        "height": 174,
+        "x": 798
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_05_concerned_official_v01.png",
+      "output_dimensions": [
+        160,
+        174
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Concerned expression",
+      "mask_pixels_retained": 15877,
+      "background_pixels_removed": 11963,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 15877
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-06",
+      "asset_name": "character_lam_expression_06_thoughtful_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 230,
+        "height": 174,
+        "x": 974
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_06_thoughtful_official_v01.png",
+      "output_dimensions": [
+        160,
+        174
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Thoughtful expression with hand at chin",
+      "mask_pixels_retained": 15834,
+      "background_pixels_removed": 12006,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 15834
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-07",
+      "asset_name": "character_lam_expression_07_worried_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 230,
+        "height": 174,
+        "x": 1150
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_07_worried_official_v01.png",
+      "output_dimensions": [
+        160,
+        174
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Detached sweat mark is not included in the face cutout.",
+      "observed_content": "Worried expression with a visible sweat mark in source panel",
+      "mask_pixels_retained": 15619,
+      "background_pixels_removed": 12221,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 15619
+    },
+    {
+      "asset_id": "LAM-EXPRESSION-08",
+      "asset_name": "character_lam_expression_08_startled_official_v01.png",
+      "asset_type": "bust-up expression portrait",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 160,
+        "y": 230,
+        "height": 174,
+        "x": 1326
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_08_startled_official_v01.png",
+      "output_dimensions": [
+        160,
+        174
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use. Detached annotation marks are not included in the face cutout.",
+      "observed_content": "Open-mouth startled expression; detached blue exclamation marks remain in the source panel",
+      "mask_pixels_retained": 14499,
+      "background_pixels_removed": 13341,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 14499
+    },
+    {
+      "asset_id": "LAM-SPRITE-FRONT",
+      "asset_name": "character_lam_standing_front_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 124,
+        "y": 72,
+        "height": 304,
+        "x": 104
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_front_official_v01.png",
+      "output_dimensions": [
+        124,
+        304
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing",
+        "Ignored 10 top crop rows to remove unrelated title-bar residue; retained source RGB unchanged."
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The turnaround title badge overlaps the top of this crop. The first ten crop rows are masked; no occluded hair is reconstructed.The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Front view wearing navy shirt, khaki trousers, lanyard and ID card",
+      "mask_pixels_retained": 20287,
+      "background_pixels_removed": 17409,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 21286
+    },
+    {
+      "asset_id": "LAM-SPRITE-RIGHT",
+      "asset_name": "character_lam_standing_right_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 132,
+        "y": 72,
+        "height": 304,
+        "x": 265
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_right_official_v01.png",
+      "output_dimensions": [
+        132,
+        304
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Right-facing side view",
+      "mask_pixels_retained": 14789,
+      "background_pixels_removed": 25339,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 14789
+    },
+    {
+      "asset_id": "LAM-SPRITE-BACK",
+      "asset_name": "character_lam_standing_back_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 127,
+        "y": 72,
+        "height": 304,
+        "x": 432
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_back_official_v01.png",
+      "output_dimensions": [
+        127,
+        304
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Back view",
+      "mask_pixels_retained": 20873,
+      "background_pixels_removed": 17735,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 20873
+    },
+    {
+      "asset_id": "LAM-SPRITE-LEFT",
+      "asset_name": "character_lam_standing_left_official_v01.png",
+      "asset_type": "standing turnaround cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 130,
+        "y": 72,
+        "height": 304,
+        "x": 594
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_left_official_v01.png",
+      "output_dimensions": [
+        130,
+        304
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Left-facing side view",
+      "mask_pixels_retained": 15144,
+      "background_pixels_removed": 24376,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 15144
+    },
+    {
+      "asset_id": "LAM-POSE-01",
+      "asset_name": "character_lam_pose_01_reviewing_document_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 112,
+        "y": 460,
+        "height": 220,
+        "x": 1208
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_pose_01_reviewing_document_official_v01.png",
+      "output_dimensions": [
+        112,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Holding and reviewing a document",
+      "mask_pixels_retained": 10068,
+      "background_pixels_removed": 14572,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 10068
+    },
+    {
+      "asset_id": "LAM-POSE-02",
+      "asset_name": "character_lam_pose_02_thinking_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 108,
+        "y": 460,
+        "height": 220,
+        "x": 1315
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_pose_02_thinking_official_v01.png",
+      "output_dimensions": [
+        108,
+        220
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Thinking with one hand at chin",
+      "mask_pixels_retained": 9817,
+      "background_pixels_removed": 13943,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 9817
+    },
+    {
+      "asset_id": "LAM-POSE-03",
+      "asset_name": "character_lam_pose_03_explaining_official_v01.png",
+      "asset_type": "additional pose cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 102,
+        "y": 458,
+        "height": 222,
+        "x": 1418
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_pose_03_explaining_official_v01.png",
+      "output_dimensions": [
+        102,
+        222
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The source is opaque RGB with a checkerboard baked into it. Review silhouette and pale details on both light and dark backgrounds before production use.",
+      "observed_content": "Explaining with an open-hand gesture",
+      "mask_pixels_retained": 10796,
+      "background_pixels_removed": 11848,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 10796
+    },
+    {
+      "asset_id": "LAM-PROP-01",
+      "asset_name": "prop_lam_phone_01_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 72,
+        "y": 747,
+        "height": 92,
+        "x": 1212
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_phone_01_official_v01.png",
+      "output_dimensions": [
+        72,
+        92
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edge pixels and detail readability.",
+      "observed_content": "Dark phone-like device",
+      "mask_pixels_retained": 4445,
+      "background_pixels_removed": 2179,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 4445
+    },
+    {
+      "asset_id": "LAM-PROP-02",
+      "asset_name": "prop_lam_clipboard_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 75,
+        "y": 744,
+        "height": 96,
+        "x": 1284
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_clipboard_official_v01.png",
+      "output_dimensions": [
+        75,
+        96
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edge pixels and detail readability.",
+      "observed_content": "Clipboard with paper",
+      "mask_pixels_retained": 4347,
+      "background_pixels_removed": 2853,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 4347
+    },
+    {
+      "asset_id": "LAM-PROP-03",
+      "asset_name": "prop_lam_marked_document_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 80,
+        "y": 744,
+        "height": 96,
+        "x": 1358
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_marked_document_official_v01.png",
+      "output_dimensions": [
+        80,
+        96
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edge pixels and detail readability.",
+      "observed_content": "Map-like or marked document with red location marks",
+      "mask_pixels_retained": 5146,
+      "background_pixels_removed": 2534,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 5146
+    },
+    {
+      "asset_id": "LAM-PROP-04",
+      "asset_name": "prop_lam_pen_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 48,
+        "y": 747,
+        "height": 93,
+        "x": 1418
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_pen_official_v01.png",
+      "output_dimensions": [
+        48,
+        93
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edge pixels and detail readability.",
+      "observed_content": "Pen",
+      "mask_pixels_retained": 752,
+      "background_pixels_removed": 3712,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 752
+    },
+    {
+      "asset_id": "LAM-PROP-05",
+      "asset_name": "prop_lam_phone_02_official_v01.png",
+      "asset_type": "prop cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 55,
+        "y": 746,
+        "height": 94,
+        "x": 1470
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_phone_02_official_v01.png",
+      "output_dimensions": [
+        55,
+        94
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; largest 8-connected foreground component kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small item in a flattened checkerboard source; inspect pale edge pixels and detail readability.",
+      "observed_content": "Second dark phone-like device",
+      "mask_pixels_retained": 2408,
+      "background_pixels_removed": 2762,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 2408
+    },
+    {
+      "asset_id": "LAM-VFX-01",
+      "asset_name": "vfx_lam_dialogue_bubble_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 68,
+        "y": 922,
+        "height": 72,
+        "x": 1220
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_dialogue_bubble_official_v01.png",
+      "output_dimensions": [
+        68,
+        72
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect its alpha edge before production use.",
+      "observed_content": "Dialogue bubble",
+      "mask_pixels_retained": 2001,
+      "background_pixels_removed": 2895,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 2001
+    },
+    {
+      "asset_id": "LAM-VFX-02",
+      "asset_name": "vfx_lam_question_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 66,
+        "y": 920,
+        "height": 74,
+        "x": 1288
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_question_mark_official_v01.png",
+      "output_dimensions": [
+        66,
+        74
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect its alpha edge before production use.",
+      "observed_content": "Question mark",
+      "mask_pixels_retained": 1083,
+      "background_pixels_removed": 3801,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1083
+    },
+    {
+      "asset_id": "LAM-VFX-03",
+      "asset_name": "vfx_lam_exclamation_mark_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 45,
+        "y": 920,
+        "height": 75,
+        "x": 1348
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_exclamation_mark_official_v01.png",
+      "output_dimensions": [
+        45,
+        75
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect its alpha edge before production use.",
+      "observed_content": "Exclamation mark",
+      "mask_pixels_retained": 766,
+      "background_pixels_removed": 2609,
+      "foreground_component_count": 2,
+      "largest_component_pixels": 578
+    },
+    {
+      "asset_id": "LAM-VFX-04",
+      "asset_name": "vfx_lam_sparkles_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 66,
+        "y": 920,
+        "height": 74,
+        "x": 1392
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_sparkles_official_v01.png",
+      "output_dimensions": [
+        66,
+        74
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect its alpha edge before production use.",
+      "observed_content": "Sparkles",
+      "mask_pixels_retained": 883,
+      "background_pixels_removed": 4001,
+      "foreground_component_count": 3,
+      "largest_component_pixels": 432
+    },
+    {
+      "asset_id": "LAM-VFX-05",
+      "asset_name": "vfx_lam_location_pin_official_v01.png",
+      "asset_type": "VFX icon cutout",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 63,
+        "y": 918,
+        "height": 76,
+        "x": 1455
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_location_pin_official_v01.png",
+      "output_dimensions": [
+        63,
+        76
+      ],
+      "transparency": "RGBA; binary alpha from perimeter-connected checkerboard segmentation",
+      "extraction_method": "Native-size crop; 4-connected perimeter flood removal; all remaining source components kept; RGB unchanged",
+      "processing_history": [
+        "Cropped exact coordinates from the byte-identical user-designated official source",
+        "Removed perimeter-connected neutral/light pixels with minimum RGB 150 and maximum channel chroma 40",
+        "Added binary alpha only; no redraw, recolor, inpainting, or resizing"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Small icon in a flattened checkerboard source; inspect its alpha edge before production use.",
+      "observed_content": "Location pin",
+      "mask_pixels_retained": 1517,
+      "background_pixels_removed": 3271,
+      "foreground_component_count": 1,
+      "largest_component_pixels": 1517
+    },
+    {
+      "asset_id": "LAM-REF-TURNAROUND",
+      "asset_name": "character_lam_turnaround_reference_v01.png",
+      "asset_type": "turnaround reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 751,
+        "y": 40,
+        "height": 372,
+        "x": 14
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_turnaround_reference_v01.png",
+      "output_dimensions": [
+        751,
+        372
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with heading, labels, border, and baked checkerboard; reference only."
+    },
+    {
+      "asset_id": "LAM-REF-EXPRESSIONS",
+      "asset_name": "character_lam_expressions_reference_v01.png",
+      "asset_type": "expressions reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 742,
+        "y": 20,
+        "height": 391,
+        "x": 779
+      },
+      "output_file": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expressions_reference_v01.png",
+      "output_dimensions": [
+        742,
+        391
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque panel with eight existing expressions and annotation marks; reference only."
+    },
+    {
+      "asset_id": "LAM-REF-PALETTE",
+      "asset_name": "reference_lam_color_palette_source_panel.png",
+      "asset_type": "color palette reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 468,
+        "y": 416,
+        "height": 201,
+        "x": 14
+      },
+      "output_file": "StartAgain_Assets/07_Processed_Assets/Lam/reference_lam_color_palette_source_panel.png",
+      "output_dimensions": [
+        468,
+        201
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Opaque source panel; printed hex labels are transcribed separately."
+    },
+    {
+      "asset_id": "LAM-REF-ANIMATION",
+      "asset_name": "character_lam_animation_rows_reference_v01.png",
+      "asset_type": "animation examples reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 709,
+        "y": 415,
+        "height": 584,
+        "x": 488
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_animation_rows_reference_v01.png",
+      "output_dimensions": [
+        709,
+        584
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Rows stay intact; exact frame rectangles, timing, pivots, and runtime frame size are unspecified."
+    },
+    {
+      "asset_id": "LAM-REF-POSES",
+      "asset_name": "character_lam_additional_poses_reference_v01.png",
+      "asset_type": "additional poses reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 317,
+        "y": 415,
+        "height": 275,
+        "x": 1204
+      },
+      "output_file": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_additional_poses_reference_v01.png",
+      "output_dimensions": [
+        317,
+        275
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Three supplied poses remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "LAM-REF-PROPS",
+      "asset_name": "prop_lam_items_reference_v01.png",
+      "asset_type": "props reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 317,
+        "y": 696,
+        "height": 180,
+        "x": 1204
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_items_reference_v01.png",
+      "output_dimensions": [
+        317,
+        180
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five supplied items remain intact in the labeled source panel."
+    },
+    {
+      "asset_id": "LAM-REF-VFX",
+      "asset_name": "vfx_lam_effects_reference_v01.png",
+      "asset_type": "VFX reference panel",
+      "source_file": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "source_region": {
+        "width": 317,
+        "y": 878,
+        "height": 119,
+        "x": 1204
+      },
+      "output_file": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_effects_reference_v01.png",
+      "output_dimensions": [
+        317,
+        119
+      ],
+      "transparency": "None; opaque RGB source panel retained",
+      "extraction_method": "Native-size rectangular crop, source pixels retained without segmentation or resampling",
+      "processing_history": [
+        "Cropped exact source panel from byte-identical official source"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Five supplied effects remain intact in the labeled source panel."
+    }
+  ]
+}
+

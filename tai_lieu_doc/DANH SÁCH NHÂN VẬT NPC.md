@@ -89,3 +89,9 @@ Một nhân vật đã từng trải qua khủng hoảng tài chính từ gia đ
 **Thoại chính:**  
 **Thoại phụ:**
 
+# NPC IDEAS — ARCHIVED SOURCE NOTES
+
+> Đây là bản ghi ý tưởng nháp, không phải dữ liệu canon/runtime. Hồ sơ NPC dùng cho thiết kế hiện tại nằm trong [NPC DATABASE](Narrative%20%26%20Worldbuilding/NPC%20DATABASE.md) và [CHARACTER DOCUMENT](Narrative%20%26%20Worldbuilding/CHARACTER%20DOCUMENT.md). Các mẫu trống, tên app placeholder, tham chiếu nhân vật anime và ý tưởng minigame bên dưới chỉ là nguồn tham khảo; không tự đưa vào MVP.
+
+---
+

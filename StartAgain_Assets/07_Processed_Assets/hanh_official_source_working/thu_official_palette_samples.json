@@ -1,0 +1,170 @@
+[
+  {
+    "x": 63,
+    "printed": "#4B3B5B",
+    "label": "HANH-PURPLE-DARK",
+    "y": 470,
+    "sampled_rgb": [
+      88,
+      77,
+      95
+    ],
+    "sampled_hex": "#584D5F",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 134,
+    "printed": "#6A5B7A",
+    "label": "HANH-PURPLE-MID",
+    "y": 470,
+    "sampled_rgb": [
+      111,
+      94,
+      120
+    ],
+    "sampled_hex": "#6F5E78",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 207,
+    "printed": "#8B7595",
+    "label": "HANH-PURPLE-LIGHT",
+    "y": 470,
+    "sampled_rgb": [
+      115,
+      99,
+      121
+    ],
+    "sampled_hex": "#736379",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 280,
+    "printed": "#B9A9C6",
+    "label": "HANH-LAVENDER",
+    "y": 470,
+    "sampled_rgb": [
+      202,
+      191,
+      211
+    ],
+    "sampled_hex": "#CABFD3",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 353,
+    "printed": "#E6D8E6",
+    "label": "HANH-LIGHT-PALE",
+    "y": 470,
+    "sampled_rgb": [
+      234,
+      224,
+      232
+    ],
+    "sampled_hex": "#EAE0E8",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 426,
+    "printed": "#4A4AAA",
+    "label": "HANH-BLUE-ACCENT",
+    "y": 470,
+    "sampled_rgb": [
+      91,
+      91,
+      90
+    ],
+    "sampled_hex": "#5B5B5A",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 63,
+    "printed": "#2F2F2F",
+    "label": "HANH-CHARCOAL",
+    "y": 552,
+    "sampled_rgb": [
+      50,
+      47,
+      45
+    ],
+    "sampled_hex": "#322F2D",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 134,
+    "printed": "#6F6F6F",
+    "label": "HANH-GRAY",
+    "y": 552,
+    "sampled_rgb": [
+      119,
+      119,
+      119
+    ],
+    "sampled_hex": "#777777",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 207,
+    "printed": "#A89F9F",
+    "label": "HANH-WARM-GRAY",
+    "y": 552,
+    "sampled_rgb": [
+      167,
+      158,
+      159
+    ],
+    "sampled_hex": "#A79E9F",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 280,
+    "printed": "#D4C9C9",
+    "label": "HANH-PALE-ROSE",
+    "y": 552,
+    "sampled_rgb": [
+      225,
+      213,
+      213
+    ],
+    "sampled_hex": "#E1D5D5",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 353,
+    "printed": "#8B5E72",
+    "label": "HANH-MAUVE",
+    "y": 552,
+    "sampled_rgb": [
+      145,
+      104,
+      114
+    ],
+    "sampled_hex": "#916872",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "x": 426,
+    "printed": "#C9A87B",
+    "label": "HANH-SAND",
+    "y": 552,
+    "sampled_rgb": [
+      214,
+      178,
+      151
+    ],
+    "sampled_hex": "#D6B297",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  }
+]

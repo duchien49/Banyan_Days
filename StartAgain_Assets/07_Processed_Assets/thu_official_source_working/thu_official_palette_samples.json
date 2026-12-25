@@ -1,0 +1,170 @@
+[
+  {
+    "label": "SA-OLIVE",
+    "y": 474,
+    "printed": "#596B4F",
+    "x": 64,
+    "sampled_rgb": [
+      108,
+      120,
+      91
+    ],
+    "sampled_hex": "#6C785B",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-OLIVE-LIGHT",
+    "y": 474,
+    "printed": "#78886A",
+    "x": 133,
+    "sampled_rgb": [
+      129,
+      140,
+      112
+    ],
+    "sampled_hex": "#818C70",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-OLIVE-DARK",
+    "y": 474,
+    "printed": "#394B3C",
+    "x": 205,
+    "sampled_rgb": [
+      60,
+      75,
+      61
+    ],
+    "sampled_hex": "#3C4B3D",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-LINEN",
+    "y": 474,
+    "printed": "#E8E0D2",
+    "x": 280,
+    "sampled_rgb": [
+      238,
+      228,
+      212
+    ],
+    "sampled_hex": "#EEE4D4",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-SKIN",
+    "y": 474,
+    "printed": "#E9B99A",
+    "x": 356,
+    "sampled_rgb": [
+      236,
+      192,
+      159
+    ],
+    "sampled_hex": "#ECC09F",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-SKIN-SHADOW",
+    "y": 474,
+    "printed": "#B97962",
+    "x": 433,
+    "sampled_rgb": [
+      194,
+      123,
+      98
+    ],
+    "sampled_hex": "#C27B62",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-INK",
+    "y": 556,
+    "printed": "#292522",
+    "x": 64,
+    "sampled_rgb": [
+      44,
+      37,
+      34
+    ],
+    "sampled_hex": "#2C2522",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-COCOA",
+    "y": 556,
+    "printed": "#51443D",
+    "x": 133,
+    "sampled_rgb": [
+      81,
+      65,
+      60
+    ],
+    "sampled_hex": "#51413C",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-CHARCOAL",
+    "y": 556,
+    "printed": "#34343A",
+    "x": 205,
+    "sampled_rgb": [
+      56,
+      55,
+      60
+    ],
+    "sampled_hex": "#38373C",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-LEATHER",
+    "y": 556,
+    "printed": "#76543B",
+    "x": 281,
+    "sampled_rgb": [
+      131,
+      88,
+      59
+    ],
+    "sampled_hex": "#83583B",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-TERRACOTTA",
+    "y": 556,
+    "printed": "#B8755F",
+    "x": 356,
+    "sampled_rgb": [
+      189,
+      117,
+      90
+    ],
+    "sampled_hex": "#BD755A",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  },
+  {
+    "label": "SA-WARM-TAUPE",
+    "y": 556,
+    "printed": "#C9A78F",
+    "x": 433,
+    "sampled_rgb": [
+      212,
+      170,
+      143
+    ],
+    "sampled_hex": "#D4AA8F",
+    "label_matches_sample": false,
+    "interpretation": "Printed source label preserved separately; sampled raster center can differ because the swatch is shaded/softened in the flattened image."
+  }
+]

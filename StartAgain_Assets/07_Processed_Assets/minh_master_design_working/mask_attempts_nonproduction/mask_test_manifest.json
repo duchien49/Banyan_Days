@@ -1,0 +1,343 @@
+{
+  "manifest_version": "1.0",
+  "project": "START AGAIN",
+  "extraction_batch": "Minh source portraits — 2026-12-08",
+  "analysis_report": "StartAgain_Assets/09_Reports/asset_analysis_before_extraction.md",
+  "source_file": "assets/characters/player/concept/minh_master_design.png",
+  "source_sha256": "B3F94B7998284F8FB8D13DF114FDD3252EE95915D92E9137B1328203FDDC5EC3",
+  "source_dimensions": [
+    1254,
+    1254
+  ],
+  "source_is_opaque_rgb": true,
+  "assets": [
+    {
+      "asset_id": "MINH-BUST-01",
+      "asset_name": "character_minh_bustup_expression_01_neutral.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 794,
+        "width": 112,
+        "y": 208
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_01_neutral.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Relaxed eyes and closed mouth",
+      "source_region_working_copy": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_bustup_expression_01_neutral_source_crop.png",
+      "segmentation_pixels_retained": 8722,
+      "component_count": 3,
+      "largest_component_pixels": 8722
+    },
+    {
+      "asset_id": "MINH-BUST-02",
+      "asset_name": "character_minh_bustup_expression_02_smiling_closed_eyes.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 902,
+        "width": 112,
+        "y": 208
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_02_smiling_closed_eyes.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Closed smiling eyes and open smile",
+      "source_region_working_copy": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_bustup_expression_02_smiling_closed_eyes_source_crop.png",
+      "segmentation_pixels_retained": 7748,
+      "component_count": 6,
+      "largest_component_pixels": 7748
+    },
+    {
+      "asset_id": "MINH-BUST-03",
+      "asset_name": "character_minh_bustup_expression_03_surprised.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 1010,
+        "width": 112,
+        "y": 208
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_03_surprised.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Raised eyes and small open mouth",
+      "source_region_working_copy": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_bustup_expression_03_surprised_source_crop.png",
+      "segmentation_pixels_retained": 8117,
+      "component_count": 12,
+      "largest_component_pixels": 8117
+    },
+    {
+      "asset_id": "MINH-BUST-04",
+      "asset_name": "character_minh_bustup_expression_04_annoyed.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 1118,
+        "width": 112,
+        "y": 208
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_04_annoyed.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Angled brows and tense mouth",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_master_design_working/source_regions/source_crop_04.png",
+      "segmentation_pixels_retained": 8375,
+      "component_count": 8,
+      "largest_component_pixels": 8375
+    },
+    {
+      "asset_id": "MINH-BUST-05",
+      "asset_name": "character_minh_bustup_expression_05_neutral_wide_eyes.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 794,
+        "width": 112,
+        "y": 356
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_05_neutral_wide_eyes.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Open eyes and closed mouth",
+      "source_region_working_copy": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_bustup_expression_05_neutral_wide_eyes_source_crop.png",
+      "segmentation_pixels_retained": 8157,
+      "component_count": 5,
+      "largest_component_pixels": 8157
+    },
+    {
+      "asset_id": "MINH-BUST-06",
+      "asset_name": "character_minh_bustup_expression_06_curious_open_mouth.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 902,
+        "width": 112,
+        "y": 356
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_06_curious_open_mouth.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Raised brow and open mouth",
+      "source_region_working_copy": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_bustup_expression_06_curious_open_mouth_source_crop.png",
+      "segmentation_pixels_retained": 7707,
+      "component_count": 6,
+      "largest_component_pixels": 7707
+    },
+    {
+      "asset_id": "MINH-BUST-07",
+      "asset_name": "character_minh_bustup_expression_07_eyes_closed.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 1010,
+        "width": 112,
+        "y": 356
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_07_eyes_closed.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Closed eyes and small mouth",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_master_design_working/source_regions/source_crop_07.png",
+      "segmentation_pixels_retained": 7714,
+      "component_count": 5,
+      "largest_component_pixels": 7714
+    },
+    {
+      "asset_id": "MINH-BUST-08",
+      "asset_name": "character_minh_bustup_expression_08_shocked_wide_eyes.png",
+      "asset_type": "bust-up expression crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 160,
+        "x": 1118,
+        "width": 112,
+        "y": 356
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_bustup_expression_08_shocked_wide_eyes.png",
+      "output_dimensions": [
+        112,
+        160
+      ],
+      "transparency": "RGBA; background mask derived from source RGB, no resampling",
+      "extraction_method": "Native-size rectangular crop; perimeter-connected background segmentation; largest connected component retained; source RGB values preserved",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped source region at native scale",
+        "Flood-filled perimeter-connected paper background within max-channel RGB tolerance 10",
+        "Retained the largest connected component without hand-editing source-colored pixels",
+        "Added binary alpha only; no redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "Source board is flattened RGB. Some emotion-mark pixels touch or overlap hair and remain visible; removing them would damage source pixels. Segmentation can remove pale edge pixels or retain enclosed background.",
+      "observed_expression": "Wide eyes and open mouth",
+      "source_region_working_copy": "StartAgain_Assets/07_Processed_Assets/minh_master_design_working/source_regions/source_crop_08.png",
+      "segmentation_pixels_retained": 8014,
+      "component_count": 6,
+      "largest_component_pixels": 8014
+    },
+    {
+      "asset_id": "MINH-BUST-COMPOSITE",
+      "asset_name": "character_minh_halfbody_composite_crop.png",
+      "asset_type": "half-body composite crop",
+      "source_file": "assets/characters/player/concept/minh_master_design.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_region": {
+        "height": 480,
+        "x": 18,
+        "width": 354,
+        "y": 736
+      },
+      "output_file": "StartAgain_Assets/01_Character_Portraits/character_minh_halfbody_composite_crop.png",
+      "output_dimensions": [
+        354,
+        480
+      ],
+      "transparency": "Opaque RGB; original environment retained",
+      "extraction_method": "Native-size rectangular crop only",
+      "processing_history": [
+        "Read canonical flattened source PNG",
+        "Cropped portrait and its existing village background",
+        "No mask, redraw, inpainting, color change, or resize"
+      ],
+      "quality_status": "REVIEW",
+      "known_limitations": "The portrait is embedded over the village background and its torso is cut by the source composition; this is not a transparent standalone character.",
+      "observed_expression": "Source artwork expression preserved as shown"
+    }
+  ]
+}
+
