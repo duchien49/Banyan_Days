@@ -3,8 +3,13 @@
 **Date:** 2026-12-08  
 **Source analysis:** [`asset_analysis_before_extraction.md`](asset_analysis_before_extraction.md)  
 **Source inventory:** [`source_image_inventory.csv`](source_image_inventory.csv)  
+<<<<<<< HEAD
 **Asset manifest:** [`../01_Character_Portraits/Minh/asset_manifest.json`](../01_Character_Portraits/Minh/asset_manifest.json)  
 **Contact sheet:** [`../08_Contact_Sheets/Minh/character_minh_source_portraits_contact_sheet.png`](../08_Contact_Sheets/Minh/character_minh_source_portraits_contact_sheet.png)
+=======
+**Asset manifest:** [`../01_Character_Portraits/asset_manifest.json`](../01_Character_Portraits/asset_manifest.json)  
+**Contact sheet:** [`../08_Contact_Sheets/character_minh_source_portraits_contact_sheet.png`](../08_Contact_Sheets/character_minh_source_portraits_contact_sheet.png)
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Exported source crops
 

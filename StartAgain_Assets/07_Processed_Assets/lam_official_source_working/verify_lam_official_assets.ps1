@@ -1,13 +1,21 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference = 'Stop'
+<<<<<<< HEAD
 $projectRoot = (Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName
+=======
+$projectRoot = 'D:\Du_an_Start_Again_devteam\Start_Again'
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $root = Join-Path $projectRoot 'StartAgain_Assets'
 $manifestPath = Join-Path $root '01_Character_Portraits\Lam\asset_manifest.json'
 $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
 $sourcePath = Join-Path $projectRoot ($manifest.source_file.Replace('/', '\'))
 $source = [System.Drawing.Bitmap]::new($sourcePath)
 $sourceHash = (Get-FileHash -LiteralPath $sourcePath -Algorithm SHA256).Hash
+<<<<<<< HEAD
 $originalHash = $(if (Test-Path -LiteralPath $manifest.source_original_path -PathType Leaf) { (Get-FileHash -LiteralPath $manifest.source_original_path -Algorithm SHA256).Hash } else { $null })
+=======
+$originalHash = (Get-FileHash -LiteralPath $manifest.source_original_path -Algorithm SHA256).Hash
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $results = [System.Collections.Generic.List[object]]::new()
 
 foreach ($asset in $manifest.assets) {
@@ -64,7 +72,11 @@ $total = $results.Count
 $passed = @($results | Where-Object automated_status -like 'PASS*').Count
 $dimensions = @($results | Where-Object dimension_match).Count
 $missingSheets = @($contactResults | Where-Object { -not $_.exists }).Count
+<<<<<<< HEAD
 Write-Output ('Original source and archive hash equal: ' + $(if ($null -eq $originalHash) { 'Original unavailable; archive used' } else { $sourceHash -eq $originalHash }))
+=======
+Write-Output ('Original source and archive hash equal: ' + ($sourceHash -eq $originalHash))
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Write-Output ('Manifest assets: ' + $total + '; automated checks passed: ' + $passed + '; dimensions matched: ' + $dimensions + '; contact sheets present: ' + ($manifest.contact_sheets.Count - $missingSheets) + '/' + $manifest.contact_sheets.Count)
 Write-Output ('QC CSV: ' + $qcCsv)
 

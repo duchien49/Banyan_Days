@@ -1,6 +1,10 @@
 {
   "manifest_version": "1.0",
+<<<<<<< HEAD
   "project": "Banyan Days",
+=======
+  "project": "START AGAIN",
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
   "extraction_batch": "Official Minh dialogue portraits — 2026-12-08",
   "source_file": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
   "source_original_path": "D:/download/Bảng sprite pixel art nhân vật Minh.png",

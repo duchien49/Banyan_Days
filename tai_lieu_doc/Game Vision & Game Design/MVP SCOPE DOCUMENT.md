@@ -1,10 +1,18 @@
+<<<<<<< HEAD
 # MVP SCOPE DOCUMENT — Banyan Days
+=======
+# MVP SCOPE DOCUMENT — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
+<<<<<<< HEAD
 | Tên tài liệu | MVP Scope Document — Banyan Days |
+=======
+| Tên tài liệu | MVP Scope Document — Start Again |
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline phạm vi prototype/MVP |
 | Ngày cập nhật | 01/12/2026 |
@@ -195,4 +203,8 @@ Không thêm feature chỉ vì nó xuất hiện trong Use Case cũ hoặc thư�
 
 ---
 
+<<<<<<< HEAD
 *Hết MVP Scope Document — Banyan Days.*
+=======
+*Hết MVP Scope Document — Start Again.*
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f

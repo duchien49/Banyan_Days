@@ -1,6 +1,10 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference = 'Stop'
+<<<<<<< HEAD
 $projectRoot = (Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName
+=======
+$projectRoot = 'D:\Du_an_Start_Again_devteam\Start_Again'
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $root = Join-Path $projectRoot 'StartAgain_Assets'
 $sourceRelative = 'StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png'
 $sourcePath = Join-Path $projectRoot ($sourceRelative.Replace('/', '\'))
@@ -178,7 +182,11 @@ $palettePath=Join-Path $workDir 'thu_official_palette_samples.json';$swatches|Co
 
 $manifestPath=Join-Path $root '01_Character_Portraits\Binh\asset_manifest.json';New-Item -ItemType Directory -Force -Path (Split-Path $manifestPath -Parent)|Out-Null
 $contactSheets=@($contactSpecs|ForEach-Object{'StartAgain_Assets/08_Contact_Sheets/Binh/'+$_.file})
+<<<<<<< HEAD
 $manifest=[ordered]@{manifest_version='1.0';project='Banyan Days';character_id='npc_binh';npc_code='NPC-002';display_name='Bình';role='Delivery driver';extraction_batch='Official Bình image asset extraction — 2026-12-08';source_file=$sourceRelative;source_original_path='D:/Saved Games/download/Bảng nhân vật pixel Bình — Tài xế giao hàng.png';source_sha256=$sourceHash;source_dimensions=@(1536,1024);source_pixel_format='PNG / opaque Format24bppRgb / baked checkerboard';source_analysis='StartAgain_Assets/09_Reports/official_binh_image_analysis_before_extraction.md';palette_samples='StartAgain_Assets/07_Processed_Assets/binh_official_source_working/thu_official_palette_samples.json';contact_sheets=$contactSheets;processing_script='StartAgain_Assets/07_Processed_Assets/binh_official_source_working/extract_binh_official_assets.ps1';segmentation_parameters=@{minimum_channel=150;maximum_channel_chroma=40;background_connectivity='4-connected perimeter flood';character_foreground_connectivity='8-connected largest component';detached_effect_policy='largest character component retained for expression portraits';props_and_vfx_policy='all source components retained for effect icons; largest component retained for props'};overall_status='REVIEW';asset_set_counts=@{dialogue_portraits=9;turnaround_cutouts=4;additional_pose_cutouts=3;prop_cutouts=6;vfx_icon_cutouts=5;opaque_reference_panels=7;total=$manifestAssets.Count};assets=@($manifestAssets)}
+=======
+$manifest=[ordered]@{manifest_version='1.0';project='START AGAIN';character_id='npc_binh';npc_code='NPC-002';display_name='Bình';role='Delivery driver';extraction_batch='Official Bình image asset extraction — 2026-12-08';source_file=$sourceRelative;source_original_path='D:/Saved Games/download/Bảng nhân vật pixel Bình — Tài xế giao hàng.png';source_sha256=$sourceHash;source_dimensions=@(1536,1024);source_pixel_format='PNG / opaque Format24bppRgb / baked checkerboard';source_analysis='StartAgain_Assets/09_Reports/official_binh_image_analysis_before_extraction.md';palette_samples='StartAgain_Assets/07_Processed_Assets/binh_official_source_working/binh_official_palette_samples.json';contact_sheets=$contactSheets;processing_script='StartAgain_Assets/07_Processed_Assets/binh_official_source_working/extract_binh_official_assets.ps1';segmentation_parameters=@{minimum_channel=150;maximum_channel_chroma=40;background_connectivity='4-connected perimeter flood';character_foreground_connectivity='8-connected largest component';detached_effect_policy='largest character component retained for expression portraits';props_and_vfx_policy='all source components retained for effect icons; largest component retained for props'};overall_status='REVIEW';asset_set_counts=@{dialogue_portraits=9;turnaround_cutouts=4;additional_pose_cutouts=3;prop_cutouts=6;vfx_icon_cutouts=5;opaque_reference_panels=7;total=$manifestAssets.Count};assets=@($manifestAssets)}
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $manifest|ConvertTo-Json -Depth 20|Set-Content -LiteralPath $manifestPath -Encoding UTF8
 $source.Dispose()
 Write-Output ('Manifest: '+$manifestPath)

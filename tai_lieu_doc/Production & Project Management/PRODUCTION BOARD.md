@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # PRODUCTION BOARD — Banyan Days
+=======
+# PRODUCTION BOARD — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin bảng
 
@@ -19,8 +23,13 @@
 - Production Board/Roadmap/Capacity/Risk/Decision/Meeting/Training/Budget/Change Control được thiết lập; QA, Release & Marketing có plan/checklist/template nhưng chưa có kết quả test.
 - Chưa có mã gameplay production, scene production hoặc data Resource trong thư mục assets/data/scenes/scripts; các thư mục đó hiện có placeholder rỗng.
 - Root có thư mục tên project.godot chứa temp.gd rỗng, chưa có file cấu hình project.godot hợp lệ. Cần xử lý xung đột tên trước khi tạo project production; không tự xóa/ghi đè thư mục này.
+<<<<<<< HEAD
 - Nguyên mẫu art tại Art & Assets/Prototype/GodotArtStyle đã import và chạy headless bằng Godot 4.5.1. Sprite tham chiếu chưa được tích hợp vào scene.
 - Kiểm tra trạng thái và nhánh Git tại thời điểm làm việc. .gitignore và .gitattributes đã có trong repo.
+=======
+- Prototype art có project.godot, Main.tscn và Main.gd riêng trong Art & Assets/Prototype/GodotArtStyle; báo cáo ghi rõ chưa chạy runtime test.
+- Repo đang ở main với thay đổi di chuyển/tạo tài liệu chưa commit. .gitignore và .gitattributes đã có; chưa có commit baseline cho các thay đổi này.
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 - Tài liệu concept cũ nêu 12 nghề và nhiều hệ thống; scope MVP hiện hành chỉ yêu cầu một venture quầy đồ uống, hai công thức, ba đơn, một beat Thu, save/load và build desktop thử nghiệm.
 
 ## 2. Board công việc

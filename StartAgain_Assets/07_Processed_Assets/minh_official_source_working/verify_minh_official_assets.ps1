@@ -1,9 +1,16 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference='Stop'
+<<<<<<< HEAD
 $projectRoot=(Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName;$root=Join-Path $projectRoot 'StartAgain_Assets'
 $manifestPath=Join-Path $root '01_Character_Portraits\Minh\asset_manifest.json';$manifest=Get-Content $manifestPath -Raw|ConvertFrom-Json
 $sourcePath=Join-Path $projectRoot ($manifest.source_file.Replace('/','\'));$sourceHash=(Get-FileHash -LiteralPath $sourcePath -Algorithm SHA256).Hash
 $originalPath='D:\download\Bảng sprite pixel art nhân vật Minh.png';$originalHash=$(if (Test-Path -LiteralPath $originalPath -PathType Leaf) { (Get-FileHash -LiteralPath $originalPath -Algorithm SHA256).Hash } else { $null })
+=======
+$projectRoot='D:\Du_an_Start_Again_devteam\Start_Again';$root=Join-Path $projectRoot 'StartAgain_Assets'
+$manifestPath=Join-Path $root '01_Character_Portraits\Minh\asset_manifest.json';$manifest=Get-Content $manifestPath -Raw|ConvertFrom-Json
+$sourcePath=Join-Path $projectRoot ($manifest.source_file.Replace('/','\'));$sourceHash=(Get-FileHash -LiteralPath $sourcePath -Algorithm SHA256).Hash
+$originalPath='D:\download\Bảng sprite pixel art nhân vật Minh.png';$originalHash=(Get-FileHash -LiteralPath $originalPath -Algorithm SHA256).Hash
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $archivedHash=$sourceHash;$source=[System.Drawing.Bitmap]::new($sourcePath);$results=[System.Collections.Generic.List[object]]::new()
 foreach($asset in $manifest.assets){
   $outputPath=Join-Path $projectRoot ($asset.output_file.Replace('/','\'));$exists=Test-Path -LiteralPath $outputPath
@@ -32,7 +39,11 @@ foreach($asset in $manifest.assets){
     'MINH-REF-PROPS-01'='minh_props_items_reference_v01.png'
     'MINH-REF-VFX-01'='minh_vfx_reference_v01.png'
   }
+<<<<<<< HEAD
   if($referenceSheets.ContainsKey($asset.asset_id)){$contactPaths+=Join-Path $root ('08_Contact_Sheets\Minh\'+$referenceSheets[$asset.asset_id])}
+=======
+  if($referenceSheets.ContainsKey($asset.asset_id)){$contactPaths+=Join-Path $root ('08_Contact_Sheets\'+$referenceSheets[$asset.asset_id])}
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
   if($contactPaths.Count -gt 0){$contactExists=@($contactPaths|Where-Object{Test-Path -LiteralPath $_}).Count -eq $contactPaths.Count}
   $pixelExact=($visibleRgbMismatch -eq 0)
   $ok=$exists -and $dimensionMatch -and $pixelExact -and $contactExists -and ($alphaOther -eq 0)
@@ -41,7 +52,11 @@ foreach($asset in $manifest.assets){
 $source.Dispose()
 $qcCsv=Join-Path $root '09_Reports\official_minh_extraction_qc.csv';$results|Export-Csv -LiteralPath $qcCsv -NoTypeInformation -Encoding UTF8
 $total=$results.Count;$present=@($results|Where-Object exists).Count;$dimensionsOk=@($results|Where-Object dimension_match).Count;$exact=@($results|Where-Object pixel_exact).Count;$binary=@($results|Where-Object nonbinary_alpha_pixels -eq 0).Count;$missingContacts=@($results|Where-Object{-not $_.contact_sheet_present}).Count
+<<<<<<< HEAD
 Write-Output ('source original hash equals archive: ' + $(if ($null -eq $originalHash) { 'Original unavailable; archive used' } else { $originalHash -eq $archivedHash }))
+=======
+Write-Output ('source original hash equals archive: ' + ($originalHash -eq $archivedHash))
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Write-Output ('manifest assets: ' + $total + '; files present: ' + $present + '; dimensions matched: ' + $dimensionsOk + '; visible RGB exact: ' + $exact + '; alpha binary/opaque: ' + $binary + '; missing contact sheets: ' + $missingContacts)
 Write-Output ('CSV: ' + $qcCsv)
 

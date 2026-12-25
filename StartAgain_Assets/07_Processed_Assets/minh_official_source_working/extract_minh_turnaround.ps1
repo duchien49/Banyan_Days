@@ -1,9 +1,16 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference = 'Stop'
+<<<<<<< HEAD
 $projectRoot = (Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName
 $root = Join-Path $projectRoot 'StartAgain_Assets'
 $sourceRelative = 'StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png'
 $sourcePath = Join-Path $root '00_Source_References\Minh\minh_official_sprite_board_2026-12-08.png'
+=======
+$projectRoot = 'D:\Du_an_Start_Again_devteam\Start_Again'
+$root = Join-Path $projectRoot 'StartAgain_Assets'
+$sourceRelative = 'StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png'
+$sourcePath = Join-Path $root '00_Source_References\minh_official_sprite_board_2026-12-08.png'
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $source = [System.Drawing.Bitmap]::new($sourcePath)
 $sourceHash = (Get-FileHash -LiteralPath $sourcePath -Algorithm SHA256).Hash
 $outDir = Join-Path $root '03_Character_Sprites\Minh'

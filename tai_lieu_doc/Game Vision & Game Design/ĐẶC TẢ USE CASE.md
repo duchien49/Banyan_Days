@@ -1,10 +1,18 @@
+<<<<<<< HEAD
 # USE CASE SPECIFICATION — Banyan Days
+=======
+# USE CASE SPECIFICATION — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
+<<<<<<< HEAD
 | Tên tài liệu | Use Case Specification — Banyan Days (Đặc tả Use Case) |
+=======
+| Tên tài liệu | Use Case Specification — Start Again (Đặc tả Use Case) |
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline Use Case cho prototype/MVP |
 | Ngày cập nhật | 01/12/2026 |
@@ -568,4 +576,8 @@ Một nhóm tính năng có thể được đề xuất lại nếu có mục ti
 
 ---
 
+<<<<<<< HEAD
 *Hết Use Case Specification — Banyan Days.*
+=======
+*Hết Use Case Specification — Start Again.*
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f

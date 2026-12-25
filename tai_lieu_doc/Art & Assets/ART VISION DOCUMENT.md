@@ -4,9 +4,15 @@
 | :---- | :---- |
 | Tên tài liệu  | Art Vision Document |
 | Phiên bản  | 1.0 |
+<<<<<<< HEAD
 | Trạng thái  | Baseline Art MVP; Camera A và palette đã khóa ở mức thiết kế, nguyên mẫu Godot đã qua kiểm tra headless |
 | Loại tài liệu  | Art Direction / Production Guideline  |
 | Dự án  | Banyan Days  |
+=======
+| Trạng thái  | Baseline Art MVP; Camera A và palette đã khóa ở mức thiết kế, runtime Godot còn chờ kiểm thử |
+| Loại tài liệu  | Art Direction / Production Guideline  |
+| Dự án  | Start Again  |
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Engine  | Godot  |
 | Đối tượng sử dụng  | Game Director, Game Designer, Artist, UI/UX Designer, Animator, Programmer, Technical Lead, Project Manager  |
 | Phạm vi  | Định hướng nghệ thuật và quy trình sản xuất tài nguyên hình ảnh cho MVP  |
@@ -16,10 +22,17 @@
 
 ### 1.2. Mục đích
 
+<<<<<<< HEAD
 Art Vision Document xác định hệ thống nguyên tắc để bảo đảm mọi tài nguyên hình ảnh của Banyan Days có cùng bản sắc, phục vụ đúng trải nghiệm gameplay và có thể sản xuất trong điều kiện nguồn lực của nhóm.  
 Tài liệu này phải giúp nhóm trả lời được năm câu hỏi:
 
 1. Người chơi cần cảm nhận điều gì khi nhìn và tương tác với thế giới Banyan Days?  
+=======
+Art Vision Document xác định hệ thống nguyên tắc để bảo đảm mọi tài nguyên hình ảnh của Start Again có cùng bản sắc, phục vụ đúng trải nghiệm gameplay và có thể sản xuất trong điều kiện nguồn lực của nhóm.  
+Tài liệu này phải giúp nhóm trả lời được năm câu hỏi:
+
+1. Người chơi cần cảm nhận điều gì khi nhìn và tương tác với thế giới Start Again?  
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 2. Phong cách hình ảnh nào phù hợp nhất với trải nghiệm đó?  
 3. Làm thế nào để nhân vật, môi trường, animation, VFX và UI nhất quán?  
 4. Tài nguyên nào phải hoàn thành trước để xây dựng MVP?  
@@ -63,7 +76,11 @@ Ngoài phạm vi của phiên bản này:
 
 ### 1.5. Quyết định Art MVP — 01/12/2026
 
+<<<<<<< HEAD
 Art Vision được đồng bộ với Game Vision, Story, World Building và MVP Scope. Banyan Days là thế giới hiện thực đương đại; cách điệu nằm ở hình ảnh Pixel Art, không phải thể loại Fantasy.
+=======
+Art Vision được đồng bộ với Game Vision, Story, World Building và MVP Scope. Start Again là thế giới hiện thực đương đại; cách điệu nằm ở hình ảnh Pixel Art, không phải thể loại Fantasy.
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 | Hạng mục | Quyết định hiện tại |
 | :--- | :--- |
@@ -73,14 +90,22 @@ Art Vision được đồng bộ với Game Vision, Story, World Building và MV
 | Canvas/grid | 480 × 270; grid cơ sở 16 px; cửa sổ prototype 960 × 540 ở integer scale 2× |
 | Nhân vật | Canvas tham chiếu 16 × 24 px; origin tại chân; bốn hướng cơ bản |
 | Palette | Color Palette Guide v1.0, khóa làm baseline MVP |
+<<<<<<< HEAD
 | Godot validation | Nguyên mẫu tại Prototype/GodotArtStyle đã import và chạy headless bằng Godot 4.5.1; đánh giá hình ảnh trong cửa sổ vẫn cần thực hiện riêng |
+=======
+| Godot validation | Prototype source đã chuẩn bị; chưa chạy engine do workspace không có Godot executable/project hợp lệ |
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Tài liệu sản xuất | [Visual Style Guide](VISUAL%20STYLE%20GUIDE.md), [Color Palette Guide](COLOR%20PALETTE%20GUIDE.md), [Character Design Guide](CHARACTER%20DESIGN%20GUIDE.md), [Environment Design Guide](ENVIRONMENT%20DESIGN%20GUIDE.md), [UI Visual Guide](UI%20VISUAL%20GUIDE.md), [Tech Art Guide](TECH%20ART%20GUIDE.md), [Asset Registry](ASSET%20REGISTRY.md), [Asset Acceptance Checklist](ASSET%20ACCEPTANCE%20CHECKLIST.md), [Animation Guide](ANIMATION%20GUIDE.md), [VFX Guide](VFX%20GUIDE.md), [Art Style Prototype Report](ART%20STYLE%20PROTOTYPE%20REPORT.md) |
 
 ### **2.1. Tầm nhìn nghệ thuật**
 
 ## Một cộng đồng hiện thực, gần gũi để khám phá và bắt đầu lại.
 
+<<<<<<< HEAD
 Banyan Days hướng đến một trải nghiệm thị giác giúp người chơi cảm thấy mình đang hiện diện trong một cộng đồng hiện đại có thể khám phá, tương tác và thay đổi theo thời gian. Hình ảnh không chỉ làm nhiệm vụ trang trí mà còn phải giúp người chơi hiểu môi trường, nhận biết nhân vật, đọc trạng thái gameplay và cảm nhận ý nghĩa của hành động.  
+=======
+Start Again hướng đến một trải nghiệm thị giác giúp người chơi cảm thấy mình đang hiện diện trong một cộng đồng hiện đại có thể khám phá, tương tác và thay đổi theo thời gian. Hình ảnh không chỉ làm nhiệm vụ trang trí mà còn phải giúp người chơi hiểu môi trường, nhận biết nhân vật, đọc trạng thái gameplay và cảm nhận ý nghĩa của hành động.  
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Định hướng nghệ thuật kết hợp sự gần gũi của đời sống, khả năng đọc thông tin của game 2D và độ rõ của các lựa chọn gameplay. Stylized Pixel Art giản lược hình khối nhưng địa điểm, trang phục, vật dụng và hoạt động vẫn thuộc thế giới hiện thực đã xác nhận.  
 Đây là tuyên bố định hướng đề xuất, không phải mô tả cốt truyện hay lời hứa về những tính năng chưa được xác nhận.
 
@@ -159,7 +184,11 @@ Bất kể phương án được chọn, nhóm cần xây dựng một hệ th�
 | Bóng đổ  | Có quy tắc về hướng, độ mềm và mức độ chi tiết  |
 
 **4.2. Ba cấp độ chi tiết**   
+<<<<<<< HEAD
 ![Silhouette tree used only to demonstrate primary shapes; not a reference for the world of Banyan Days.][image4]  
+=======
+![Silhouette tree used only to demonstrate primary shapes; not a Start Again world reference.][image4]  
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Cấp 1 — Primary Shapes  
 Hình khối lớn và silhouette. Đây là cấp độ bắt buộc phải đọc được, kể cả khi giảm kích thước hình ảnh.  
 ![Game Tree Sprite 2D Computer Graphics - Animation - Amazon Rainforest Clipart PNG][image5]  
@@ -168,7 +197,11 @@ Nhánh cây, nếp áo, viền kiến trúc hoặc các thành phần giúp phâ
 ![Big Tree \| OpenGameArt.org][image6]  
 Cấp 3 — Surface Details  
 Vân gỗ, điểm sáng, hoa văn hoặc chi tiết nhỏ. Chỉ thêm khi hai cấp độ trước đã đạt yêu cầu.  
+<<<<<<< HEAD
 Các hình minh họa được giữ từ bản nháp cũ chỉ để giải thích cấp độ chi tiết và độ giản lược pixel. Chúng không phải moodboard, cây cối, kiến trúc hay asset canon của Banyan Days; khi có khác biệt, World Building và Visual Style Guide v1.0 được ưu tiên.
+=======
+Các hình minh họa được giữ từ bản nháp cũ chỉ để giải thích cấp độ chi tiết và độ giản lược pixel. Chúng không phải moodboard, cây cối, kiến trúc hay asset canon của Start Again; khi có khác biệt, World Building và Visual Style Guide v1.0 được ưu tiên.
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ### **4.3. Những gì phải đồng nhất**
 
@@ -400,7 +433,11 @@ MVP không cần VFX độc lập; dùng icon, nhãn và state change trong UI. 
 
 ### **9.1. Mục tiêu**
 
+<<<<<<< HEAD
 UI phải có bản sắc phù hợp với thế giới Banyan Days nhưng vẫn ưu tiên khả năng đọc thông tin và sử dụng thuận tiện.  
+=======
+UI phải có bản sắc phù hợp với thế giới Start Again nhưng vẫn ưu tiên khả năng đọc thông tin và sử dụng thuận tiện.  
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Pixel Art không yêu cầu mọi panel có hoa văn, viền trang trí hoặc hiệu ứng phát sáng. Chi tiết chỉ được dùng khi hỗ trợ phân cấp và khả năng đọc.
 
 ### **9.2. Nguyên tắc giao diện**
@@ -488,7 +525,11 @@ ENV\_002\_TREE\_OAK\_A\_V01.png
 PRP\_001\_CHEST\_CLOSED\_V01.png  
 UI\_001\_DIALOGUE\_PANEL\_V01.png  
 VFX\_001\_INTERACTION\_SPARK\_V01.png  
+<<<<<<< HEAD
 Các mã và tên trong ví dụ chỉ minh họa cách đặt tên, không xác nhận rằng những asset đó đã có trong Banyan Days.  
+=======
+Các mã và tên trong ví dụ chỉ minh họa cách đặt tên, không xác nhận rằng những asset đó đã có trong Start Again.  
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 Quy tắc áp dụng:
 
 * Dùng một ngôn ngữ đặt tên thống nhất.  
@@ -750,7 +791,11 @@ Một asset chỉ được xem là hoàn thành khi đạt cả hai cấp độ 
 
 ### **14.1. Mục tiêu**
 
+<<<<<<< HEAD
 Trước khi sản xuất hàng loạt, Banyan Days cần một thử nghiệm nhỏ đủ để kiểm chứng:
+=======
+Trước khi sản xuất hàng loạt, Start Again cần một thử nghiệm nhỏ đủ để kiểm chứng:
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 * Phong cách có phù hợp Game Vision không?  
 * Nhân vật có nổi bật so với môi trường không?  
@@ -774,7 +819,11 @@ Một vật thể có hành động rõ ràng, được chọn từ gameplay th�
 ![Witchy Life Story for Nintendo Switch - Nintendo Official Site][image13]  
 4\. UI Prototype  
 Một panel và các trạng thái giao diện phù hợp với luồng gameplay đã xác nhận.  
+<<<<<<< HEAD
 Các hình minh họa là gợi ý hình ảnh cho prototype, không phải các asset đã được sản xuất hoặc xác nhận cho Banyan Days.
+=======
+Các hình minh họa là gợi ý hình ảnh cho prototype, không phải các asset đã được sản xuất hoặc xác nhận cho Start Again.
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ### **14.3. Kế hoạch thử nghiệm theo giai đoạn**
 

@@ -1,0 +1,21 @@
+* text=auto
+
+# Keep source and documentation line endings consistent across Windows/macOS/Linux.
+*.md text eol=lf
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.godot text eol=lf
+*.cfg text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+
+# Art/audio exports are binary; never run text normalization on them.
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.ogg binary
+*.mp3 binary

@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # VISUAL STYLE GUIDE — Banyan Days
+=======
+# VISUAL STYLE GUIDE — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
@@ -12,7 +16,11 @@
 
 ## 1. Định hướng hình ảnh
 
+<<<<<<< HEAD
 Banyan Days dùng **Stylized Pixel Art 2D** để thể hiện một cộng đồng Việt Nam đương đại. Cách điệu nằm ở hình khối, bảng màu giới hạn và chi tiết được giản lược; địa điểm, trang phục, vật dụng và hoạt động vẫn phải đọc được như đời sống hiện thực.
+=======
+Start Again dùng **Stylized Pixel Art 2D** để thể hiện một cộng đồng Việt Nam đương đại. Cách điệu nằm ở hình khối, bảng màu giới hạn và chi tiết được giản lược; địa điểm, trang phục, vật dụng và hoạt động vẫn phải đọc được như đời sống hiện thực.
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 Từ khóa: gần gũi, đời thường, ấm nhưng không lý tưởng hóa, rõ chức năng, có khoảng lặng. Bí ẩn đến từ thông tin, ánh nhìn và tình huống; không dùng ngôn ngữ hình ảnh siêu nhiên.
 

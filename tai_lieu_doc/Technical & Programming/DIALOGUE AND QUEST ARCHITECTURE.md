@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # DIALOGUE & QUEST ARCHITECTURE — Banyan Days
+=======
+# DIALOGUE & QUEST ARCHITECTURE — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 

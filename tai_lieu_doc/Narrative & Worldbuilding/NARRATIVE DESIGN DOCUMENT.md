@@ -1,10 +1,18 @@
+<<<<<<< HEAD
 # NARRATIVE DESIGN DOCUMENT — Banyan Days
+=======
+# NARRATIVE DESIGN DOCUMENT — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
+<<<<<<< HEAD
 | Tên tài liệu | Narrative Design Document — Banyan Days |
+=======
+| Tên tài liệu | Narrative Design Document — Start Again |
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.0 |
 | Trạng thái | Baseline narrative cho MVP và tuyến truyện chính |
 | Ngày cập nhật | 01/12/2026 |
@@ -23,7 +31,11 @@
 
 ## 1. Mục đích và lời hứa narrative
 
+<<<<<<< HEAD
 Banyan Days kể về Minh, một người trở về quê sau khi mất quyền kiểm soát công ty logistics mình góp phần xây dựng. Anh dùng 30.000.000 VND vốn khởi đầu để mở một công việc nhỏ. Qua hoạt động kinh doanh và quan hệ với người địa phương, Minh nhận ra cách xếp thứ tự giao hàng của một mạng lưới phân phối đang khiến một số hộ nhỏ bị đẩy xuống sau. Anh phải kiểm tra bằng chứng, tôn trọng người cung cấp thông tin và đối diện với phần trách nhiệm của mình.
+=======
+Start Again kể về Minh, một người trở về quê sau khi mất quyền kiểm soát công ty logistics mình góp phần xây dựng. Anh dùng 30.000.000 VND vốn khởi đầu để mở một công việc nhỏ. Qua hoạt động kinh doanh và quan hệ với người địa phương, Minh nhận ra cách xếp thứ tự giao hàng của một mạng lưới phân phối đang khiến một số hộ nhỏ bị đẩy xuống sau. Anh phải kiểm tra bằng chứng, tôn trọng người cung cấp thông tin và đối diện với phần trách nhiệm của mình.
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 **Lời hứa với người chơi:** Công việc mình xây dựng giúp mình hiểu cộng đồng; mỗi cuộc gặp hoặc manh mối làm rõ thêm điều đang xảy ra và mở ra một bước đi cụ thể.
 

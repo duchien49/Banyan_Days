@@ -1,10 +1,18 @@
+<<<<<<< HEAD
 # FEATURE SPECIFICATION — Banyan Days
+=======
+# FEATURE SPECIFICATION — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
 | Thuộc tính | Nội dung |
 | :--- | :--- |
+<<<<<<< HEAD
 | Tên tài liệu | Feature Specification — Banyan Days |
+=======
+| Tên tài liệu | Feature Specification — Start Again |
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 | Phiên bản | 1.1 |
 | Trạng thái | Baseline feature cho MVP; nội dung narrative đã đồng bộ với Story |
 | Ngày cập nhật | 01/12/2026 |
@@ -338,4 +346,8 @@ Thay đổi feature phải cập nhật đồng thời MVP Scope, GDD, Use Case 
 
 ---
 
+<<<<<<< HEAD
 *Hết Feature Specification — Banyan Days.*
+=======
+*Hết Feature Specification — Start Again.*
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f

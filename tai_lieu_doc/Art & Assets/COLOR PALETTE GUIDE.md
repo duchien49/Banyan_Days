@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # COLOR PALETTE GUIDE — Banyan Days
+=======
+# COLOR PALETTE GUIDE — START AGAIN
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ## Thông tin tài liệu
 
@@ -66,7 +70,11 @@ Palette này được khóa làm **MVP v1.0**. Có thể tạo shade sáng/tối
 3. Rà độ tương phản, grayscale và tình huống mất phân biệt màu.
 4. Cập nhật token, phiên bản và Registry trong cùng một thay đổi.
 
+<<<<<<< HEAD
 Nguyên mẫu đã chạy headless với Godot 4.5.1. Gamma, filter và màu sau scale vẫn cần kiểm tra trực quan trong cửa sổ. Palette hiện là khóa thiết kế.
+=======
+Chưa có runtime Godot để xác nhận gamma, filter và màu sau scale. Vì vậy khóa hiện tại là khóa thiết kế, không phải báo cáo kiểm chứng cuối engine.
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 
 ---
 

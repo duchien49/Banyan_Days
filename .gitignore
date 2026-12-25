@@ -1,0 +1,26 @@
+# Godot editor/import cache
+.godot/
+.import/
+.mono/
+
+# Local exports and build products
+/build/
+/dist/
+/exports/
+/exported/
+*.translation
+
+# Local/test save data; keep save specifications and fixtures tracked elsewhere
+/saves/*.json
+/saves/*.save
+/saves/*.bak
+/saves/*.tmp
+
+# Temporary files, logs, and operating-system metadata
+*.tmp
+*.bak
+*.log
+*.swp
+*.swo
+Thumbs.db
+.DS_Store

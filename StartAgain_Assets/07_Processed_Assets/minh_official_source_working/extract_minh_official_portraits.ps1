@@ -1,6 +1,10 @@
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference='Stop'
+<<<<<<< HEAD
 $projectRoot=(Get-Item -LiteralPath $PSScriptRoot).Parent.Parent.Parent.FullName
+=======
+$projectRoot='D:\Du_an_Start_Again_devteam\Start_Again'
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
 $outputRoot=Join-Path $projectRoot 'StartAgain_Assets'
 $sourceRelative='StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png'
 $sourcePath=Join-Path $projectRoot ($sourceRelative.Replace('/','\'))
@@ -120,7 +124,11 @@ foreach($region in $regions){Export-MaskedCrop $region $false}
 
 $manifest=[ordered]@{
   manifest_version='1.0'
+<<<<<<< HEAD
   project='Banyan Days'
+=======
+  project='START AGAIN'
+>>>>>>> 59653ee9a706619b3176d0163fb423aac8ceb14f
   extraction_batch='Official Minh dialogue portraits — 2026-12-08'
   source_file=$sourceRelative
   source_original_path='D:/download/Bảng sprite pixel art nhân vật Minh.png'
