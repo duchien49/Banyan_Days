@@ -23,6 +23,8 @@
 
 ---
 
+Phần mở rộng có kịch bản, quest và thoại tại [Campaign Story Bible](CAMPAIGN%20STORY%20BIBLE.md), [Quest Catalog](QUEST%20CATALOG%20-%20CAMPAIGN.md) và [Dialogue Script](DIALOGUE%20SCRIPT%20-%20CAMPAIGN.md). Các chương sau MVP cần được thiết kế dữ liệu và triển khai riêng.
+
 ## 1. Quyết định tích hợp
 
 Tuyến truyện chính theo Minh được tích hợp vào concept “Quê Khởi Nghiệp” bằng cách giữ lại vốn khởi đầu 30.000.000 VND, laptop cá nhân, ý tưởng xây dựng sự nghiệp tại quê và danh sách 12 nghề như nguồn mở rộng. Quầy đồ uống là nghề đại diện cho MVP; 12 nghề không đồng nghĩa với 12 tuyến truyện, 12 ending hoặc 12 minigame phải làm trong prototype.

@@ -24,6 +24,10 @@
 
 ---
 
+## Bản mở rộng cốt truyện
+
+[Campaign Story Bible](CAMPAIGN%20STORY%20BIBLE.md) triển khai hành trình Minh từ mở đầu đến hậu truyện. [Quest Catalog](QUEST%20CATALOG%20-%20CAMPAIGN.md) và [Dialogue Script](DIALOGUE%20SCRIPT%20-%20CAMPAIGN.md) cung cấp điều kiện, nhánh và thoại cho phần mở rộng. Nội dung dài hạn đang ở dạng bản thảo sản xuất. Phạm vi MVP hiện tại vẫn theo tài liệu này và MVP Scope.
+
 ## 1. Logline
 
 Sau khi mất quyền kiểm soát công ty logistics mình góp phần xây dựng, Minh trở về quê với 30.000.000 VND vốn khởi đầu và một chiếc laptop. Anh bắt đầu bằng một quầy đồ uống nhỏ; những lần giao hàng trễ khiến công việc của anh và nhiều hộ kinh doanh địa phương lao đao. Minh nhận ra cách xếp ưu tiên của mạng lưới phân phối hiện nay bắt nguồn từ mô hình tối ưu tuyến đường do chính anh từng thiết kế. Muốn giúp cộng đồng, anh phải tìm bằng chứng có thể kiểm chứng, bảo vệ những người cung cấp thông tin và thừa nhận phần trách nhiệm của mình.
