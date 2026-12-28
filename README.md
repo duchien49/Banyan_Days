@@ -43,6 +43,10 @@ Với Windows, dùng đường dẫn đầy đủ đến bản console nếu l�
 | project_placeholder/ | Thư mục giữ chỗ cũ, được bảo toàn |
 | saves/ | Placeholder; save runtime nằm trong user://saves/ |
 
+## Cốt truyện
+
+[Bản truyện dài hạn](tai_lieu_doc/Narrative%20%26%20Worldbuilding/CAMPAIGN%20STORY%20BIBLE.md), [danh mục quest](tai_lieu_doc/Narrative%20%26%20Worldbuilding/QUEST%20CATALOG%20-%20CAMPAIGN.md) và [kịch bản hội thoại](tai_lieu_doc/Narrative%20%26%20Worldbuilding/DIALOGUE%20SCRIPT%20-%20CAMPAIGN.md) mô tả hành trình của Minh sau lát cắt MVP. Các chương mở rộng đang ở dạng thiết kế.
+
 ## Tiến độ và giới hạn
 
 [Báo cáo triển khai và kiểm thử](tai_lieu_doc/QA%2C%20Release%20%26%20Marketing/MVP%20IMPLEMENTATION%20REPORT.md) ghi kết quả kiểm tra, cách xuất build và các việc còn mở. [Production Board](tai_lieu_doc/Production%20%26%20Project%20Management/PRODUCTION%20BOARD.md) theo dõi các mốc.

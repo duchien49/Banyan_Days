@@ -30,6 +30,7 @@ Bản sao sạch đã import, chạy 63 kiểm tra và xuất Windows x86_64 deb
 | GAME-01 | Nhập hàng, vốn, tồn kho, công thức | DONE — tự động | Cân bằng sau playtest |
 | GAME-02 | Ba đơn, phản hồi và tổng kết | DONE — tự động | Quan sát lựa chọn của người chơi |
 | NAR-01 | Thu, xin phép, manh mối và mục tiêu tiếp | DONE — tự động | Review thoại trong playtest |
+| NAR-02 | [Kịch bản campaign](../Narrative%20%26%20Worldbuilding/CAMPAIGN%20STORY%20BIBLE.md), [quest](../Narrative%20%26%20Worldbuilding/QUEST%20CATALOG%20-%20CAMPAIGN.md) và [thoại](../Narrative%20%26%20Worldbuilding/DIALOGUE%20SCRIPT%20-%20CAMPAIGN.md) | DRAFT — 24 quest chính, 10 quest phụ | Review nội dung và ước lượng scene sau MVP |
 | ENG-03 | Save, backup, Continue và settings riêng | DONE — tự động | Kiểm tra thêm trên máy khác |
 | ART-01 | Camera A, palette, sprite và UI runtime | REVIEW | Duyệt art, khả năng đọc và nguồn asset |
 | QA-00 | Bộ test và checklist | DONE | Giữ bằng chứng theo bản build |
