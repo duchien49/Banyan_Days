@@ -2,7 +2,7 @@
 
 ## Cách đọc
 
-Đây là thoại sáng tác cho [Campaign Story Bible](CAMPAIGN%20STORY%20BIBLE.md) và [Quest Catalog](QUEST%20CATALOG%20-%20CAMPAIGN.md). Mỗi cảnh có ID ổn định. Các lựa chọn A, B, C dẫn đến câu trả lời tương ứng, rồi về nút kết cảnh. Nội dung dài hạn là bản thảo sản xuất. Thoại trong build MVP hiện tại vẫn do code hiện có điều khiển.
+Đây là thoại sáng tác cho [Campaign Story Bible](CAMPAIGN%20STORY%20BIBLE.md) và [Quest Catalog](QUEST%20CATALOG%20-%20CAMPAIGN.md). Mỗi cảnh có ID ổn định. Các lựa chọn A, B, C dẫn đến câu trả lời tương ứng, rồi về nút kết cảnh. Nội dung dài hạn là bản thảo sản xuất. Thoại trong build hiện tại được điều khiển bằng GDScript. Lựa chọn mở đầu cùng các cảnh d_c21 đến d_c33, d_c41 đến d_c43 và d_c51 đến d_c53 đã được tích hợp. Các cảnh d_c61 đến d_c63 đã có luồng Godot. Các cảnh d_c71–d_c73 và d_e00 đã có luồng Godot. Các quest phụ vẫn là thiết kế.
 
 Dấu ngoặc vuông là chỉ dẫn diễn xuất. Người chơi có thể đóng cảnh trước khi xác nhận. Chỉ ghi lựa chọn khi xác nhận, không ghi khi xem một dòng. Các câu của Minh do người chơi lựa chọn hoặc nhân vật nói theo nhánh đã chọn.
 
@@ -800,3 +800,18 @@ Chỉ phát đoạn tương ứng khi quest đã hoàn thành. Nếu người ch
 - Hộ thứ nhất, thứ hai và thứ ba là vai thoại tạm cho các hộ tự nguyện hoặc từ chối. Không gán danh tính thật.
 - Những câu ở hồi ức là lời Minh nhớ lại theo bản ghi quyết định. Không dùng hồi ức để khẳng định điều anh chưa biết.
 - Giọng Minh chuyển từ thích tìm quy luật sang hỏi người chịu tác động. Thu nói bằng chi phí và việc phải làm. Bình phân biệt điều thấy và điều chưa biết. Hạnh giữ quyền lựa chọn của từng hộ. Lâm giải thích chi phí và giới hạn vận hành.
+
+## Tích hợp Godot
+
+D_c71–d_c73 và d_e00 ghi câu hỏi buổi họp, phạm vi thử và đoạn kết theo pilot_focus. Kết quả tuyến thử được kể bằng cảnh viết sẵn. Các cảnh phụ đã có tại bảng việc. Vòng kinh doanh quầy qua ngày mở sau hậu truyện.
+
+D_c61–d_c63 lưu cách xếp bảng, việc rút quyền và bản tổng hợp đã chọn. Khi nguồn rút quyền, Minh quay lại rà phạm vi và thu hẹp bảng. Cuộc hẹn với Lâm mở điểm tiếp nối buổi đối thoại.
+
+Phần mở đầu và cảnh d_c14 đã được điều chỉnh trong scripts/managers/main.gd. Người chơi có thể hỏi thêm về hai mốc giờ trước khi xin phép Thu. Việc hỏi thêm không ghi manh mối. Chỉ xác nhận đồng thuận mới cập nhật tiến trình.
+
+Godot 4.5.1 đã import thành công. Bộ kiểm thử source hiện bao gồm kiểm tra lựa chọn, sổ nhiệm vụ và tải save cũ. Bản xuất Windows hiện có chưa được tạo lại cho thay đổi này. Các chương dài hạn vẫn ở dạng thiết kế. Lựa chọn mở đầu được lưu vào story_choices.intro_tone và có câu hồi tưởng ở tổng kết ca. Cảnh d_c21 chỉ ghi phạm vi riêng tư khi xác nhận. Sổ nhiệm vụ hiển thị tiến trình theo checkpoint. Save phiên bản 1 thiếu trường lựa chọn được tải với giá trị trung tính. Cảnh d_c22 lưu từng nguồn được cho phép trong household_evidence và khôi phục khi tải lại. Cảnh d_c23 lưu nhánh và trạng thái kiểm mốc trong first_question, sau đó mở điểm hẹn với Bình. Cảnh d_c31 ghi binh_scope = private sau xác nhận, cho phép hẹn lại và mở Q_C32.
+Cảnh d_c33 lưu bước sửa và phạm vi nhóm trong summary_review. Các cảnh d_c41–d_c43 lưu cách mở lời, ví dụ và câu hỏi trách nhiệm. D_c51–d_c53 lưu cách trình bày và phạm vi nguồn đã rà trong account_mode và scope_review. Cảnh d_c32 lưu thứ tự đối chiếu trong clock_review và giữ phần chưa xác minh ở trạng thái chưa rõ.
+
+### Tích hợp thoại nhiệm vụ phụ
+
+Các cảnh d_s01–d_s10 có bản tương tác tại bảng việc ở chợ. Lựa chọn chỉ được lưu sau bước xác nhận. Khi hoàn thành, người chơi có thể đọc lại cảnh và xem đoạn gọi lại ở hậu truyện. Lời thoại về món uống là lượt trao đổi trước khi pha, chưa thu tiền. Cuộc hẹn trái cây chưa phát sinh giao dịch.

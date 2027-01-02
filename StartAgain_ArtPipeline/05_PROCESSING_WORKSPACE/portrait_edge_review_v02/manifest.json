@@ -1,0 +1,79 @@
+[
+  {
+    "character_id": "npc_binh",
+    "source": "StartAgain_Assets/01_Character_Portraits/Binh/character_binh_bustup_official_v01.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_binh_bustup_edge_review_v02.png",
+    "width": 354,
+    "height": 376,
+    "removed_pixels": 72,
+    "source_sha256": "48070aa72ac422cf9c75018cfa4412fabaaa1bccd15ee471da260c30751680a7",
+    "output_sha256": "b20dbdb7a38f415f6433368308dde79a302f2321146aa7aa10aaaa28e3e7f1c6",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "npc_customer_regular",
+    "source": "StartAgain_Assets/01_Character_Portraits/Customer_Regular/character_customer_regular_bustup_official_v01.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_customer_regular_bustup_edge_review_v02.png",
+    "width": 378,
+    "height": 370,
+    "removed_pixels": 261,
+    "source_sha256": "bd638b487f704a263978f0c23c1dc1d4b56018173667912019bab0498f1e1e10",
+    "output_sha256": "07c8701f1cee720b3e23a1313dce49fae0c898b1bbf7ad26f8ebd158d8466e94",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "npc_hanh",
+    "source": "StartAgain_Assets/01_Character_Portraits/Hanh/character_hanh_bustup_official_v01.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_hanh_bustup_edge_review_v02.png",
+    "width": 360,
+    "height": 376,
+    "removed_pixels": 678,
+    "source_sha256": "f6ab2f9787f990feea56c29ec0c75fc8922fd445a99ac76e03b24bb89bfd5baa",
+    "output_sha256": "f797e7697be59bde2639e2b07d41650463c6cbff15f9cab61379670ec2cecf71",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "npc_lam",
+    "source": "StartAgain_Assets/01_Character_Portraits/Lam/character_lam_bustup_official_v01.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_lam_bustup_edge_review_v02.png",
+    "width": 378,
+    "height": 376,
+    "removed_pixels": 198,
+    "source_sha256": "df6a917dd2ad7efc3a58770aa61dde5abb910aff31acceddb2e68f24b96bd394",
+    "output_sha256": "045b42154f0c296af6f9b70409a32c570cf5275df632dfd68174679a6b012917",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "player_minh",
+    "source": "StartAgain_Assets/01_Character_Portraits/Minh/character_minh_bustup_official_v01.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_minh_bustup_edge_review_v02.png",
+    "width": 390,
+    "height": 442,
+    "removed_pixels": 0,
+    "source_sha256": "305451f6445cfe213cd371564a6bcd8a341b65fe76f0997c5ffa3df1818ad999",
+    "output_sha256": "305451f6445cfe213cd371564a6bcd8a341b65fe76f0997c5ffa3df1818ad999",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "npc_thu",
+    "source": "StartAgain_Assets/01_Character_Portraits/Thu/character_thu_bustup_official_v01.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_thu_bustup_edge_review_v02.png",
+    "width": 318,
+    "height": 372,
+    "removed_pixels": 517,
+    "source_sha256": "4874c6fac66c8f2f2f90df4467fdc07f262538d20d395c84a06dc6410e2c8db0",
+    "output_sha256": "e786798cbee01c0b53853d9d369a93dd7fc5786a35912f17965ff80bafe36d45",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "npc_walk_in_customer",
+    "source": "StartAgain_Assets/01_Character_Portraits/Walk_In_Customer/character_walk_in_customer_bustup_official_v01.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_walk_in_customer_bustup_edge_review_v02.png",
+    "width": 410,
+    "height": 370,
+    "removed_pixels": 746,
+    "source_sha256": "2b88781a21332c211a67f6b4c7896af66eb64708c51eb86941afe0c2fe6c6538",
+    "output_sha256": "8c2ea12879afbbf094e74a44fe0b99cef7429bfe03c21f0fdb74fd616ee19439",
+    "status": "REVIEW"
+  }
+]

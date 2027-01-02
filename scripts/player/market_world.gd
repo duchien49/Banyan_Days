@@ -11,8 +11,12 @@ const TEAL := Color("#477c78")
 const LEAF := Color("#647a50")
 const SUN := Color("#e4b85c")
 const SKY := Color("#7799a1")
+const SIDE_BOARD := Vector2(24, 205)
 const STALL := Vector2(240, 157)
 const THU := Vector2(355, 188)
+const HANH := Vector2(132, 190)
+const BINH := Vector2(305, 207)
+const HOUSEHOLD_POINTS := {"delayed": Vector2(80, 190), "on_time": Vector2(420, 202)}
 const INTERACT_RADIUS := 28.0
 const SPEED := 75.0
 const MINH_IDLE = preload("res://assets/characters/spritesheets/sa_chr_minh_idle_mvp.png")
@@ -24,12 +28,18 @@ const THU_TALK = preload("res://assets/characters/spritesheets/sa_chr_thu_talk_m
 var body := CharacterBody2D.new()
 var enabled := false
 var stage := "prep"
+var freeplay := false
 var facing := Vector2.DOWN
 var moving := false
 var walk_time := 0.0
 var interacting := false
 var talking := false
+var question_route := "unset"
+var timestamps_checked := false
+var household_intro := false
+var household_sources: Array = []
 var animation_tick := -1
+var touch_controls: Control
 
 func _ready() -> void:
 	_bind_action("move_up", [KEY_W, KEY_UP])
@@ -38,6 +48,20 @@ func _ready() -> void:
 	_bind_action("move_right", [KEY_D, KEY_RIGHT])
 	_bind_action("interact", [KEY_E, KEY_ENTER])
 	_bind_action("pause_game", [KEY_ESCAPE])
+	for pair in [["interact", JOY_BUTTON_A], ["pause_game", JOY_BUTTON_START]]:
+		var event := InputEventJoypadButton.new()
+		event.button_index = pair[1]
+		InputMap.action_add_event(pair[0], event)
+	for pair in [["move_left", JOY_BUTTON_DPAD_LEFT], ["move_right", JOY_BUTTON_DPAD_RIGHT], ["move_up", JOY_BUTTON_DPAD_UP], ["move_down", JOY_BUTTON_DPAD_DOWN]]:
+		var event := InputEventJoypadButton.new()
+		event.button_index = pair[1]
+		InputMap.action_add_event(pair[0], event)
+	for pair in [["move_left", JOY_AXIS_LEFT_X, -1.0], ["move_right", JOY_AXIS_LEFT_X, 1.0], ["move_up", JOY_AXIS_LEFT_Y, -1.0], ["move_down", JOY_AXIS_LEFT_Y, 1.0]]:
+		var axis := InputEventJoypadMotion.new()
+		axis.axis = pair[1]
+		axis.axis_value = pair[2]
+		InputMap.action_add_event(pair[0], axis)
+		InputMap.action_set_deadzone(pair[0], 0.35)
 	for pair in [["ui_up", KEY_W], ["ui_down", KEY_S], ["ui_left", KEY_A], ["ui_right", KEY_D]]:
 		var event := InputEventKey.new()
 		event.keycode = pair[1]
@@ -82,16 +106,58 @@ func set_position_from_save(pos: Array) -> void:
 func saved_position() -> Array:
 	return [roundi(body.position.x), roundi(body.position.y)]
 
+func _targets() -> Dictionary:
+	var targets := _story_targets()
+	if stage != "prep" and stage != "shift":
+		targets["side_board"] = SIDE_BOARD
+	return targets
+
+func _story_targets() -> Dictionary:
+	if freeplay:
+		return {"stall": STALL}
+	if stage in ["meeting", "dialogue_done", "pilot_ready", "pilot_reviewed", "ending"]:
+		return {"gathering": HANH}
+	if stage in ["shared", "lam_ready", "compared", "reflection_ready", "memory_done", "account_done", "scoped", "table", "recheck", "verified", "meeting", "dialogue_done", "pilot_ready", "pilot_reviewed", "ending"]:
+		return {"phone": STALL}
+	if stage == "question":
+		if question_route == "timestamps" and not timestamps_checked:
+			return {"thu": THU}
+		return {"hanh": HANH}
+	if stage in ["appointment", "testimony", "clocks"]:
+		return {"binh": BINH}
+	if stage == "reviewed":
+		if not household_intro:
+			return {"hanh": HANH}
+		var remaining := {}
+		for id in HOUSEHOLD_POINTS:
+			if not household_sources.has(id):
+				remaining[id] = HOUSEHOLD_POINTS[id]
+		return remaining
+	if stage == "sources":
+		return {"hanh": HANH}
+	if stage in ["thu", "complete"]:
+		return {"thu": THU}
+	return {"stall": STALL}
+
 func target() -> String:
-	var destination := THU if stage in ["thu", "complete"] else STALL
-	if body.position.distance_to(destination) > INTERACT_RADIUS:
-		return ""
-	return "thu" if destination == THU else "stall"
+	var closest := ""
+	var distance := INTERACT_RADIUS
+	var targets := _targets()
+	for id in targets:
+		var d: float = body.position.distance_to(targets[id])
+		if d <= distance:
+			distance = d
+			closest = id
+	return closest
 
 func _physics_process(delta: float) -> void:
 	if not enabled:
 		return
 	var direction := Input.get_vector("move_left", "move_right", "move_up", "move_down")
+	if is_instance_valid(touch_controls) and touch_controls.visible:
+		var touch_direction: Vector2 = touch_controls.direction
+		if touch_direction != Vector2.ZERO:
+			direction = touch_direction
 	# Four-direction movement, with a stable choice when two keys are held.
 	if absf(direction.x) > absf(direction.y):
 		direction = Vector2(signf(direction.x), 0)
@@ -200,9 +266,29 @@ func _draw() -> void:
 	_box(439, 132, 9, 5, Color("#789065"))
 	_plant(407, 150)
 	_sprite(THU_TALK if talking else THU_IDLE, THU, 1 if talking and animation_tick % 2 else 0, 0)
-	var marker := THU if stage in ["thu", "complete"] else STALL
-	_box(int(marker.x) - 3, int(marker.y) - 33, 6, 3, SUN)
-	_box(int(marker.x) - 2, int(marker.y) - 30, 4, 2, SUN)
+	if stage in ["appointment", "testimony", "clocks"]:
+		_person(BINH, Color("#586b87"), Color("#c89470"))
+	if stage in ["meeting", "dialogue_done", "pilot_ready", "pilot_reviewed", "ending"]:
+		_person(HANH, Color("#735d80"), Color("#d4a47d"))
+		_person(BINH, Color("#586b87"), Color("#c89470"))
+	if stage in ["reviewed", "sources", "question", "appointment", "testimony", "clocks"]:
+		_person(HANH, Color("#735d80"), Color("#d4a47d"))
+		if household_intro:
+			_person(HOUSEHOLD_POINTS.delayed, Color("#8a6649"), Color("#d8a581"))
+			_person(HOUSEHOLD_POINTS.on_time, Color("#557d83"), Color("#bd8869"))
+	if stage in ["shared", "lam_ready", "compared", "reflection_ready", "memory_done", "account_done", "scoped", "table", "recheck", "verified", "meeting", "dialogue_done", "pilot_ready", "pilot_reviewed", "ending"]:
+		_box(235, 151, 9, 5, INK)
+		_box(237, 152, 5, 2, SKY)
+	# The notice board sits beside the market entrance.
+	if stage != "prep" and stage != "shift":
+		_box(17, 187, 3, 17, WOOD)
+		_box(13, 181, 20, 12, INK)
+		_box(15, 183, 16, 8, PAPER)
+		_box(17, 185, 11, 1, TEAL)
+		_box(17, 188, 8, 1, TEAL)
+	for marker in _targets().values():
+		_box(int(marker.x) - 3, int(marker.y) - 33, 6, 3, SUN)
+		_box(int(marker.x) - 2, int(marker.y) - 30, 4, 2, SUN)
 	if is_instance_valid(body) and body.is_inside_tree():
 		var direction := 0
 		if facing == Vector2.LEFT:
@@ -217,6 +303,20 @@ func _draw() -> void:
 			_sprite(MINH_WALK, body.position.round(), int(walk_time * 2) % 4, direction)
 		else:
 			_sprite(MINH_IDLE, body.position.round(), animation_tick % 2, direction)
+
+# Small original pixel figures for the market's temporary narrative roles.
+func _person(anchor: Vector2, shirt: Color, skin: Color) -> void:
+	var x := int(anchor.x)
+	var y := int(anchor.y)
+	_box(x - 4, y - 23, 8, 3, INK)
+	_box(x - 5, y - 20, 10, 8, INK)
+	_box(x - 3, y - 19, 7, 6, skin)
+	_box(x + 2, y - 17, 1, 1, INK)
+	_box(x - 5, y - 12, 10, 8, shirt)
+	_box(x - 6, y - 11, 2, 6, skin)
+	_box(x + 4, y - 11, 2, 6, skin)
+	_box(x - 4, y - 4, 3, 4, INK)
+	_box(x + 1, y - 4, 3, 4, INK)
 
 func _sprite(texture: Texture2D, anchor: Vector2, frame: int, direction: int) -> void:
 	draw_texture_rect_region(texture, Rect2(anchor - Vector2(8, 24), Vector2(16, 24)),

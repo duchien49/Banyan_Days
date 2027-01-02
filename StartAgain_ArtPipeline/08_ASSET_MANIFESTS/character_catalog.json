@@ -1,0 +1,1851 @@
+{
+  "version": "1.0",
+  "approval_policy": "Explicit approval required before export",
+  "characters": [
+    {
+      "character_id": "npc_binh",
+      "display_name": "Bình",
+      "identity_lock": {
+        "required": true,
+        "reference": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+        "fields": [
+          "face",
+          "hair",
+          "eyes",
+          "proportions",
+          "outfit",
+          "palette"
+        ],
+        "approval": "REVIEW"
+      },
+      "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+      "source_sha256": "83D2ABD85B1C31548C41B363B587A607E56B74BF4B3B0F55E828E7C6810455C8",
+      "source_manifest": "StartAgain_Assets/01_Character_Portraits/Binh/asset_manifest.json",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Binh/binh_vfx_reference_v01.png"
+      ],
+      "approved_outfits": [],
+      "version_history": [
+        "Source extraction v01"
+      ],
+      "assets": [
+        {
+          "asset_id": "BINH-PORTRAIT-OFFICIAL-01",
+          "type": "bust-up dialogue portrait",
+          "path": "StartAgain_Assets/01_Character_Portraits/Binh/character_binh_bustup_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-01",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_01_solemn_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-02",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_02_serious_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-03",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_03_speaking_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-04",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_04_smiling_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-05",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_05_concerned_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-06",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_06_surprised_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-07",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_07_worried_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-EXPRESSION-08",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expression_08_tired_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-SPRITE-FRONT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_front_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-SPRITE-RIGHT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_right_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-SPRITE-BACK",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-SPRITE-LEFT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_standing_left_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-POSE-01",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_pose_01_carrying_parcel_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-POSE-02",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_pose_02_checking_receipt_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-POSE-03",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_pose_03_delivery_bag_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-PROP-01",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_cardboard_parcel_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-PROP-02",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_receipt_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-PROP-03",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_smartphone_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-PROP-04",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_delivery_backpack_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-PROP-05",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_motorcycle_helmet_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-PROP-06",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_scooter_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-VFX-01",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_dialogue_bubble_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-VFX-02",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_question_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-VFX-03",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_exclamation_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-VFX-04",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_sparkles_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-VFX-05",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_location_pin_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-REF-TURNAROUND",
+          "type": "turnaround reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_turnaround_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-REF-EXPRESSIONS",
+          "type": "expressions reference panel",
+          "path": "StartAgain_Assets/02_Character_Expressions/Binh/character_binh_expressions_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-REF-PALETTE",
+          "type": "color palette reference panel",
+          "path": "StartAgain_Assets/07_Processed_Assets/Binh/reference_binh_color_palette_source_panel.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-REF-ANIMATION",
+          "type": "animation examples reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_animation_rows_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-REF-POSES",
+          "type": "additional poses reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Binh/character_binh_additional_poses_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-REF-PROPS",
+          "type": "props reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/prop_binh_items_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "BINH-REF-VFX",
+          "type": "VFX reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Binh/vfx_binh_effects_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Binh/binh_official_delivery_board_2026-12-08.png",
+          "status": "REVIEW"
+        }
+      ]
+    },
+    {
+      "character_id": "npc_customer_regular",
+      "display_name": "Khách quen",
+      "identity_lock": {
+        "required": true,
+        "reference": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+        "fields": [
+          "face",
+          "hair",
+          "eyes",
+          "proportions",
+          "outfit",
+          "palette"
+        ],
+        "approval": "REVIEW"
+      },
+      "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+      "source_sha256": "E2FE7F2F8473A9EA62C6F0CA0880F06A3003BB8BF70956E638892D8D2903205B",
+      "source_manifest": "StartAgain_Assets/01_Character_Portraits/Customer_Regular/asset_manifest.json",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Customer_Regular/customer_regular_vfx_reference_v01.png"
+      ],
+      "approved_outfits": [],
+      "version_history": [
+        "Source extraction v01"
+      ],
+      "assets": [
+        {
+          "asset_id": "CUSTOMER-REGULAR-PORTRAIT-01",
+          "type": "bust-up dialogue portrait",
+          "path": "StartAgain_Assets/01_Character_Portraits/Customer_Regular/character_customer_regular_bustup_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-01",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_01_neutral_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-02",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_02_gentle_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-03",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_03_laughing_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-04",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_04_alerted_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-05",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_05_calm_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-06",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_06_thoughtful_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-07",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_07_laughing_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-EXPRESSION-08",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expression_08_worried_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-SPRITE-FRONT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_front_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-SPRITE-RIGHT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_right_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-SPRITE-BACK",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-SPRITE-LEFT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_standing_left_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-POSE-01",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_pose_01_holding_drink_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-POSE-02",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_pose_02_checking_phone_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-POSE-03",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_pose_03_folded_arms_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-PROP-01",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_tote_bag_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-PROP-02",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_phone_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-PROP-03",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_wallet_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-PROP-04",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_takeaway_drink_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-VFX-01",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_dialogue_bubble_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-VFX-02",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_question_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-VFX-03",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_exclamation_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-VFX-04",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_sparkles_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-VFX-05",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_heart_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-REF-TURNAROUND",
+          "type": "turnaround reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_turnaround_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-REF-EXPRESSIONS",
+          "type": "expressions reference panel",
+          "path": "StartAgain_Assets/02_Character_Expressions/Customer_Regular/character_customer_regular_expressions_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-REF-PALETTE",
+          "type": "color palette reference panel",
+          "path": "StartAgain_Assets/07_Processed_Assets/Customer_Regular/reference_customer_regular_color_palette_source_panel.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-REF-ANIMATION",
+          "type": "animation examples reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_animation_rows_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-REF-POSES",
+          "type": "additional poses reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Customer_Regular/character_customer_regular_additional_poses_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-REF-PROPS",
+          "type": "props reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/prop_customer_regular_items_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "CUSTOMER-REGULAR-REF-VFX",
+          "type": "VFX reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Customer_Regular/vfx_customer_regular_effects_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Customer_Regular/customer_regular_official_mvp_gameplay_archetype_board_2026-12-09.png",
+          "status": "REVIEW"
+        }
+      ]
+    },
+    {
+      "character_id": "npc_hanh",
+      "display_name": "Cô Hạnh",
+      "identity_lock": {
+        "required": true,
+        "reference": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+        "fields": [
+          "face",
+          "hair",
+          "eyes",
+          "proportions",
+          "outfit",
+          "palette"
+        ],
+        "approval": "REVIEW"
+      },
+      "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+      "source_sha256": "E9AF59504C1E4F3E5D18541375CA147728DDCC018B31E5289B645EA025189CBA",
+      "source_manifest": "StartAgain_Assets/01_Character_Portraits/Hanh/asset_manifest.json",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Hanh/hanh_vfx_reference_v01.png"
+      ],
+      "approved_outfits": [],
+      "version_history": [
+        "Source extraction v01"
+      ],
+      "assets": [
+        {
+          "asset_id": "HANH-PORTRAIT-OFFICIAL-01",
+          "type": "bust-up dialogue portrait",
+          "path": "StartAgain_Assets/01_Character_Portraits/Hanh/character_hanh_bustup_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-01",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_01_serious_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-02",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_02_gentle_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-03",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_03_laughing_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-04",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_04_speaking_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-05",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_05_worried_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-06",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_06_startled_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-07",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_07_tired_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-EXPRESSION-08",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expression_08_thoughtful_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-SPRITE-FRONT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_front_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-SPRITE-RIGHT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_right_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-SPRITE-BACK",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-SPRITE-LEFT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_standing_left_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-POSE-01",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_pose_01_carrying_produce_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-POSE-02",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_pose_02_checking_clipboard_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-POSE-03",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_pose_03_folded_arms_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-PROP-01",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_produce_basket_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-PROP-02",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_clipboard_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-PROP-03",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_tote_bag_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-PROP-04",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_paper_stack_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-PROP-05",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_conical_hat_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-PROP-06",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_leafy_greens_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-PROP-07",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_produce_crate_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-VFX-01",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_dialogue_bubble_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-VFX-02",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_question_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-VFX-03",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_exclamation_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-VFX-04",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_sparkles_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-VFX-05",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_location_pin_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-REF-TURNAROUND",
+          "type": "turnaround reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_turnaround_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-REF-EXPRESSIONS",
+          "type": "expressions reference panel",
+          "path": "StartAgain_Assets/02_Character_Expressions/Hanh/character_hanh_expressions_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-REF-PALETTE",
+          "type": "color palette reference panel",
+          "path": "StartAgain_Assets/07_Processed_Assets/Hanh/reference_hanh_color_palette_source_panel.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-REF-ANIMATION",
+          "type": "animation examples reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_animation_rows_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-REF-POSES",
+          "type": "additional poses reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Hanh/character_hanh_additional_poses_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-REF-PROPS",
+          "type": "props reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/prop_hanh_items_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "HANH-REF-VFX",
+          "type": "VFX reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Hanh/vfx_hanh_effects_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Hanh/hanh_official_market_coordinator_board_2026-12-08.png",
+          "status": "REVIEW"
+        }
+      ]
+    },
+    {
+      "character_id": "npc_lam",
+      "display_name": "Lâm",
+      "identity_lock": {
+        "required": true,
+        "reference": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+        "fields": [
+          "face",
+          "hair",
+          "eyes",
+          "proportions",
+          "outfit",
+          "palette"
+        ],
+        "approval": "REVIEW"
+      },
+      "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+      "source_sha256": "287ADB78ABB5FA906300CE59F18DCAF6B1BEFAD5FD04F8CAA1EB8965F3FA7599",
+      "source_manifest": "StartAgain_Assets/01_Character_Portraits/Lam/asset_manifest.json",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Lam/lam_vfx_reference_v01.png"
+      ],
+      "approved_outfits": [],
+      "version_history": [
+        "Source extraction v01"
+      ],
+      "assets": [
+        {
+          "asset_id": "LAM-PORTRAIT-OFFICIAL-01",
+          "type": "bust-up dialogue portrait",
+          "path": "StartAgain_Assets/01_Character_Portraits/Lam/character_lam_bustup_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-01",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_01_neutral_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-02",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_02_serious_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-03",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_03_speaking_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-04",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_04_laughing_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-05",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_05_concerned_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-06",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_06_thoughtful_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-07",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_07_worried_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-EXPRESSION-08",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expression_08_startled_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-SPRITE-FRONT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_front_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-SPRITE-RIGHT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_right_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-SPRITE-BACK",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-SPRITE-LEFT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_standing_left_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-POSE-01",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_pose_01_reviewing_document_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-POSE-02",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_pose_02_thinking_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-POSE-03",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_pose_03_explaining_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-PROP-01",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_phone_01_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-PROP-02",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_clipboard_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-PROP-03",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_marked_document_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-PROP-04",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_pen_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-PROP-05",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_phone_02_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-VFX-01",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_dialogue_bubble_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-VFX-02",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_question_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-VFX-03",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_exclamation_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-VFX-04",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_sparkles_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-VFX-05",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_location_pin_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-REF-TURNAROUND",
+          "type": "turnaround reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_turnaround_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-REF-EXPRESSIONS",
+          "type": "expressions reference panel",
+          "path": "StartAgain_Assets/02_Character_Expressions/Lam/character_lam_expressions_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-REF-PALETTE",
+          "type": "color palette reference panel",
+          "path": "StartAgain_Assets/07_Processed_Assets/Lam/reference_lam_color_palette_source_panel.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-REF-ANIMATION",
+          "type": "animation examples reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_animation_rows_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-REF-POSES",
+          "type": "additional poses reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Lam/character_lam_additional_poses_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-REF-PROPS",
+          "type": "props reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/prop_lam_items_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "LAM-REF-VFX",
+          "type": "VFX reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Lam/vfx_lam_effects_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Lam/lam_official_npc005_operations_partner_board_2026-12-09.png",
+          "status": "REVIEW"
+        }
+      ]
+    },
+    {
+      "character_id": "player_minh",
+      "display_name": "Minh",
+      "identity_lock": {
+        "required": true,
+        "reference": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+        "fields": [
+          "face",
+          "hair",
+          "eyes",
+          "proportions",
+          "outfit",
+          "palette"
+        ],
+        "approval": "REVIEW"
+      },
+      "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+      "source_sha256": "AC1C8F604A04810CE9B754839775E3AF3F5B093F77DCB8CA2161DBF0F93EF978",
+      "source_manifest": "StartAgain_Assets/01_Character_Portraits/Minh/asset_manifest.json",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_props_items_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Minh/minh_vfx_reference_v01.png"
+      ],
+      "approved_outfits": [],
+      "version_history": [
+        "Source extraction v01"
+      ],
+      "assets": [
+        {
+          "asset_id": "MINH-PORTRAIT-OFFICIAL-01",
+          "type": "bust-up dialogue portrait",
+          "path": "StartAgain_Assets/01_Character_Portraits/Minh/character_minh_bustup_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-01",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_01_neutral_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-02",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_02_smile_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-03",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_03_surprised_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-04",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_04_annoyed_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-05",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_05_quiet_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-06",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_06_embarrassed_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-07",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_07_questioning_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-EXPRESSION-OFFICIAL-08",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Minh/character_minh_expression_08_shocked_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-REF-TURNAROUND-01",
+          "type": "turnaround reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_turnaround_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-REF-ANIMATION-01",
+          "type": "animation examples reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_animation_rows_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-REF-POSES-01",
+          "type": "additional poses reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_additional_poses_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-REF-PALETTE-01",
+          "type": "color palette reference panel",
+          "path": "StartAgain_Assets/07_Processed_Assets/Minh/reference_minh_color_palette_source_panel.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-REF-PROPS-01",
+          "type": "props and items reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Minh/prop_minh_items_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-REF-VFX-01",
+          "type": "visual effects reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Minh/vfx_minh_effects_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-SPRITE-TURNAROUND-FRONT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_front_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-SPRITE-TURNAROUND-RIGHT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_right_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-SPRITE-TURNAROUND-BACK",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-SPRITE-TURNAROUND-LEFT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_standing_left_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-POSE-OFFICIAL-01",
+          "type": "additional standing pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_01_arms_crossed_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-POSE-OFFICIAL-02",
+          "type": "additional standing pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_02_wave_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-POSE-OFFICIAL-03",
+          "type": "additional standing pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_03_hands_in_pockets_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-POSE-OFFICIAL-04",
+          "type": "additional standing pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_04_hands_together_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-POSE-OFFICIAL-05",
+          "type": "additional standing pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_05_looking_down_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "MINH-POSE-OFFICIAL-06",
+          "type": "additional standing pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Minh/character_minh_pose_06_backpack_view_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Minh/minh_official_sprite_board_2026-12-08.png",
+          "status": "REVIEW"
+        }
+      ]
+    },
+    {
+      "character_id": "npc_thu",
+      "display_name": "Thu",
+      "identity_lock": {
+        "required": true,
+        "reference": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+        "fields": [
+          "face",
+          "hair",
+          "eyes",
+          "proportions",
+          "outfit",
+          "palette"
+        ],
+        "approval": "REVIEW"
+      },
+      "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+      "source_sha256": "A8E9A6700506969C64F4CD29787737C0D65CFD212C70E892C3FA5CB618AEB30F",
+      "source_manifest": "StartAgain_Assets/01_Character_Portraits/Thu/asset_manifest.json",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Thu/thu_vfx_reference_v01.png"
+      ],
+      "approved_outfits": [],
+      "version_history": [
+        "Source extraction v01"
+      ],
+      "assets": [
+        {
+          "asset_id": "THU-PORTRAIT-OFFICIAL-01",
+          "type": "bust-up dialogue portrait",
+          "path": "StartAgain_Assets/01_Character_Portraits/Thu/character_thu_bustup_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-EXPRESSION-01",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_01_neutral_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-EXPRESSION-02",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_02_gentle_smile_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-EXPRESSION-03",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_03_stern_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-EXPRESSION-04",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_04_concerned_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-EXPRESSION-05",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_05_serious_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-EXPRESSION-06",
+          "type": "bust-up expression crop",
+          "path": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expression_06_thoughtful_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-SPRITE-FRONT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_front_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-SPRITE-RIGHT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_right_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-SPRITE-BACK",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-SPRITE-LEFT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_standing_left_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-POSE-01",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_pose_01_carrying_produce_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-POSE-02",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_pose_02_checking_paper_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-POSE-03",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_pose_03_folded_arms_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-PROP-01",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_produce_crate_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-PROP-02",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_receipt_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-PROP-03",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_ledger_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-PROP-04",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_tote_bag_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-PROP-05",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_leafy_greens_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-PROP-06",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_tomatoes_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-PROP-07",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_cucumbers_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-VFX-01",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_dialogue_bubble_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-VFX-02",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_checkmark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-VFX-03",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_question_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-VFX-04",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_sparkles_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-REF-TURNAROUND",
+          "type": "turnaround reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_turnaround_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-REF-EXPRESSIONS",
+          "type": "expressions reference panel",
+          "path": "StartAgain_Assets/02_Character_Expressions/Thu/character_thu_expressions_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-REF-PALETTE",
+          "type": "color palette reference panel",
+          "path": "StartAgain_Assets/07_Processed_Assets/Thu/reference_thu_color_palette_source_panel.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-REF-ANIMATION",
+          "type": "animation examples reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_animation_rows_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-REF-POSES",
+          "type": "additional poses reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Thu/character_thu_additional_poses_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-REF-PROPS",
+          "type": "props reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/prop_thu_items_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "THU-REF-VFX",
+          "type": "VFX reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Thu/vfx_thu_effects_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Thu/thu_official_character_board_2026-12-08.png",
+          "status": "REVIEW"
+        }
+      ]
+    },
+    {
+      "character_id": "npc_walk_in_customer",
+      "display_name": "Khách Vãng Lai",
+      "identity_lock": {
+        "required": true,
+        "reference": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+        "fields": [
+          "face",
+          "hair",
+          "eyes",
+          "proportions",
+          "outfit",
+          "palette"
+        ],
+        "approval": "REVIEW"
+      },
+      "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+      "source_sha256": "7FF0C819215320CF87CCDB97914431BA8472111076C064803534B8BF29187544",
+      "source_manifest": "StartAgain_Assets/01_Character_Portraits/Walk_In_Customer/asset_manifest.json",
+      "contact_sheets": [
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_dialogue_portraits_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_turnaround_cutouts_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_additional_poses_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_props_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_official_vfx_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_turnaround_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_expressions_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_palette_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_animation_reference_rows_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_additional_poses_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_props_reference_v01.png",
+        "StartAgain_Assets/08_Contact_Sheets/Walk_In_Customer/walk_in_customer_vfx_reference_v01.png"
+      ],
+      "approved_outfits": [],
+      "version_history": [
+        "Source extraction v01"
+      ],
+      "assets": [
+        {
+          "asset_id": "WALK-IN-CUSTOMER-PORTRAIT-01",
+          "type": "bust-up dialogue portrait",
+          "path": "StartAgain_Assets/01_Character_Portraits/Walk_In_Customer/character_walk_in_customer_bustup_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-01",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_01_smiling_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-02",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_02_neutral_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-03",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_03_laughing_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-04",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_04_surprised_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-05",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_05_calm_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-06",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_06_thoughtful_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-07",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_07_questioning_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-EXPRESSION-08",
+          "type": "bust-up expression portrait",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expression_08_worried_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-SPRITE-FRONT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_front_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-SPRITE-RIGHT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_right_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-SPRITE-BACK",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_back_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-SPRITE-LEFT",
+          "type": "standing turnaround cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_standing_left_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-POSE-01",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_pose_01_holding_drink_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-POSE-02",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_pose_02_checking_phone_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-POSE-03",
+          "type": "additional pose cutout",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_pose_03_folded_arms_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-PROP-01",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_leaf_tote_bag_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-PROP-02",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_phone_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-PROP-03",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_takeaway_drink_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-PROP-04",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_pink_tote_bag_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-PROP-05",
+          "type": "prop cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_wallet_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-VFX-01",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_dialogue_bubble_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-VFX-02",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_question_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-VFX-03",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_exclamation_mark_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-VFX-04",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_sparkles_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-VFX-05",
+          "type": "VFX icon cutout",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_heart_official_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-REF-TURNAROUND",
+          "type": "turnaround reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_turnaround_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-REF-EXPRESSIONS",
+          "type": "expressions reference panel",
+          "path": "StartAgain_Assets/02_Character_Expressions/Walk_In_Customer/character_walk_in_customer_expressions_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-REF-PALETTE",
+          "type": "color palette reference panel",
+          "path": "StartAgain_Assets/07_Processed_Assets/Walk_In_Customer/reference_walk_in_customer_color_palette_source_panel.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-REF-ANIMATION",
+          "type": "animation examples reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_animation_rows_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-REF-POSES",
+          "type": "additional poses reference panel",
+          "path": "StartAgain_Assets/03_Character_Sprites/Walk_In_Customer/character_walk_in_customer_additional_poses_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-REF-PROPS",
+          "type": "props reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/prop_walk_in_customer_items_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        },
+        {
+          "asset_id": "WALK-IN-CUSTOMER-REF-VFX",
+          "type": "VFX reference panel",
+          "path": "StartAgain_Assets/05_Scene_Elements/Walk_In_Customer/vfx_walk_in_customer_effects_reference_v01.png",
+          "source": "StartAgain_Assets/00_Source_References/Walk_In_Customer/walk_in_customer_official_npc006_board_2026-12-09.png",
+          "status": "REVIEW"
+        }
+      ]
+    }
+  ]
+}

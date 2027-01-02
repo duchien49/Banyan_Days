@@ -1,0 +1,117 @@
+[
+  {
+    "character_id": "player_minh",
+    "source": "assets/characters/spritesheets/sa_chr_minh_idle_mvp.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/pixel_sprite_review_v02/sa_chr_minh_idle_palette_review_v02.png",
+    "width": 32,
+    "height": 96,
+    "frame_width": 16,
+    "frame_height": 24,
+    "columns": 2,
+    "rows": 4,
+    "row_order": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "changed_pixels": 680,
+    "source_color": "477C78",
+    "review_color": "EADEDA",
+    "source_sha256": "405a8839ab0800ae9717e49b0b1091dfb58000275de59d2216181db33d18f83d",
+    "output_sha256": "876ffffba08fb0683642fe7c0931761b10d482f0a0f6528f827fb13118c3ad2d",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "player_minh",
+    "source": "assets/characters/spritesheets/sa_chr_minh_walk_mvp.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/pixel_sprite_review_v02/sa_chr_minh_walk_palette_review_v02.png",
+    "width": 64,
+    "height": 96,
+    "frame_width": 16,
+    "frame_height": 24,
+    "columns": 4,
+    "rows": 4,
+    "row_order": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "changed_pixels": 1360,
+    "source_color": "477C78",
+    "review_color": "EADEDA",
+    "source_sha256": "9790aad8fae603ea0bbae5d98d32d785d894d70bce45639895c2c86b42d89e0b",
+    "output_sha256": "28436038c65338ce98d33bd146450a0aa098200494f76dca394045a34ca53bb8",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "player_minh",
+    "source": "assets/characters/spritesheets/sa_chr_minh_interact_mvp.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/pixel_sprite_review_v02/sa_chr_minh_interact_palette_review_v02.png",
+    "width": 32,
+    "height": 96,
+    "frame_width": 16,
+    "frame_height": 24,
+    "columns": 2,
+    "rows": 4,
+    "row_order": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "changed_pixels": 672,
+    "source_color": "477C78",
+    "review_color": "EADEDA",
+    "source_sha256": "f93079b06fa38721498907fe4d800ac9b69003f28c81cc7eb1fa9f7422507c91",
+    "output_sha256": "349a69c191fb8fa2ad8b71b4904f373ca4a2ee344f0a286a67b526da501c5184",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "npc_thu",
+    "source": "assets/characters/spritesheets/sa_chr_thu_idle_mvp.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/pixel_sprite_review_v02/sa_chr_thu_idle_palette_review_v02.png",
+    "width": 32,
+    "height": 96,
+    "frame_width": 16,
+    "frame_height": 24,
+    "columns": 2,
+    "rows": 4,
+    "row_order": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "changed_pixels": 650,
+    "source_color": "B85C45",
+    "review_color": "788264",
+    "source_sha256": "8e817132376c8165e8b56586ef9ce3544ee2ffc875c03a0452f37b31a8be772a",
+    "output_sha256": "15dd2696b74c7c7d94b1993527901b33233b1d925cecba25935a799bcc9ea154",
+    "status": "REVIEW"
+  },
+  {
+    "character_id": "npc_thu",
+    "source": "assets/characters/spritesheets/sa_chr_thu_talk_mvp.png",
+    "output": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/pixel_sprite_review_v02/sa_chr_thu_talk_palette_review_v02.png",
+    "width": 32,
+    "height": 96,
+    "frame_width": 16,
+    "frame_height": 24,
+    "columns": 2,
+    "rows": 4,
+    "row_order": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "changed_pixels": 642,
+    "source_color": "B85C45",
+    "review_color": "788264",
+    "source_sha256": "74b3fee8546c8a4e992423abdfc00977e9d97c21e002c3454280f17f318b9800",
+    "output_sha256": "440092a5ef9f596123805eb7960aa6f7a3de42b7491abd7dc00866b82d52b3cb",
+    "status": "REVIEW"
+  }
+]

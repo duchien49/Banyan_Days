@@ -2,7 +2,7 @@
 
 ## 1. Cách dùng
 
-Tài liệu thiết kế nội dung cho [Campaign Story Bible](CAMPAIGN%20STORY%20BIBLE.md). Cảnh thoại tương ứng nằm trong [Dialogue Script](DIALOGUE%20SCRIPT%20-%20CAMPAIGN.md). Các ID dưới đây là đề xuất dữ liệu cho phần mở rộng. Chúng chưa tồn tại trong build MVP. Giữ ID cũ khi đổi tên hiển thị.
+Tài liệu thiết kế nội dung cho [Campaign Story Bible](CAMPAIGN%20STORY%20BIBLE.md). Cảnh thoại tương ứng nằm trong [Dialogue Script](DIALOGUE%20SCRIPT%20-%20CAMPAIGN.md). Các ID dưới đây là định danh thiết kế. Q_P00 đến Q_C14 được gộp vào luồng MVP, Q_C21 đã có cảnh đối chiếu với Thu. Q_C22 có tương tác với Hạnh và hai hộ. Q_C23 có hai nhánh lựa chọn và điểm hẹn với Bình. Q_C31 có hội thoại xin phép Bình. Q_C32 có đối chiếu với Thu và Bình. Q_C33, Q_C41, Q_C42 và Q_C43 đã có luồng Godot. Q_C51–Q_C53 đã có luồng Godot. Q_C61–Q_C63 có luồng Godot. Q_C71–Q_C73 và Q_E00 đã có luồng truyện Godot. Quest phụ vẫn ở dạng thiết kế. Giữ ID cũ khi đổi tên hiển thị.
 
 ### Quy tắc tiến trình
 
@@ -55,91 +55,107 @@ Mỗi dòng nêu điểm mở, các bước chơi và điều kiện hoàn thàn
 - Sau Q_C21. Cô Hạnh giới thiệu hai hộ tự nguyện và một hộ từ chối.
 - So sánh mốc đã được phép. Hộ thứ nhất có chuyến dời lịch, hộ thứ hai có chuyến đúng giờ làm đối chứng. Ghi cả hai.
 - Hoàn thành khi sổ có nguồn Thu và ít nhất một nguồn độc lập hợp lệ. Hộ từ chối không được ghi thông tin. Thoại d_c22.
+- Trong Godot, Hạnh giới thiệu hai điểm gặp sau khi người chơi xác nhận. Mỗi hộ chỉ ghi giờ dự kiến và giờ nhận khi người chơi xác nhận phạm vi riêng tư. Hộ từ chối không có bản ghi.
+- Tiến trình được lưu sau từng nguồn. Hai mốc minh họa của mỗi hộ nằm trong content.gd. Gặp Hạnh sau khi đủ hai nguồn để xem bảng đối chiếu. Q_C23 được đánh dấu có thể bắt đầu.
 
 ### Q_C23 — Câu hỏi đầu tiên
 - Sau Q_C22. Chọn hỏi quy trình xếp lịch trước hoặc kiểm tra lại mốc giờ trước.
 - Nhánh quy trình mở cuộc hẹn Bình sớm. Nhánh mốc giờ mở một cuộc rà soát ngắn với Thu. Cả hai dẫn tới cuộc hẹn Bình.
 - Hoàn thành khi người chơi xác nhận giả thuyết còn cần kiểm tra. Thoại d_c23.
+- Godot lưu nhánh trong first_question.route. Nhánh timestamps cần xác nhận lại nhãn mốc với Thu trước khi chốt hẹn. Nhánh process có phần giải thích của Hạnh và chốt hẹn trực tiếp.
+- Cả hai nhánh mở điểm gặp Bình. Cuộc trao đổi Q_C31 chưa triển khai.
 
 ### Q_C31 — Sổ của tài xế
 - Sau Q_C23. Gặp Bình tại điểm giao nhận sau ca. Hỏi anh đã trực tiếp đổi thứ tự điểm dừng trong chuyến nào.
 - Chọn phạm vi trao đổi về chuyến của Bình. Anh có thể xin thêm thời gian. Hẹn lại luôn khả dụng.
 - Hoàn thành khi Bình cho phép dùng phần mô tả quy trình của mình. Thoại d_c31.
+- Trong Godot, xác nhận ghi riêng phần quy trình lưu binh_scope = private và mở Q_C32. Hỏi rộng hoặc hẹn lại không ghi lời kể. Việc dùng với nhóm cần xác nhận ở Q_C33.
 
 ### Q_C32 — Hai chiếc đồng hồ
 - Sau Q_C31. Đặt mốc hoàn tất phiếu cạnh thời điểm người nhận xác nhận. Thu và Bình phát hiện một mốc đang được gọi bằng hai tên khác nhau.
 - Chọn đối chiếu với Thu hoặc Bình trước. Người còn lại vẫn được hỏi. Dòng chưa rõ giữ nhãn chưa xác minh.
 - Hoàn thành khi sửa nhãn mốc và ghi giới hạn của nguồn. Thoại d_c32.
+- Godot lưu thứ tự xác nhận trong clock_review. Có thể hỏi Thu hoặc Bình trước, hẹn lại và tải tiếp sau mốc đầu. Giờ bắt đầu kiểm hàng vẫn chưa rõ.
 
 ### Q_C33 — Phạm vi lời kể
 - Sau Q_C32. Bình đọc bản tóm tắt lời kể. Anh bỏ chi tiết lịch cá nhân và thông tin khách khác.
 - Xác nhận bản tóm tắt được phép dùng trong nhóm trao đổi. Nếu chưa đồng ý, dùng bản rút gọn hoặc hẹn lại.
 - Hoàn thành khi có lời giải thích quy trình trong phạm vi cho phép. Thoại d_c33.
+- Godot lưu từng bước bỏ chi tiết riêng, sửa câu và duyệt cho nhóm trong summary_review. Không lưu lịch cá nhân.
 
 ### Q_C41 — Người ở đầu dây
 - Sau Q_C33. Minh liên hệ Lâm bằng kênh liên lạc cũ để đề nghị trao đổi về quy tắc vận hành.
 - Chọn mở đầu bằng một câu hỏi cụ thể hoặc nói rõ mình từng góp phần thiết kế. Câu trả lời và thời lượng cuộc trao đổi khác nhau.
 - Hoàn thành khi Lâm đồng ý một buổi trao đổi về tiêu chí tổng hợp. Thoại d_c41.
+- Godot cho gọi tại quầy và lưu cách mở lời trong lam_opening.
 
 ### Q_C42 — Thước đo chung
 - Sau Q_C41. Nghe Lâm giải thích lợi ích ghép lô lớn. Xem ví dụ giả định về thứ tự ưu tiên và lịch sử đúng giờ.
 - Chọn theo dõi một chuyến nhỏ qua hai lần xếp hoặc so sánh chi phí của hai cách ghép. Cả hai đều cho thấy một góc nhìn.
 - Hoàn thành khi phân biệt lợi ích toàn tuyến và ảnh hưởng lên nhóm đơn đã kiểm tra. Thoại d_c42.
+- Hai ví dụ được lưu trong lam_example.
 
 ### Q_C43 — Đường về của một lời phản ánh
 - Sau Q_C42. Hỏi ai nhận đề nghị xem lại lịch. Lâm xác nhận quy trình hiện chưa có đầu mối rõ cho hộ nhỏ.
 - Minh nhận ra tiêu chí có nguồn từ công cụ cũ. Chọn hỏi về phạm vi áp dụng hoặc nói về quyết định mình từng ký.
 - Hoàn thành khi ghi câu hỏi về trách nhiệm và mở hồi ức. Thoại d_c43.
+- Godot lưu lựa chọn trong responsibility_question và mở điểm tiếp nối Q_C51.
 
 ### Q_C51 — Chữ ký cũ
 - Sau Q_C43. Trong hồi ức, xem bản tổng hợp và lời cảnh báo của đồng nghiệp. Minh nhớ mình đã chọn chờ kỳ sau.
 - Người chơi đọc cả chỉ số chung và ghi chú về nhóm nhỏ. Không được thay đổi quá khứ.
 - Hoàn thành khi Minh viết lại điều mình biết lúc đó và việc mình chưa làm. Thoại d_c51.
+- Godot xác nhận hồi ức cố định. Người chơi có thể hẹn lại.
 
 ### Q_C52 — Nói phần của mình
 - Sau Q_C51. Minh chọn nói trực tiếp với nhóm hoặc gửi bản tường trình riêng để mọi người đọc trước.
 - Nói trực tiếp mở lượt hỏi đáp sớm. Bản viết cho Thu thời gian sửa cách diễn đạt. Cả hai cần ghi rõ trách nhiệm của Minh.
 - Hoàn thành khi nhóm nhận được phần trình bày và phản hồi. Thoại d_c52.
+- Cách trình bày được lưu trong account_mode sau xác nhận.
 
 ### Q_C53 — Những gì được dùng
 - Sau Q_C52. Rà từng nguồn với chủ thông tin. Gỡ chi tiết chưa được đồng ý, đề nghị bản tóm tắt ẩn danh.
 - Nếu có người rút đồng ý, cập nhật bản làm việc và mở việc hỏi nguồn khác.
 - Hoàn thành khi mọi nguồn dự định trình bày có phạm vi phù hợp. Thoại d_c53.
+- Godot lưu scope_review khi Thu đồng ý, khi bỏ nguồn rút và khi thu hẹp hoặc xin thêm quyền. Bản ghi riêng của nguồn đã rút không xuất hiện trong bản họp.
 
 ### Q_C61 — Bảng đối chiếu
 - Sau Q_C53. Tạo bảng ngày giao, khung dự kiến, giờ nhận, nguồn và mức xác minh.
 - Chọn trình bày theo ngày hoặc theo nhóm chuyến. Mỗi cách mở một đoạn giải thích khác nhau.
 - Hoàn thành khi có ít nhất hai nguồn độc lập được phép dùng và một dòng đối chứng hoặc ghi rõ thiếu đối chứng. Thoại d_c61.
+- Godot lưu cách xếp theo ngày hoặc nhóm chuyến trong table_order. Bảng ghi giới hạn của từng nguồn.
 
 ### Q_C62 — Điều chưa biết
 - Sau Q_C61. Mời Thu và Bình kiểm tra phần của mình. Cô Hạnh rà phạm vi đồng ý của các hộ.
 - Đánh dấu điều chưa rõ. Nếu nguồn rút lại, thu hẹp kết luận và quay về Q_C53 để cập nhật. Không xóa lịch sử việc đã xác minh hợp lệ.
 - Hoàn thành khi kết luận chỉ nói về nhóm chuyến đã kiểm tra. Thoại d_c62.
+- Nếu hộ đã cho phép bổ sung rút quyền, Godot giữ lịch sử xác minh và mở bước rà lại Q_C53. Bản họp sau đó thu hẹp về Thu và Bình.
 
 ### Q_C63 — Bản tổng hợp
 - Sau Q_C62. Chọn bản ngắn cho buổi họp hoặc bản có phụ lục được phép để đọc riêng.
 - Lâm nhận bản tổng hợp đã đồng ý và nhận lời dự đối thoại. Nếu chưa đủ nguồn, nhóm hẹn lại.
 - Hoàn thành khi có bản trình bày và danh sách người muốn tham dự. Thoại d_c63.
+- Người chơi xác nhận bản ngắn hoặc phụ lục trong phạm vi nhóm. Godot lưu meeting_packet và mở điểm tiếp nối Q_C71.
 
 ### Q_C71 — Buổi đối thoại ở chợ
 - Sau Q_C63. Cô Hạnh điều phối. Minh nói phần trách nhiệm của mình, Thu nêu tác động, Bình nói giới hạn lịch xe, Lâm giải thích chi phí.
-- Chọn trả lời Lâm bằng câu hỏi về chi phí hoặc quyền yêu cầu xem lại. Phần thảo luận sau thay đổi theo câu hỏi.
+- Chọn trả lời Lâm bằng câu hỏi về chi phí hoặc quyền yêu cầu xem lại. Phần thảo luận sau thay đổi theo câu hỏi. Godot lưu câu hỏi trong forum_question sau khi nhóm xác nhận.
 - Hoàn thành khi nhóm thống nhất thử phương án có giới hạn. Thoại d_c71.
 
 ### Q_C72 — Một tuyến thử
 - Sau Q_C71. Các hộ tự chọn tham gia. Phân công người báo lịch, người xác nhận giờ nhận và đầu mối phản ánh.
-- Chọn giữ lịch quầy để thử nhóm nhỏ, dành thêm thời gian phối hợp, hoặc kiểm tra kỹ trước khi mở rộng. Ghi pilot_focus.
+- Chọn giữ lịch quầy để thử nhóm nhỏ, dành thêm thời gian phối hợp, hoặc kiểm tra kỹ trước khi mở rộng. Ghi pilot_focus. Godot trình bày vai trò và mốc xem lại trước khi xác nhận người tham gia.
 - Hoàn thành khi người tham gia đồng ý, trách nhiệm rõ và có mốc xem lại. Không dùng doanh thu để mua sự đồng thuận. Thoại d_c72.
 
 ### Q_C73 — Chuyến hàng chưa đúng hẹn
 - Sau Q_C72. Theo dõi một số chuyến thử. Một chuyến vẫn trễ, người nhận được báo và có cách ghi nhận.
 - So sánh điều đã cải thiện và chi phí phát sinh. Các hộ quyết định tiếp tục trong phạm vi phù hợp.
-- Hoàn thành khi có tổng kết trung thực gửi cho Lâm theo phạm vi đã đồng ý. Thoại d_c73.
+- Hoàn thành khi có tổng kết trung thực gửi cho Lâm theo phạm vi đã đồng ý. Thoại d_c73. Godot dùng kết quả chuyến thử đã viết trong kịch bản và mở hậu truyện sau khi xác nhận.
 
 ### Q_E00 — Ngày mở cửa
 - Sau Q_C73. Minh mở quầy. Đọc các đoạn hậu truyện theo lựa chọn đã lưu.
 - Kết thúc khi xem lịch giao và đầu mối phản ánh của nhóm. Cho phép tiếp tục kinh doanh và các quest phụ đã mở.
-- Kết thúc chính giữ nguyên. Thoại d_e00.
+- Kết thúc chính giữ nguyên. Thoại d_e00. Godot lưu checkpoint kết thúc và đoạn hậu truyện theo pilot_focus.
 
 ## 3. Quest phụ
 
@@ -256,3 +272,9 @@ Chỉ một pilot_focus được chọn cho mỗi lần thử. Quest phụ có t
 4. Bỏ qua mọi quest phụ. Tuyến chính vẫn có thể hoàn thành.
 5. Thử cả mười quest phụ. Chỉ mở thêm lời thoại và ghi chú tương ứng, không cộng phần thưởng hoặc đồng thuận khi phát lại.
 6. Lưu và tải trước mỗi lựa chọn. Kiểm tra lựa chọn chưa xác nhận không đổi trạng thái. Sau xác nhận, cảnh tiếp theo dùng đúng biến đã lưu.
+
+### Tích hợp nhiệm vụ phụ trong Godot
+
+Bảng việc ở lối vào chợ mở sau ca đầu. Số việc hiển thị tăng theo checkpoint của tuyến chính. Người chơi cũng có thể mở bảng từ sổ nhiệm vụ. Các cảnh phụ dùng lựa chọn đã xác nhận và có thể xem lại. Chúng không chặn tuyến chính.
+
+Q_S01 là lượt trao đổi và xác nhận khẩu vị. Q_S02 kiểm tra tồn kho trước khi báo món và cho phép khách đi tiếp. Q_S03 chỉ đặt lịch cung ứng theo giá hiện tại, chưa chuyển tiền hoặc nhập hàng. Các nhiệm vụ còn lại ghi lựa chọn về cách trình bày, phạm vi lời kể và lịch trực. Bản lưu chỉ giữ mã lựa chọn. Hậu truyện cho phép đọc lại các đoạn tương ứng với việc đã hoàn thành.

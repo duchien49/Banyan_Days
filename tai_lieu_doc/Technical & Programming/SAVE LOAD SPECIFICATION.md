@@ -97,4 +97,12 @@ ConfigFile chỉ chứa lựa chọn được build hỗ trợ, ví dụ master/
 
 ---
 
+## 10. Kinh doanh sau hậu truyện
+
+Trường freeplay là tùy chọn trong save phiên bản 1. Save cũ thiếu trường này được tải với giá trị rỗng. Chỉ mở freeplay khi tuyến chính ở checkpoint ending.
+
+Dữ liệu lưu ngày, pha chuẩn bị hoặc phục vụ hoặc tổng kết, đơn hiện tại, lượng mua trong ngày và tổng lượng đã mua, pha, bán. Số dư và tồn kho được tính từ trạng thái cuối tuyến chính cùng các tổng này. Khi tải, hệ thống kiểm tra đối soát và thứ tự đơn. Tối đa 32 biên nhận gần nhất được giữ để xem trong sổ. Tổng tích lũy giữ các khoản cũ hơn.
+
+Chuyển ngày chỉ sau tổng kết. Tiền và hàng được chuyển tiếp. Thời gian tăng theo lượt pha, không tăng khi đọc menu. Không tự trừ thuế hoặc tiền thuê.
+
 *Hết Save / Load Specification.*

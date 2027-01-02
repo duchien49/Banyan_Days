@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bmuomiex6cwfn"
+
+[deps]
+
+files=["res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.category.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.width.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.height.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.transparent.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.partial.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.opaque.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.pale.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.visible.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.sha256.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.status.translation"]
+
+source_file="res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.csv"
+dest_files=["res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.category.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.width.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.height.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.transparent.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.partial.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.opaque.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.pale.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.visible.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.sha256.translation", "res://StartAgain_ArtPipeline/09_QA_REPORTS/portrait_alpha_audit.status.translation"]
+
+[params]
+
+compress=true
+delimiter=0

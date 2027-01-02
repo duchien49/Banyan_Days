@@ -1,0 +1,72 @@
+[
+  {
+    "character_id": "npc_binh",
+    "source": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_binh_bustup_edge_review_v02.png",
+    "output": "runtime_assets/dialogue/portraits/binh.png",
+    "width": 354,
+    "height": 376,
+    "removed_title_pixels": 2808,
+    "source_sha256": "b20dbdb7a38f415f6433368308dde79a302f2321146aa7aa10aaaa28e3e7f1c6",
+    "status": "INTEGRATION_REVIEW"
+  },
+  {
+    "character_id": "npc_customer_regular",
+    "source": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_customer_regular_bustup_edge_review_v02.png",
+    "output": "runtime_assets/dialogue/portraits/customer_regular.png",
+    "width": 378,
+    "height": 370,
+    "removed_title_pixels": 3815,
+    "source_sha256": "07c8701f1cee720b3e23a1313dce49fae0c898b1bbf7ad26f8ebd158d8466e94",
+    "status": "INTEGRATION_REVIEW"
+  },
+  {
+    "character_id": "npc_hanh",
+    "source": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_hanh_bustup_edge_review_v02.png",
+    "output": "runtime_assets/dialogue/portraits/hanh.png",
+    "width": 360,
+    "height": 376,
+    "removed_title_pixels": 2835,
+    "source_sha256": "f797e7697be59bde2639e2b07d41650463c6cbff15f9cab61379670ec2cecf71",
+    "status": "INTEGRATION_REVIEW"
+  },
+  {
+    "character_id": "npc_lam",
+    "source": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_lam_bustup_edge_review_v02.png",
+    "output": "runtime_assets/dialogue/portraits/lam.png",
+    "width": 378,
+    "height": 376,
+    "removed_title_pixels": 3922,
+    "source_sha256": "045b42154f0c296af6f9b70409a32c570cf5275df632dfd68174679a6b012917",
+    "status": "INTEGRATION_REVIEW"
+  },
+  {
+    "character_id": "player_minh",
+    "source": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_minh_bustup_edge_review_v02.png",
+    "output": "runtime_assets/dialogue/portraits/minh.png",
+    "width": 390,
+    "height": 442,
+    "removed_title_pixels": 5265,
+    "source_sha256": "305451f6445cfe213cd371564a6bcd8a341b65fe76f0997c5ffa3df1818ad999",
+    "status": "INTEGRATION_REVIEW"
+  },
+  {
+    "character_id": "npc_thu",
+    "source": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_thu_bustup_edge_review_v02.png",
+    "output": "runtime_assets/dialogue/portraits/thu.png",
+    "width": 318,
+    "height": 372,
+    "removed_title_pixels": 2343,
+    "source_sha256": "e786798cbee01c0b53853d9d369a93dd7fc5786a35912f17965ff80bafe36d45",
+    "status": "INTEGRATION_REVIEW"
+  },
+  {
+    "character_id": "npc_walk_in_customer",
+    "source": "StartAgain_ArtPipeline/05_PROCESSING_WORKSPACE/portrait_edge_review_v02/character_walk_in_customer_bustup_edge_review_v02.png",
+    "output": "runtime_assets/dialogue/portraits/walk_in_customer.png",
+    "width": 410,
+    "height": 370,
+    "removed_title_pixels": 3520,
+    "source_sha256": "8c2ea12879afbbf094e74a44fe0b99cef7429bfe03c21f0fdb74fd616ee19439",
+    "status": "INTEGRATION_REVIEW"
+  }
+]

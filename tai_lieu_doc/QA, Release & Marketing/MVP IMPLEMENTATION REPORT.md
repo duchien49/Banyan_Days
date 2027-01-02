@@ -1,5 +1,11 @@
 # Báo cáo triển khai MVP — Banyan Days
 
+## Bản phát triển 0.2.0 ngày 02/01/2027
+
+Đã tích hợp chân dung từ bản dẫn xuất, điều khiển cảm ứng và tay cầm, pha đồ uống theo định lượng, 11 công việc tự do dạng tình huống và sổ thành tựu. Công việc ghi tiền công vào sổ kinh doanh và lưu theo ngày. Bản sao runtime sạch đạt 251 kiểm tra hồi quy, 109 kiểm tra nghề/pha chế/cảm ứng và kiểm tra scene hội thoại. Gói Windows x86_64 tại `release_builds/windows-0.2.0/` xuất thành công và khởi động headless với mã thoát 0.
+
+Môi trường sandbox báo không đọc được kho chứng chỉ gốc Windows. Chưa kiểm thử trên thiết bị mobile, chưa ký gói hoặc xác nhận trải nghiệm trực quan độc lập. Kế hoạch và các cổng còn mở nằm trong [kế hoạch hoàn thiện](../../RELEASE%20PLAN%202027.md).
+
 ## Phạm vi và trạng thái
 
 Ngày 24/12/2026, nhánh develop, nền Git 87ec433. Các thay đổi của phiên này đang ở working tree. Bản thử nghiệm triển khai lát cắt theo MVP Scope, từ menu đến manh mối đầu tiên của Thu. Chưa có bản phát hành công khai hoặc tuyến truyện đầy đủ.
@@ -65,3 +71,17 @@ Không commit hoặc push các thay đổi của phiên này. Có thể review w
 Thông điệp commit đề xuất
 
     feat: implement Banyan Days drink stall MVP
+
+## Cập nhật tuyến truyện và nhiệm vụ phụ
+
+Tuyến chính đã có các checkpoint đến hậu truyện. Bảng việc ở chợ mở 10 cảnh phụ theo tiến độ. Các lựa chọn được lưu sau xác nhận và không chặn tuyến chính. Cảnh báo món kiểm tra tồn kho. Cuộc hẹn trái cây không phát sinh giao dịch.
+
+Godot 4.5.1 đã chạy 203 kiểm tra với 0 lỗi trên source. Bộ kiểm tra gồm lựa chọn phụ, điều kiện mở, chống lặp, xem lại, bản lưu cũ và lưu/tải sau khi hoàn thành. Các cảnh kể kết quả tuyến thử bằng thoại viết sẵn. Chưa có playtest độc lập cho tuyến truyện mở rộng.
+
+Bản sao sạch của phần runtime đã import, chạy 203 kiểm tra trên source và 203 kiểm tra với gói Windows bằng Godot 4.5.1. Xuất release x86_64 và khởi động headless thành công. Bằng chứng nằm trong build/campaign-verify-1798562082/ trên máy phát triển. Bản sao dùng các tệp runtime được Git theo dõi cùng script nhiệm vụ phụ mới, không gồm thư viện art đang làm dở. Chưa kiểm tra hiển thị và thao tác trên máy Windows độc lập.
+
+## Cập nhật kinh doanh qua ngày
+
+Sau hậu truyện, người chơi có thể mở ca mới, nhập hàng, phục vụ, tổng kết và chuyển ngày. Đơn được xoay thứ tự theo ngày. Tiền và tồn kho chuyển tiếp. Sổ giữ 32 biên nhận gần nhất, các khoản cũ được tính trong tổng tích lũy.
+
+Godot 4.5.1 đạt 244 kiểm tra khi tạo bản sao sạch. Sau khi thêm kiểm tra tải giữa ca, source và gói Windows đều đạt 246 kiểm tra. Bản sao sạch đã import, xuất release x86_64 và khởi động headless thành công. Bằng chứng nằm trong build/multiday-verify-1798644155/. Bộ test có kiểm tra chuyển ngày, giao dịch, hàng tồn, lưu/tải, dữ liệu sai và biên nhận luân phiên. Chưa có playtest độc lập hoặc kiểm tra hiển thị trên máy Windows khác.

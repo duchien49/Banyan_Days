@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "project": "Banyan Days",
+  "direction": "hybrid_pixel_world_character_illustration",
+  "original_art_vision": "tai_lieu_doc/Art & Assets/ART VISION DOCUMENT.md",
+  "profiles": {
+    "pixel_world": {
+      "format": "PNG",
+      "godot_texture_filter": 1,
+      "filter_name": "nearest",
+      "mipmaps": false,
+      "compression": "lossless",
+      "resize": "none_or_integer_nearest"
+    },
+    "character_illustration": {
+      "format": "PNG",
+      "godot_texture_filter": 2,
+      "filter_name": "linear",
+      "mipmaps": false,
+      "compression": "lossless",
+      "alpha": "preferred",
+      "resize": "preserve_aspect_no_generative_upscale"
+    },
+    "dialogue_ui": {
+      "format": "PNG_or_Godot_Control",
+      "texture_filter": "match_asset_profile",
+      "text": "editable_Labels",
+      "scaling": "Control_layout_or_NinePatchRect_when_using_panel_texture"
+    }
+  },
+  "identity": {
+    "lock_required_for_export": true,
+    "locked_fields": ["face", "hair", "eyes", "proportions", "outfit", "palette"],
+    "catalog": "StartAgain_ArtPipeline/08_ASSET_MANIFESTS/character_catalog.json"
+  },
+  "production_export": {
+    "allowed_status": "PASS",
+    "requires_explicit_approval": true,
+    "directory": "StartAgain_ArtPipeline/06_EXPORT_GODOT"
+  },
+  "dialogue_scene": "res://scenes/ui/HybridDialogue.tscn",
+  "validation_statuses": ["PASS", "REVIEW", "FAILED", "UNAVAILABLE"]
+}
