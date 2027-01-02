@@ -5,8 +5,9 @@ Mục tiêu của chủ dự án là hoàn thiện bản ứng viên phát hành
 ## Phạm vi bản ứng viên
 
 - Tuyến chính đến hậu truyện, 10 nhiệm vụ phụ, quầy đồ uống và kinh doanh qua nhiều ngày.
-- 11 nghề mở rộng dạng tình huống hai bước, tiền công, tiến độ nghề và thành tựu. Mỗi ngày nhận một việc trước khi mở ca.
+- 11 nghề mở rộng với hai bài thực hành tương tác cho mỗi nghề, tiền công, tiến độ nghề và thành tựu. Mỗi ngày nhận một việc trước khi mở ca.
 - Hội thoại có chân dung, điều khiển bàn phím, tay cầm và cảm ứng trong thế giới.
+- Nhạc nền, tiếng nhấn nút, âm lượng, cỡ chữ và giảm chuyển động.
 - Lưu/tải cục bộ, khôi phục bản sao, sổ giao dịch và kiểm thử tự động.
 - Preset Windows/Steam Windows, Android, iOS, Linux và macOS. Mã định danh `com.banyandays.game` là giá trị dự kiến cần đối chiếu tài khoản phát hành.
 
@@ -22,12 +23,12 @@ Mục tiêu của chủ dự án là hoàn thiện bản ứng viên phát hành
 
 ## Bằng chứng ngày 02/01
 
-Godot 4.5.1 đã import bản sao runtime sạch trên Windows. Bộ kiểm thử hồi quy đạt 251 kiểm tra, bộ nghề, pha chế và cảm ứng đạt 109 kiểm tra, scene hội thoại độc lập đạt. Gói Windows x86_64 tại `release_builds/windows-0.2.0/` đã xuất và khởi động headless với mã thoát 0 trên máy phát triển. Môi trường sandbox không đọc được kho chứng chỉ gốc của Windows, game không dùng mạng trong phép thử này.
+Godot 4.5.1 đã import bản sao runtime sạch trên Windows. Bộ kiểm thử hồi quy đạt 251 kiểm tra, bộ nghề, pha chế và cảm ứng đạt 109 kiểm tra, bài thực hành nghề đạt 142 kiểm tra, âm thanh đạt 9 kiểm tra, mỹ thuật chợ đạt 7 kiểm tra, scene hội thoại độc lập đạt. Build 0.3.0 được xuất từ các thay đổi mới nhất. Môi trường sandbox không đọc được kho chứng chỉ gốc của Windows, game không dùng mạng trong phép thử này.
 
 ## Việc còn mở trước khi gọi là sẵn sàng phát hành
 
 - Kiểm tra hình ảnh và nhịp chơi trực tiếp, bao gồm chân dung, cảnh chợ, điều khiển và giao diện trên điện thoại. Các chân dung là bản dẫn xuất từ nguồn hiện có, viền và độ đọc cần rà soát trên màn hình.
-- Các nghề mở rộng hiện là tình huống lựa chọn. Đánh giá độ sâu gameplay và quyết định bổ sung tương tác sau playtest.
+- Độ sâu, độ khó và mức lặp lại của các bài thực hành cần playtest.
 - Android cần SDK/JDK, template và khóa ký. iOS cần macOS, Xcode, provisioning và chứng chỉ. macOS/Linux cần template và kiểm tra trên hệ điều hành tương ứng. Chưa xác minh các gói này trên thiết bị thật.
 - Xác nhận tài khoản cửa hàng, định danh, ảnh chụp, mô tả, phân loại độ tuổi, chính sách quyền riêng tư và thông tin hỗ trợ trước khi gửi. Steam dùng gói Windows cùng depot được cấu hình trong tài khoản nhà phát hành.
 - Không tự động gửi lên cửa hàng. Việc xét duyệt của cửa hàng nằm ngoài lịch nghiệm thu bản build.

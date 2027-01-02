@@ -11,6 +11,7 @@ const TEAL := Color("#477c78")
 const LEAF := Color("#647a50")
 const SUN := Color("#e4b85c")
 const SKY := Color("#7799a1")
+const MARKET_BACKDROP := preload("res://runtime_assets/world/market_day_v02.png")
 const SIDE_BOARD := Vector2(24, 205)
 const STALL := Vector2(240, 157)
 const THU := Vector2(355, 188)
@@ -39,6 +40,7 @@ var timestamps_checked := false
 var household_intro := false
 var household_sources: Array = []
 var animation_tick := -1
+var reduce_motion := false
 var touch_controls: Control
 
 func _ready() -> void:
@@ -173,7 +175,7 @@ func _physics_process(delta: float) -> void:
 	queue_redraw()
 
 func _process(_delta: float) -> void:
-	var tick := int(Time.get_ticks_msec() / 250.0)
+	var tick := 0 if reduce_motion else int(Time.get_ticks_msec() / 250.0)
 	if tick != animation_tick:
 		animation_tick = tick
 		queue_redraw()
@@ -182,6 +184,10 @@ func _box(x: int, y: int, w: int, h: int, color: Color) -> void:
 	draw_rect(Rect2(x, y, w, h), color)
 
 func _draw() -> void:
+	if MARKET_BACKDROP != null:
+		draw_texture(MARKET_BACKDROP, Vector2.ZERO)
+		_draw_dynamic()
+		return
 	_box(0, 0, 480, 270, GROUND)
 	_box(0, 168, 480, 76, PAVING)
 	_box(0, 168, 480, 4, WOOD)
@@ -299,7 +305,48 @@ func _draw() -> void:
 			direction = 3
 		if interacting:
 			_sprite(MINH_INTERACT, body.position.round(), animation_tick % 2, direction)
-		elif moving and enabled:
+		elif moving and enabled and not reduce_motion:
+			_sprite(MINH_WALK, body.position.round(), int(walk_time * 2) % 4, direction)
+		else:
+			_sprite(MINH_IDLE, body.position.round(), animation_tick % 2, direction)
+
+func _draw_dynamic() -> void:
+	# Sign copy remains editable in code so it can follow the game language.
+	draw_string(ThemeDB.fallback_font, Vector2(194, 56), "QUẦY ĐỒ UỐNG", HORIZONTAL_ALIGNMENT_LEFT, -1, 6, INK)
+	_sprite(THU_TALK if talking else THU_IDLE, THU, 1 if talking and animation_tick % 2 else 0, 0)
+	if stage in ["appointment", "testimony", "clocks"]:
+		_person(BINH, Color("#586b87"), Color("#c89470"))
+	if stage in ["meeting", "dialogue_done", "pilot_ready", "pilot_reviewed", "ending"]:
+		_person(HANH, Color("#735d80"), Color("#d4a47d"))
+		_person(BINH, Color("#586b87"), Color("#c89470"))
+	if stage in ["reviewed", "sources", "question", "appointment", "testimony", "clocks"]:
+		_person(HANH, Color("#735d80"), Color("#d4a47d"))
+		if household_intro:
+			_person(HOUSEHOLD_POINTS.delayed, Color("#8a6649"), Color("#d8a581"))
+			_person(HOUSEHOLD_POINTS.on_time, Color("#557d83"), Color("#bd8869"))
+	if stage in ["shared", "lam_ready", "compared", "reflection_ready", "memory_done", "account_done", "scoped", "table", "recheck", "verified", "meeting", "dialogue_done", "pilot_ready", "pilot_reviewed", "ending"]:
+		_box(235, 151, 9, 5, INK)
+		_box(237, 152, 5, 2, SKY)
+	if stage != "prep" and stage != "shift":
+		_box(17, 187, 3, 17, WOOD)
+		_box(13, 181, 20, 12, INK)
+		_box(15, 183, 16, 8, PAPER)
+		_box(17, 185, 11, 1, TEAL)
+		_box(17, 188, 8, 1, TEAL)
+	for marker in _targets().values():
+		_box(int(marker.x) - 3, int(marker.y) - 33, 6, 3, SUN)
+		_box(int(marker.x) - 2, int(marker.y) - 30, 4, 2, SUN)
+	if is_instance_valid(body) and body.is_inside_tree():
+		var direction := 0
+		if facing == Vector2.LEFT:
+			direction = 1
+		elif facing == Vector2.RIGHT:
+			direction = 2
+		elif facing == Vector2.UP:
+			direction = 3
+		if interacting:
+			_sprite(MINH_INTERACT, body.position.round(), animation_tick % 2, direction)
+		elif moving and enabled and not reduce_motion:
 			_sprite(MINH_WALK, body.position.round(), int(walk_time * 2) % 4, direction)
 		else:
 			_sprite(MINH_IDLE, body.position.round(), animation_tick % 2, direction)

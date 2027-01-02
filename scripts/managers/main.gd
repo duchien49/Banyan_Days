@@ -10,6 +10,8 @@ const FreePlay = preload("res://scripts/managers/free_play.gd")
 const TouchControls = preload("res://scripts/player/touch_controls.gd")
 const Careers = preload("res://scripts/managers/careers.gd")
 const Mixing = preload("res://scripts/managers/mixing.gd")
+const Workbench = preload("res://scripts/managers/workbench.gd")
+const Soundscape = preload("res://scripts/audio/soundscape.gd")
 const PORTRAITS := {
 	"Minh": preload("res://runtime_assets/dialogue/portraits/minh.png"),
 	"Thu": preload("res://runtime_assets/dialogue/portraits/thu.png"),
@@ -50,11 +52,18 @@ var first_focus := false
 var settings_origin := "menu"
 var touch := TouchControls.new()
 var mix_amounts: Dictionary = {}
+var bench := Workbench.new()
+var bench_feedback: Label
+var soundscape := Soundscape.new()
 
 func _ready() -> void:
 	get_tree().auto_accept_quit = false
+	get_tree().quit_on_go_back = false
 	settings.load_settings()
 	settings.apply()
+	world.reduce_motion = settings.reduce_motion
+	add_child(soundscape)
+	soundscape.apply_levels(settings.music_volume, settings.effects_volume)
 	add_child(world)
 	add_child(layer)
 	_make_ui()
@@ -65,6 +74,15 @@ func _ready() -> void:
 	_main_menu()
 
 func _notification(what: int) -> void:
+	if what == NOTIFICATION_WM_GO_BACK_REQUEST and is_node_ready():
+		if in_game and modal == "":
+			_pause()
+		elif in_game:
+			var cancel := InputEventAction.new()
+			cancel.action = "ui_cancel"
+			cancel.pressed = true
+			get_viewport().push_input(cancel)
+		return
 	if what != NOTIFICATION_WM_CLOSE_REQUEST or not is_node_ready():
 		return
 	if not in_game or _save():
@@ -172,7 +190,7 @@ func _open(name: String) -> void:
 func _label(value: String, size_px: int = 12) -> Label:
 	var label := Label.new()
 	label.text = value
-	label.add_theme_font_size_override("font_size", size_px)
+	label.add_theme_font_size_override("font_size", _text_px(size_px))
 	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	var speaker_name := value.get_slice(":", 0).strip_edges()
 	if value.contains(":") and PORTRAITS.has(speaker_name):
@@ -194,14 +212,21 @@ func _label(value: String, size_px: int = 12) -> Label:
 func _button(value: String, action: Callable, disabled := false) -> Button:
 	var button := Button.new()
 	button.text = value
+	button.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	button.add_theme_font_size_override("font_size", _text_px(12))
 	button.disabled = disabled
 	button.custom_minimum_size.y = 21
 	column.add_child(button)
+	button.pressed.connect(soundscape.click)
 	button.pressed.connect(action)
 	if not first_focus and not disabled and modal != "consent":
 		first_focus = true
 		_focus(button)
 	return button
+
+func _text_px(base: int) -> int:
+	var scales := [0.9, 1.0, 1.25]
+	return maxi(9, roundi(base * float(scales[settings.text_size])))
 
 func _focus(button: Button) -> void:
 	_focus_if_visible.call_deferred(button)
@@ -224,7 +249,8 @@ func _main_menu() -> void:
 	_button("Cài đặt", _settings.bind("menu"))
 	if store.has_files() and not available:
 		_label("Không đọc được bản lưu. Chơi mới cần xác nhận.", 10)
-	_button("Thoát", func(): get_tree().quit())
+	if not OS.has_feature("mobile"):
+		_button("Thoát", func(): get_tree().quit())
 
 func _new_game() -> void:
 	if store.has_files():
@@ -364,10 +390,10 @@ func _update_hud() -> void:
 	else:
 		hud.text = "Banyan Days  |  Ngày %d  |  %s đ\nMục tiêu  ·  %s" % [int(run.data.day_index), _money(int(run.data.wallet_balance)), objective[stage]]
 	var prompt: String = world.target()
-	var hint := "WASD / Mũi tên: di chuyển  ·  Esc: tạm dừng"
+	var hint := "Chạm joystick: di chuyển  ·  Nút II: tạm dừng" if OS.has_feature("mobile") else "WASD / Mũi tên: di chuyển  ·  Esc: tạm dừng"
 	if prompt != "":
 		var names := {"thu": "Gặp Thu", "stall": "Tương tác với quầy", "hanh": "Gặp Hạnh", "delayed": "Gặp hộ thứ nhất", "on_time": "Gặp hộ thứ hai", "binh": "Gặp Bình", "phone": "Gọi Lâm tại quầy", "gathering": "Gặp nhóm ở chợ", "side_board": "Xem bảng việc ở chợ"}
-		hint = "E / Enter  ·  " + str(names.get(prompt, "")) + "  ·  Esc: tạm dừng"
+		hint = ("Nút Dùng  ·  " if OS.has_feature("mobile") else "E / Enter  ·  ") + str(names.get(prompt, "")) + ("  ·  Nút II: tạm dừng" if OS.has_feature("mobile") else "  ·  Esc: tạm dừng")
 	if save_error != "":
 		footer.text = save_error + "  ·  Esc: tạm dừng"
 	elif notice != "":
@@ -439,7 +465,7 @@ func _input(event: InputEvent) -> void:
 		elif modal == "mix":
 			_order()
 			get_viewport().set_input_as_handled()
-		elif modal in ["career_list", "career_task", "career_result", "achievements"]:
+		elif modal in ["career_list", "career_task", "career_result", "bench", "bench_result", "achievements"]:
 			_pause()
 			get_viewport().set_input_as_handled()
 		elif modal in ["prep", "order", "pause", "thu", "thu_context", "consent", "complete", "review", "review_confirm", "reviewed", "journal", "intro_end", "hanh", "household", "household_confirm", "household_recorded", "sources_summary", "question", "question_followup", "timestamp_review", "binh_appointment", "binh_scope", "binh_wide", "binh_recorded", "clock_start", "clock_detail", "clock_done", "summary_draft", "summary_correct", "summary_approve", "summary_shared", "lam_call", "lam_ready", "lam_example", "lam_reflection", "reflection_ready", "memory", "account", "account_preview", "scope_review", "scope_extra", "scope_done", "table_choice", "table_view", "verify_table", "recheck_scope", "packet_choice", "packet_confirm", "meeting_ready", "forum", "forum_confirm", "pilot_plan", "pilot_confirm", "pilot_result", "ending", "side_list", "side_detail", "side_preview", "side_done", "side_boundary", "free_summary", "free_receipts"]:
@@ -1549,42 +1575,112 @@ func _career_list(page: int = 0) -> void:
 	var pages := ceili(ids.size() / 4.0)
 	page = clampi(page, 0, pages - 1)
 	_label("Công việc tự do · %d / %d" % [page + 1, pages], 17)
-	_label("Mỗi ngày nhận một việc trước khi mở ca. Hoàn tất hai bước để nhận tiền.", 11)
+	_label("Mỗi ngày nhận một việc trước khi mở ca. Hoàn tất hai bài thực hành để nhận tiền.", 11)
 	if done_today:
 		_label("Đã hoàn thành việc hôm nay. Qua ngày tiếp theo để nhận việc mới.")
 	for i in range(page * 4, mini(page * 4 + 4, ids.size())):
 		var id: String = ids[i]
-		_button("%s · %s đ · Cấp %d" % [Careers.JOBS[id].name, _money(int(Careers.JOBS[id].pay)), 1 + int(int(counts[id]) / 3)], _career_task.bind(id, 0, []), done_today)
+		_button("%s · %s đ · Cấp %d" % [Careers.JOBS[id].name, _money(int(Careers.JOBS[id].pay)), 1 + int(int(counts[id]) / 3)], _bench_start.bind(id), done_today)
 	if pages > 1:
 		_button("Trang tiếp" if page < pages - 1 else "Về trang đầu", _career_list.bind((page + 1) % pages))
 	_button("Về tạm dừng", _pause)
 
-func _career_task(id: String, step: int, answers: Array) -> void:
-	_open("career_task")
-	var job: Dictionary = Careers.JOBS[id]
-	var task: Array = job.tasks[step]
-	_label("%s · %d / %d" % [job.name, step + 1, job.tasks.size()], 17)
-	_label(task[0])
-	for i in task[1].size():
-		_button(task[1][i], _career_answer.bind(id, step, answers, i))
+func _bench_start(id: String) -> void:
+	if bench.begin(id):
+		_bench_render()
+
+func _bench_render() -> void:
+	_open("bench")
+	var exercise: Dictionary = bench.current()
+	_label("%s · Thực hành %d / %d" % [Careers.JOBS[bench.job_id].name, bench.step + 1, Workbench.EXERCISES[bench.job_id].size()], 17)
+	_label(exercise.brief)
+	match exercise.kind:
+		"sequence":
+			_label("Chọn từng bước theo thứ tự.", 11)
+			var selected := PackedStringArray()
+			for index in bench.values:
+				selected.append(exercise.items[index])
+			_label(" → ".join(selected) if not selected.is_empty() else "Chưa xếp bước nào.", 11)
+			for i in exercise.items.size():
+				_button(exercise.items[i], _bench_pick.bind(i), bench.values.has(i))
+			_button("Lùi một bước", _bench_undo, bench.values.is_empty())
+		"select":
+			_label("Chạm từng mục để chọn hoặc bỏ chọn.", 11)
+			for i in exercise.items.size():
+				_button(("[✓] " if bench.values.has(i) else "[ ] ") + str(exercise.items[i]), _bench_pick.bind(i))
+		"levels":
+			for i in exercise.items.size():
+				var row := HBoxContainer.new()
+				column.add_child(row)
+				var label := Label.new()
+				label.text = "%s · %d" % [exercise.items[i], bench.values[i]]
+				label.custom_minimum_size.x = 145
+				row.add_child(label)
+				var slider := HSlider.new()
+				slider.min_value = 0
+				slider.max_value = bench.limit(i)
+				slider.step = 1
+				slider.value = bench.values[i]
+				slider.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+				row.add_child(slider)
+				slider.value_changed.connect(_bench_level.bind(i, label))
+		"match":
+			for i in exercise.items.size():
+				var row := HBoxContainer.new()
+				column.add_child(row)
+				var label := Label.new()
+				label.text = exercise.items[i]
+				label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+				row.add_child(label)
+				var options := OptionButton.new()
+				options.add_item("Chọn…", 0)
+				for option in exercise.options:
+					options.add_item(option)
+				options.select(int(bench.values[i]) + 1)
+				row.add_child(options)
+				options.item_selected.connect(_bench_match.bind(i))
+	bench_feedback = _label("", 11)
+	_button("Kiểm tra kết quả", _bench_check)
 	_button("Dừng công việc", _career_list.bind(0))
 
-func _career_answer(id: String, step: int, answers: Array, choice: int) -> void:
-	var task: Array = Careers.JOBS[id].tasks[step]
-	_open("career_result")
-	if choice != int(task[2]):
-		_label("Thử lại", 17)
-		_label("Xem lại điều kiện của tình huống trước khi chọn.")
-		_button("Chọn lại", _career_task.bind(id, step, answers))
+func _bench_pick(index: int) -> void:
+	bench.set_value(index)
+	_bench_render()
+
+func _bench_undo() -> void:
+	bench.undo()
+	_bench_render()
+
+func _bench_level(value: float, index: int, label: Label) -> void:
+	bench.set_value(index, int(value))
+	label.text = "%s · %d" % [bench.current().items[index], bench.values[index]]
+
+func _bench_match(choice: int, index: int) -> void:
+	bench.set_value(index, choice - 1)
+
+func _bench_check() -> void:
+	if not bench.passes():
+		bench_feedback.text = "Kết quả chưa khớp yêu cầu. Hãy kiểm tra và điều chỉnh."
 		return
-	var next := answers.duplicate()
-	next.append(choice)
-	_label("Đã xử lý", 17)
-	_label(task[3])
-	if step + 1 < Careers.JOBS[id].tasks.size():
-		_button("Bước tiếp", _career_task.bind(id, step + 1, next))
+	_open("bench_result")
+	_label("Đạt yêu cầu", 17)
+	_label(bench.current().brief)
+	if bench.finished():
+		_button("Hoàn thành và nhận tiền", _bench_finish)
 	else:
-		_button("Hoàn thành và nhận tiền", _career_finish.bind(id, next))
+		_button("Bài thực hành tiếp theo", _bench_next)
+
+func _bench_next() -> void:
+	if bench.next():
+		_bench_render()
+
+func _bench_finish() -> void:
+	if not bench.finished():
+		return
+	var answers := []
+	for task in Careers.JOBS[bench.job_id].tasks:
+		answers.append(int(task[2]))
+	_career_finish(bench.job_id, answers)
 
 func _career_finish(id: String, answers: Array) -> void:
 	if free.complete_job(id, answers):
@@ -1620,9 +1716,53 @@ func _settings(origin: String) -> void:
 	settings_origin = origin
 	_open("settings")
 	_label("Cài đặt", 17)
-	_button("Toàn màn hình" if not settings.fullscreen else "Cửa sổ", _toggle_display)
-	_label("Hiển thị: " + ("Toàn màn hình" if settings.fullscreen else "Cửa sổ"), 11)
+	if not OS.has_feature("mobile"):
+		_button("Toàn màn hình" if not settings.fullscreen else "Cửa sổ", _toggle_display)
+		_label("Hiển thị: " + ("Toàn màn hình" if settings.fullscreen else "Cửa sổ"), 11)
+	_button("Nhạc nền · %d%%" % roundi(settings.music_volume * 100), _cycle_audio.bind(true))
+	_button("Hiệu ứng · %d%%" % roundi(settings.effects_volume * 100), _cycle_audio.bind(false))
+	_button("Cỡ chữ menu · " + ["Nhỏ", "Vừa", "Lớn"][settings.text_size], _cycle_text)
+	_button("Giảm chuyển động · " + ("Bật" if settings.reduce_motion else "Tắt"), _toggle_motion)
 	_button("Quay lại", _leave_settings)
+
+func _cycle_text() -> void:
+	var previous: int = settings.text_size
+	settings.text_size = (previous + 1) % 3
+	var saved: bool = settings.save_settings()
+	if not saved:
+		settings.text_size = previous
+	_settings(settings_origin)
+	if not saved:
+		_label("Không lưu được cài đặt.", 11)
+
+func _toggle_motion() -> void:
+	settings.reduce_motion = not settings.reduce_motion
+	var saved: bool = settings.save_settings()
+	if not saved:
+		settings.reduce_motion = not settings.reduce_motion
+	world.reduce_motion = settings.reduce_motion
+	world.queue_redraw()
+	_settings(settings_origin)
+	if not saved:
+		_label("Không lưu được cài đặt.", 11)
+
+func _cycle_audio(music: bool) -> void:
+	var previous: float = settings.music_volume if music else settings.effects_volume
+	var next := fmod(previous + 0.25, 1.25)
+	if music:
+		settings.music_volume = next
+	else:
+		settings.effects_volume = next
+	var saved: bool = settings.save_settings()
+	if not saved:
+		if music:
+			settings.music_volume = previous
+		else:
+			settings.effects_volume = previous
+	soundscape.apply_levels(settings.music_volume, settings.effects_volume)
+	_settings(settings_origin)
+	if not saved:
+		_label("Không lưu được cài đặt.", 11)
 
 func _toggle_display() -> void:
 	var previous: bool = settings.fullscreen

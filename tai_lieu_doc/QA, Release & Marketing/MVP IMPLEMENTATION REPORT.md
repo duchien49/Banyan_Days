@@ -1,5 +1,11 @@
 # Báo cáo triển khai MVP — Banyan Days
 
+## Bản phát triển 0.3.0
+
+Các nghề tự do đã chuyển thành bài thực hành thao tác trong game. Có trò xếp bước, chọn mục, ghép đơn và chỉnh thanh số liệu. Bài Debug code và Sửa máy dùng cùng hệ thống bài tập. Nền chợ 480 × 244 sử dụng bảng màu dự án và giữ nhân vật/NPC làm lớp riêng. Có nhạc nền, tiếng nhấn, cài đặt âm lượng, cỡ chữ và giảm chuyển động. Mobile có lời nhắc riêng cho joystick và nút tương tác.
+
+Bản sao runtime Godot 4.5.1 đạt 251 kiểm tra hồi quy, 109 kiểm tra nghề/pha chế/cảm ứng, 142 kiểm tra bài thực hành, 9 kiểm tra âm thanh và 7 kiểm tra mỹ thuật. Scene hội thoại độc lập đạt. Bản Windows 0.3.0 đã xuất và chạy headless với mã thoát 0. Công cụ xuất và template kiểm tra nằm trong môi trường phát triển. Chưa thử các nền tảng khác trên thiết bị thật.
+
 ## Bản phát triển 0.2.0 ngày 02/01/2027
 
 Đã tích hợp chân dung từ bản dẫn xuất, điều khiển cảm ứng và tay cầm, pha đồ uống theo định lượng, 11 công việc tự do dạng tình huống và sổ thành tựu. Công việc ghi tiền công vào sổ kinh doanh và lưu theo ngày. Bản sao runtime sạch đạt 251 kiểm tra hồi quy, 109 kiểm tra nghề/pha chế/cảm ứng và kiểm tra scene hội thoại. Gói Windows x86_64 tại `release_builds/windows-0.2.0/` xuất thành công và khởi động headless với mã thoát 0.

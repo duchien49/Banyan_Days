@@ -1,8 +1,8 @@
 # PRODUCTION BOARD — Banyan Days
 
-## Ưu tiên mới ngày 02/01/2027
+## Bản cập nhật gameplay 0.3.0 ngày 02/01/2027
 
-Mục tiêu bản ứng viên phát hành khoảng 19/01/2027 theo [kế hoạch hoàn thiện](../../RELEASE%20PLAN%202027.md). Bản 0.2.0 bổ sung pha chế theo định lượng, 11 công việc tự do dạng tình huống, thành tựu, chân dung và điều khiển cảm ứng/tay cầm. Kiểm thử tự động đạt 251 và 109 kiểm tra. Windows đã xuất và khởi động headless. Kiểm thử thiết bị, duyệt hình ảnh và ký gói mobile còn mở.
+11 nghề tự do có bài thực hành thao tác theo từng nghề. Bản chơi có nền chợ pixel riêng, âm lượng nhạc/hiệu ứng, cỡ chữ, tùy chọn giảm chuyển động, và HUD mobile. Kiểm thử sạch đạt 518 kiểm tra tự động cùng scene hội thoại. Gói Windows 0.3.0 xuất và smoke test thành công. Kiểm thử thiết bị thật và phát hành store còn mở.
 
 ## Ưu tiên mới ngày 02/01/2027
 

@@ -10,7 +10,7 @@
 
 Project Godot ở thư mục gốc có quầy đồ uống và tuyến truyện chính từ ngày Minh trở về đến buổi xem lại tuyến giao thử. Người chơi có thể đối chiếu nguồn theo phạm vi được cho phép, chọn cách trình bày, tham gia buổi đối thoại và xem hậu truyện. Bảng việc ở lối vào chợ mở dần 10 nhiệm vụ phụ.
 
-Đây là bản phát triển 0.2.0. Tuyến chính và các cảnh phụ có hội thoại lựa chọn và chân dung. Sau hậu truyện, người chơi có thể tiếp tục kinh doanh qua ngày và nhận 11 loại công việc tự do trong menu tạm dừng. Mỗi việc có hai tình huống, tiền công và tiến độ theo nghề. Các công việc hiện dùng tình huống lựa chọn. Cân bằng, mỹ thuật và trải nghiệm cần playtest với người chơi.
+Đây là bản phát triển 0.3.0. Tuyến chính và cảnh phụ có hội thoại lựa chọn cùng chân dung. Sau hậu truyện, người chơi tiếp tục kinh doanh qua ngày và nhận 11 công việc tự do. Mỗi việc gồm hai bài thực hành có thao tác như xếp quy trình, ghép đơn hàng, chọn tư liệu và cân chỉnh số liệu. Bài tập lập trình và sửa máy có tình huống debug cảnh báo, thiếu bộ nhớ và màn hình đen. Tiền công và tiến độ được lưu. Nhạc nền và tiếng nhấn nút được tạo từ âm thanh gốc trong game, có cài đặt âm lượng. Có tùy chỉnh cỡ chữ và giảm chuyển động. Cân bằng, mỹ thuật và trải nghiệm cần playtest với người chơi.
 
 ## Chạy và kiểm thử
 
@@ -18,12 +18,19 @@ Project Godot ở thư mục gốc có quầy đồ uống và tuyến truyện 
 2. Dùng WASD hoặc phím mũi tên để di chuyển. Đến dấu vàng, nhấn E hoặc Enter để tương tác. Esc mở tạm dừng.
 3. Tại quầy, nhập nguyên liệu theo dự báo, mở ca và phục vụ đơn. Sau tổng kết, đến góc chợ để gặp Thu. Theo mục tiêu trên HUD để tiếp tục tuyến chính. Bảng việc ở lối vào chợ và sổ nhiệm vụ mở các việc phụ đã đủ điều kiện.
 4. Khi khép lại hậu truyện, chọn tiếp tục kinh doanh qua ngày. Tại quầy, kết ca rồi chọn qua ngày tiếp theo. Tiền và nguyên liệu còn lại được giữ. Sổ giao dịch gần đây nằm trong menu tạm dừng.
-5. Sau khi bắt đầu kinh doanh qua ngày, mở Tạm dừng → Công việc tự do để nhận một việc mỗi ngày trước khi mở ca. Thành tựu nằm trong menu tạm dừng. Tay cầm dùng cần trái hoặc D-pad, nút A để tương tác và Start để tạm dừng. Bản mobile hiển thị nút cảm ứng khi chơi trong thế giới.
+5. Sau khi bắt đầu kinh doanh qua ngày, mở Tạm dừng → Công việc tự do để nhận một việc mỗi ngày trước khi mở ca. Thành tựu nằm trong menu tạm dừng. Tay cầm dùng cần trái hoặc D-pad, nút A để tương tác và Start để tạm dừng. Bản mobile có joystick, nút Dùng và nút II.
 6. Khi phục vụ, chọn công thức và dùng nút cộng/trừ để đong nguyên liệu theo định lượng. Công thức hoàn chỉnh khác yêu cầu của khách sẽ dùng nguyên liệu và được ghi nhận là sai đơn.
 
 Chạy bộ kiểm thử từ thư mục gốc bằng lệnh:
 
     godot --headless --path . --script res://tests/run_tests.gd
+
+Các kiểm tra nghề, bài thực hành, âm thanh và mỹ thuật chợ chạy riêng:
+
+    godot --headless --path . --script res://tests/test_careers.gd
+    godot --headless --path . --script res://tests/test_workbench.gd
+    godot --headless --path . --script res://tests/test_audio.gd
+    godot --headless --path . --script res://tests/test_world_art.gd
 
 Với Windows, dùng đường dẫn đầy đủ đến bản console nếu lệnh godot chưa có trong PATH.
 

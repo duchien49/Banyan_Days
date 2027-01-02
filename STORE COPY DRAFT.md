@@ -16,7 +16,7 @@ Hãy hỏi ý kiến các nhân vật, đối chiếu những thông tin đượ
 
 - Quản lý tồn kho, pha đồ uống và xem tổng kết ca.
 - Tuyến truyện chính, 10 nhiệm vụ phụ và các lựa chọn hội thoại.
-- 11 loại công việc tự do dạng tình huống, tiền công và thành tựu.
+- 11 công việc tự do với bài tập thao tác, tiền công và thành tựu.
 - Lưu tiến trình trên thiết bị, chơi ngoại tuyến.
 
 ## Tư liệu cần bổ sung trước khi gửi
